@@ -616,6 +616,72 @@
     "omission_reason": ""
   },
   {
+    "publication_id": "O-products-9898211104a3",
+    "source_bucket": "products",
+    "source_index": 28,
+    "identity": {
+      "element": "O",
+      "ion": "I",
+      "band": "VIS",
+      "instrument": "iag_fts_solar_atlas",
+      "holding": "solar_iag",
+      "tier": "ALL",
+      "selector": "SET-OI_RYA1397_6158",
+      "route": "SYNTH",
+      "treatment": "1D-LTE",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "products",
+    "quarantine_codes": [],
+    "visible": true,
+    "omission_reason": ""
+  },
+  {
+    "publication_id": "O-products-1b2a4614e7ba",
+    "source_bucket": "products",
+    "source_index": 29,
+    "identity": {
+      "element": "O",
+      "ion": "I",
+      "band": "VIS",
+      "instrument": "iag_fts_solar_atlas",
+      "holding": "solar_iag",
+      "tier": "ALL",
+      "selector": "SET-OI_RYA1397_6158",
+      "route": "SYNTH",
+      "treatment": "ENGINE-A-3DNLTE",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "products",
+    "quarantine_codes": [],
+    "visible": true,
+    "omission_reason": ""
+  },
+  {
+    "publication_id": "O-products-0515386aa80e",
+    "source_bucket": "products",
+    "source_index": 30,
+    "identity": {
+      "element": "O",
+      "ion": "I",
+      "band": "VIS",
+      "instrument": "iag_fts_solar_atlas",
+      "holding": "solar_iag",
+      "tier": "ALL",
+      "selector": "SET-OI_RYA1397_6158",
+      "route": "SYNTH",
+      "treatment": "ENGINE-A",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "products",
+    "quarantine_codes": [],
+    "visible": true,
+    "omission_reason": ""
+  },
+  {
     "publication_id": "O-archive-498825c94a94",
     "source_bucket": "archive",
     "source_index": 0,

@@ -43,6 +43,19 @@ def run_provenance(science, p):
     if not src.endswith('_products.csv'):
         return None, ''
     base = src[:-len('_products.csv')]
+    provenance = p.get('provenance') or {}
+    copied_to = provenance.get('copied_to')
+    if not copied_to:
+        origin = str(provenance.get('path') or '')
+        _, marker, suffix = origin.rpartition('/data/audit/')
+        if marker:
+            copied_to = 'data/audit/' + suffix
+    if copied_to:
+        rel = Path(copied_to)
+        if not rel.is_absolute() and '..' not in rel.parts:
+            sidecar = rel.with_name(base + '_provenance.txt')
+            if (science / sidecar).is_file():
+                return sidecar.as_posix(), (science / sidecar).read_text()
     hits = sorted(Path(science).glob(f'data/results/*/legs/*/nominal/{base}_provenance.txt'))
     #: RYA-1232: a stem rerun under a later ticket exists under both tickets; the product's
     #: own committed copy (provenance.copied_to = data/results/<ticket>/...) names its run.
