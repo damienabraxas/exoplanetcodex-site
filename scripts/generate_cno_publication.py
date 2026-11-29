@@ -176,6 +176,7 @@ def landmark(element, products):
 #: Reader-facing names for what a product measured. An unknown selector falls through to
 #: its own token rather than raising.
 INDICATOR_NAMES = {
+    "SET-NI_CAFFAU_RYA1397": "N I 7468.312 Å (Caffau et al. 2009)",
     'SET-AGSS21': '{el} · Asplund et al. 2021 lines',
     'SET-LBP25': 'N I 8629 + 8683 \u00c5, the two least-blended lines (Magg et al. 2022, adopted by Lodders et al. 2025)',
     'MOL-CH_Gband': 'CH G-band (molecular band)',
