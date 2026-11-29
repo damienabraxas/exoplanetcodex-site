@@ -1430,7 +1430,7 @@
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-ae16042b559d",
+    "publication_id": "Ni-products-14d4eb552775",
     "source_bucket": "products",
     "source_index": 65,
     "identity": {
@@ -1442,7 +1442,7 @@
       "tier": "ALL",
       "selector": "SET-NI_ELGUETA2026",
       "route": "SYNTH",
-      "treatment": "ENGINE-B-NLTE",
+      "treatment": "synth-1D-LTE-gerber",
       "line_set": null,
       "indicator": null
     },
@@ -1452,7 +1452,7 @@
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-416a5850cdcc",
+    "publication_id": "Ni-products-d15a4e5824a9",
     "source_bucket": "products",
     "source_index": 66,
     "identity": {
@@ -1464,7 +1464,7 @@
       "tier": "ALL",
       "selector": "SET-NI_ELGUETA2026",
       "route": "SYNTH",
-      "treatment": "synth-1D-LTE-gerber",
+      "treatment": "synth-1D-LTE-openmulti3d",
       "line_set": null,
       "indicator": null
     },
@@ -1474,7 +1474,7 @@
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-d52581603cbf",
+    "publication_id": "Ni-products-ddbbecae0945",
     "source_bucket": "products",
     "source_index": 67,
     "identity": {
@@ -1486,7 +1486,7 @@
       "tier": "ALL",
       "selector": "SET-NI_ELGUETA2026",
       "route": "SYNTH",
-      "treatment": "synth-1D-LTE-openmulti3d",
+      "treatment": "synth-1D-NLTE-openmulti3d",
       "line_set": null,
       "indicator": null
     },
@@ -1496,7 +1496,7 @@
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-93a951429a22",
+    "publication_id": "Ni-products-739e7289e781",
     "source_bucket": "products",
     "source_index": 68,
     "identity": {
@@ -1508,28 +1508,6 @@
       "tier": "ALL",
       "selector": "SET-NI_ELGUETA2026",
       "route": "SYNTH",
-      "treatment": "synth-1D-NLTE-openmulti3d",
-      "line_set": null,
-      "indicator": null
-    },
-    "disposition": "products",
-    "quarantine_codes": [],
-    "visible": true,
-    "omission_reason": ""
-  },
-  {
-    "publication_id": "Ni-products-468fa687b67e",
-    "source_bucket": "products",
-    "source_index": 69,
-    "identity": {
-      "element": "Ni",
-      "ion": "I",
-      "band": "NIR",
-      "instrument": "iag_fts_solar_atlas",
-      "holding": "solar_iag",
-      "tier": "ALL",
-      "selector": "SET-NI_ELGUETA2026",
-      "route": "SYNTH",
       "treatment": "synth-mean3D-LTE-gerber-stagger",
       "line_set": null,
       "indicator": null
@@ -1540,29 +1518,51 @@
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-d2e830db6ae7",
+    "publication_id": "Ni-products-13685d38fc3e",
+    "source_bucket": "products",
+    "source_index": 69,
+    "identity": {
+      "element": "Ni",
+      "ion": "I",
+      "band": "NIR",
+      "instrument": "kpno_solar_atlas",
+      "holding": "solar_kpno_kurucz2005_corrected",
+      "tier": "ALL",
+      "selector": "SET-NI_ELGUETA2026",
+      "route": "SYNTH",
+      "treatment": "1D-LTE",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "products",
+    "quarantine_codes": [],
+    "visible": true,
+    "omission_reason": ""
+  },
+  {
+    "publication_id": "Ni-products-64a7001a0682",
     "source_bucket": "products",
     "source_index": 70,
     "identity": {
       "element": "Ni",
       "ion": "I",
       "band": "NIR",
-      "instrument": "iag_fts_solar_atlas",
-      "holding": "solar_iag",
+      "instrument": "kpno_solar_atlas",
+      "holding": "solar_kpno_kurucz2005_corrected",
       "tier": "ALL",
       "selector": "SET-NI_ELGUETA2026",
       "route": "SYNTH",
-      "treatment": "synth-mean3D-NLTE-gerber-stagger",
+      "treatment": "ENGINE-B-NLTE",
       "line_set": null,
       "indicator": null
     },
-    "disposition": "EXPERIMENTAL-NOT-ADOPTED",
+    "disposition": "products",
     "quarantine_codes": [],
     "visible": true,
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-483fed7dee8c",
+    "publication_id": "Ni-products-74c6ec2bce66",
     "source_bucket": "products",
     "source_index": 71,
     "identity": {
@@ -1574,7 +1574,7 @@
       "tier": "ALL",
       "selector": "SET-NI_ELGUETA2026",
       "route": "SYNTH",
-      "treatment": "1D-LTE",
+      "treatment": "synth-1D-LTE-gerber",
       "line_set": null,
       "indicator": null
     },
@@ -1584,7 +1584,7 @@
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-1c25a326f566",
+    "publication_id": "Ni-products-f49a0823a367",
     "source_bucket": "products",
     "source_index": 72,
     "identity": {
@@ -1596,7 +1596,7 @@
       "tier": "ALL",
       "selector": "SET-NI_ELGUETA2026",
       "route": "SYNTH",
-      "treatment": "ENGINE-B-NLTE",
+      "treatment": "synth-1D-LTE-openmulti3d",
       "line_set": null,
       "indicator": null
     },
@@ -1606,7 +1606,7 @@
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-60e6e16e8d3a",
+    "publication_id": "Ni-products-036ed3f08aeb",
     "source_bucket": "products",
     "source_index": 73,
     "identity": {
@@ -1618,7 +1618,7 @@
       "tier": "ALL",
       "selector": "SET-NI_ELGUETA2026",
       "route": "SYNTH",
-      "treatment": "synth-1D-LTE-gerber",
+      "treatment": "synth-1D-NLTE-openmulti3d",
       "line_set": null,
       "indicator": null
     },
@@ -1628,7 +1628,7 @@
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-a6d07c43b7a5",
+    "publication_id": "Ni-products-e1ef77dd6550",
     "source_bucket": "products",
     "source_index": 74,
     "identity": {
@@ -1640,17 +1640,17 @@
       "tier": "ALL",
       "selector": "SET-NI_ELGUETA2026",
       "route": "SYNTH",
-      "treatment": "synth-1D-LTE-openmulti3d",
+      "treatment": "synth-mean3D-LTE-gerber-stagger",
       "line_set": null,
       "indicator": null
     },
-    "disposition": "products",
+    "disposition": "EXPERIMENTAL-NOT-ADOPTED",
     "quarantine_codes": [],
     "visible": true,
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-962a0324238e",
+    "publication_id": "Ni-products-936c669dd7d3",
     "source_bucket": "products",
     "source_index": 75,
     "identity": {
@@ -1662,50 +1662,6 @@
       "tier": "ALL",
       "selector": "SET-NI_ELGUETA2026",
       "route": "SYNTH",
-      "treatment": "synth-1D-NLTE-openmulti3d",
-      "line_set": null,
-      "indicator": null
-    },
-    "disposition": "products",
-    "quarantine_codes": [],
-    "visible": true,
-    "omission_reason": ""
-  },
-  {
-    "publication_id": "Ni-products-f01821a856de",
-    "source_bucket": "products",
-    "source_index": 76,
-    "identity": {
-      "element": "Ni",
-      "ion": "I",
-      "band": "NIR",
-      "instrument": "kpno_solar_atlas",
-      "holding": "solar_kpno_kurucz2005_corrected",
-      "tier": "ALL",
-      "selector": "SET-NI_ELGUETA2026",
-      "route": "SYNTH",
-      "treatment": "synth-mean3D-LTE-gerber-stagger",
-      "line_set": null,
-      "indicator": null
-    },
-    "disposition": "EXPERIMENTAL-NOT-ADOPTED",
-    "quarantine_codes": [],
-    "visible": true,
-    "omission_reason": ""
-  },
-  {
-    "publication_id": "Ni-products-e060bcd9087a",
-    "source_bucket": "products",
-    "source_index": 77,
-    "identity": {
-      "element": "Ni",
-      "ion": "I",
-      "band": "NIR",
-      "instrument": "kpno_solar_atlas",
-      "holding": "solar_kpno_kurucz2005_corrected",
-      "tier": "ALL",
-      "selector": "SET-NI_ELGUETA2026",
-      "route": "SYNTH",
       "treatment": "synth-mean3D-NLTE-gerber-stagger",
       "line_set": null,
       "indicator": null
@@ -1716,7 +1672,51 @@
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-2beff4c15bf4",
+    "publication_id": "Ni-products-d5f18ec7fea3",
+    "source_bucket": "products",
+    "source_index": 76,
+    "identity": {
+      "element": "Ni",
+      "ion": "I",
+      "band": "NIR",
+      "instrument": "kpno_solar_atlas",
+      "holding": "solar_kpno_molecfit_corrected",
+      "tier": "ALL",
+      "selector": "SET-NI_ELGUETA2026-FREECONT",
+      "route": "SYNTH",
+      "treatment": "1D-LTE",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "products",
+    "quarantine_codes": [],
+    "visible": true,
+    "omission_reason": ""
+  },
+  {
+    "publication_id": "Ni-products-abf649353d25",
+    "source_bucket": "products",
+    "source_index": 77,
+    "identity": {
+      "element": "Ni",
+      "ion": "I",
+      "band": "NIR",
+      "instrument": "kpno_solar_atlas",
+      "holding": "solar_kpno_molecfit_corrected",
+      "tier": "ALL",
+      "selector": "SET-NI_ELGUETA2026-FREECONT",
+      "route": "SYNTH",
+      "treatment": "ENGINE-B-NLTE",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "products",
+    "quarantine_codes": [],
+    "visible": true,
+    "omission_reason": ""
+  },
+  {
+    "publication_id": "Ni-products-6ba6623c77bf",
     "source_bucket": "products",
     "source_index": 78,
     "identity": {
@@ -1728,7 +1728,7 @@
       "tier": "ALL",
       "selector": "SET-NI_ELGUETA2026-FREECONT",
       "route": "SYNTH",
-      "treatment": "1D-LTE",
+      "treatment": "synth-1D-LTE-gerber",
       "line_set": null,
       "indicator": null
     },
@@ -1738,7 +1738,7 @@
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-bdfa58dd638f",
+    "publication_id": "Ni-products-c095bdd2edfb",
     "source_bucket": "products",
     "source_index": 79,
     "identity": {
@@ -1750,7 +1750,7 @@
       "tier": "ALL",
       "selector": "SET-NI_ELGUETA2026-FREECONT",
       "route": "SYNTH",
-      "treatment": "ENGINE-B-NLTE",
+      "treatment": "synth-1D-LTE-openmulti3d",
       "line_set": null,
       "indicator": null
     },
@@ -1760,7 +1760,7 @@
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-f80900f6bb15",
+    "publication_id": "Ni-products-aad657a1a603",
     "source_bucket": "products",
     "source_index": 80,
     "identity": {
@@ -1772,7 +1772,7 @@
       "tier": "ALL",
       "selector": "SET-NI_ELGUETA2026-FREECONT",
       "route": "SYNTH",
-      "treatment": "synth-1D-LTE-gerber",
+      "treatment": "synth-1D-NLTE-openmulti3d",
       "line_set": null,
       "indicator": null
     },
@@ -1782,7 +1782,7 @@
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-32e049c96234",
+    "publication_id": "Ni-products-563be5d36d34",
     "source_bucket": "products",
     "source_index": 81,
     "identity": {
@@ -1794,17 +1794,17 @@
       "tier": "ALL",
       "selector": "SET-NI_ELGUETA2026-FREECONT",
       "route": "SYNTH",
-      "treatment": "synth-1D-LTE-openmulti3d",
+      "treatment": "synth-mean3D-LTE-gerber-stagger",
       "line_set": null,
       "indicator": null
     },
-    "disposition": "products",
+    "disposition": "EXPERIMENTAL-NOT-ADOPTED",
     "quarantine_codes": [],
     "visible": true,
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-e4b93f458b90",
+    "publication_id": "Ni-products-66f30c703dc6",
     "source_bucket": "products",
     "source_index": 82,
     "identity": {
@@ -1816,50 +1816,6 @@
       "tier": "ALL",
       "selector": "SET-NI_ELGUETA2026-FREECONT",
       "route": "SYNTH",
-      "treatment": "synth-1D-NLTE-openmulti3d",
-      "line_set": null,
-      "indicator": null
-    },
-    "disposition": "products",
-    "quarantine_codes": [],
-    "visible": true,
-    "omission_reason": ""
-  },
-  {
-    "publication_id": "Ni-products-823c6c6de235",
-    "source_bucket": "products",
-    "source_index": 83,
-    "identity": {
-      "element": "Ni",
-      "ion": "I",
-      "band": "NIR",
-      "instrument": "kpno_solar_atlas",
-      "holding": "solar_kpno_molecfit_corrected",
-      "tier": "ALL",
-      "selector": "SET-NI_ELGUETA2026-FREECONT",
-      "route": "SYNTH",
-      "treatment": "synth-mean3D-LTE-gerber-stagger",
-      "line_set": null,
-      "indicator": null
-    },
-    "disposition": "EXPERIMENTAL-NOT-ADOPTED",
-    "quarantine_codes": [],
-    "visible": true,
-    "omission_reason": ""
-  },
-  {
-    "publication_id": "Ni-products-e5df49c818a5",
-    "source_bucket": "products",
-    "source_index": 84,
-    "identity": {
-      "element": "Ni",
-      "ion": "I",
-      "band": "NIR",
-      "instrument": "kpno_solar_atlas",
-      "holding": "solar_kpno_molecfit_corrected",
-      "tier": "ALL",
-      "selector": "SET-NI_ELGUETA2026-FREECONT",
-      "route": "SYNTH",
       "treatment": "synth-mean3D-NLTE-gerber-stagger",
       "line_set": null,
       "indicator": null
@@ -1870,7 +1826,51 @@
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-1d2fe2071ee4",
+    "publication_id": "Ni-products-3106c20f39cd",
+    "source_bucket": "products",
+    "source_index": 83,
+    "identity": {
+      "element": "Ni",
+      "ion": "I",
+      "band": "NIR",
+      "instrument": "kpno_solar_atlas",
+      "holding": "solar_kpno_molecfit_corrected",
+      "tier": "ALL",
+      "selector": "SET-NI_ELGUETA2026",
+      "route": "SYNTH",
+      "treatment": "1D-LTE",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "products",
+    "quarantine_codes": [],
+    "visible": true,
+    "omission_reason": ""
+  },
+  {
+    "publication_id": "Ni-products-6caec3812cfb",
+    "source_bucket": "products",
+    "source_index": 84,
+    "identity": {
+      "element": "Ni",
+      "ion": "I",
+      "band": "NIR",
+      "instrument": "kpno_solar_atlas",
+      "holding": "solar_kpno_molecfit_corrected",
+      "tier": "ALL",
+      "selector": "SET-NI_ELGUETA2026",
+      "route": "SYNTH",
+      "treatment": "ENGINE-B-NLTE",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "products",
+    "quarantine_codes": [],
+    "visible": true,
+    "omission_reason": ""
+  },
+  {
+    "publication_id": "Ni-products-5d39ba60a7a4",
     "source_bucket": "products",
     "source_index": 85,
     "identity": {
@@ -1882,7 +1882,7 @@
       "tier": "ALL",
       "selector": "SET-NI_ELGUETA2026",
       "route": "SYNTH",
-      "treatment": "1D-LTE",
+      "treatment": "synth-1D-LTE-gerber",
       "line_set": null,
       "indicator": null
     },
@@ -1892,7 +1892,7 @@
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-a77a12feab14",
+    "publication_id": "Ni-products-86461116f85c",
     "source_bucket": "products",
     "source_index": 86,
     "identity": {
@@ -1904,7 +1904,7 @@
       "tier": "ALL",
       "selector": "SET-NI_ELGUETA2026",
       "route": "SYNTH",
-      "treatment": "ENGINE-B-NLTE",
+      "treatment": "synth-1D-LTE-openmulti3d",
       "line_set": null,
       "indicator": null
     },
@@ -1914,7 +1914,7 @@
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-a724bf01d4b1",
+    "publication_id": "Ni-products-65ff4883caae",
     "source_bucket": "products",
     "source_index": 87,
     "identity": {
@@ -1926,7 +1926,7 @@
       "tier": "ALL",
       "selector": "SET-NI_ELGUETA2026",
       "route": "SYNTH",
-      "treatment": "synth-1D-LTE-gerber",
+      "treatment": "synth-1D-NLTE-openmulti3d",
       "line_set": null,
       "indicator": null
     },
@@ -1936,7 +1936,7 @@
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-2a9967dc65e9",
+    "publication_id": "Ni-products-5867fd9a5ec0",
     "source_bucket": "products",
     "source_index": 88,
     "identity": {
@@ -1948,17 +1948,17 @@
       "tier": "ALL",
       "selector": "SET-NI_ELGUETA2026",
       "route": "SYNTH",
-      "treatment": "synth-1D-LTE-openmulti3d",
+      "treatment": "synth-mean3D-LTE-gerber-stagger",
       "line_set": null,
       "indicator": null
     },
-    "disposition": "products",
+    "disposition": "EXPERIMENTAL-NOT-ADOPTED",
     "quarantine_codes": [],
     "visible": true,
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-b4c812d20242",
+    "publication_id": "Ni-products-ed7f838c7b0b",
     "source_bucket": "products",
     "source_index": 89,
     "identity": {
@@ -1970,50 +1970,6 @@
       "tier": "ALL",
       "selector": "SET-NI_ELGUETA2026",
       "route": "SYNTH",
-      "treatment": "synth-1D-NLTE-openmulti3d",
-      "line_set": null,
-      "indicator": null
-    },
-    "disposition": "products",
-    "quarantine_codes": [],
-    "visible": true,
-    "omission_reason": ""
-  },
-  {
-    "publication_id": "Ni-products-23668ee6a826",
-    "source_bucket": "products",
-    "source_index": 90,
-    "identity": {
-      "element": "Ni",
-      "ion": "I",
-      "band": "NIR",
-      "instrument": "kpno_solar_atlas",
-      "holding": "solar_kpno_molecfit_corrected",
-      "tier": "ALL",
-      "selector": "SET-NI_ELGUETA2026",
-      "route": "SYNTH",
-      "treatment": "synth-mean3D-LTE-gerber-stagger",
-      "line_set": null,
-      "indicator": null
-    },
-    "disposition": "EXPERIMENTAL-NOT-ADOPTED",
-    "quarantine_codes": [],
-    "visible": true,
-    "omission_reason": ""
-  },
-  {
-    "publication_id": "Ni-products-4bd881ea3637",
-    "source_bucket": "products",
-    "source_index": 91,
-    "identity": {
-      "element": "Ni",
-      "ion": "I",
-      "band": "NIR",
-      "instrument": "kpno_solar_atlas",
-      "holding": "solar_kpno_molecfit_corrected",
-      "tier": "ALL",
-      "selector": "SET-NI_ELGUETA2026",
-      "route": "SYNTH",
       "treatment": "synth-mean3D-NLTE-gerber-stagger",
       "line_set": null,
       "indicator": null
@@ -2024,7 +1980,51 @@
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-78ef4920e66a",
+    "publication_id": "Ni-products-98cf153f9ec5",
+    "source_bucket": "products",
+    "source_index": 90,
+    "identity": {
+      "element": "Ni",
+      "ion": "I",
+      "band": "VIS",
+      "instrument": "harps",
+      "holding": "solar_harps_molecfit_corrected",
+      "tier": "ALL",
+      "selector": "SET-NI_AGSS21",
+      "route": "SYNTH",
+      "treatment": "1D-LTE",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "products",
+    "quarantine_codes": [],
+    "visible": true,
+    "omission_reason": ""
+  },
+  {
+    "publication_id": "Ni-products-6dce00998828",
+    "source_bucket": "products",
+    "source_index": 91,
+    "identity": {
+      "element": "Ni",
+      "ion": "I",
+      "band": "VIS",
+      "instrument": "harps",
+      "holding": "solar_harps_molecfit_corrected",
+      "tier": "ALL",
+      "selector": "SET-NI_AGSS21",
+      "route": "SYNTH",
+      "treatment": "ENGINE-B-NLTE",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "products",
+    "quarantine_codes": [],
+    "visible": true,
+    "omission_reason": ""
+  },
+  {
+    "publication_id": "Ni-products-66a059af263b",
     "source_bucket": "products",
     "source_index": 92,
     "identity": {
@@ -2036,7 +2036,7 @@
       "tier": "ALL",
       "selector": "SET-NI_AGSS21",
       "route": "SYNTH",
-      "treatment": "1D-LTE",
+      "treatment": "synth-1D-LTE-gerber",
       "line_set": null,
       "indicator": null
     },
@@ -2046,7 +2046,7 @@
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-9e25a54ab9bb",
+    "publication_id": "Ni-products-4061e1f71818",
     "source_bucket": "products",
     "source_index": 93,
     "identity": {
@@ -2058,7 +2058,7 @@
       "tier": "ALL",
       "selector": "SET-NI_AGSS21",
       "route": "SYNTH",
-      "treatment": "ENGINE-B-NLTE",
+      "treatment": "synth-1D-LTE-openmulti3d",
       "line_set": null,
       "indicator": null
     },
@@ -2068,7 +2068,7 @@
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-ff4cc8cbfa4e",
+    "publication_id": "Ni-products-4202e25348d8",
     "source_bucket": "products",
     "source_index": 94,
     "identity": {
@@ -2080,7 +2080,7 @@
       "tier": "ALL",
       "selector": "SET-NI_AGSS21",
       "route": "SYNTH",
-      "treatment": "synth-1D-LTE-gerber",
+      "treatment": "synth-1D-NLTE-openmulti3d",
       "line_set": null,
       "indicator": null
     },
@@ -2090,7 +2090,7 @@
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-da9069048011",
+    "publication_id": "Ni-products-eadc191d8049",
     "source_bucket": "products",
     "source_index": 95,
     "identity": {
@@ -2102,17 +2102,17 @@
       "tier": "ALL",
       "selector": "SET-NI_AGSS21",
       "route": "SYNTH",
-      "treatment": "synth-1D-LTE-openmulti3d",
+      "treatment": "synth-mean3D-LTE-gerber-stagger",
       "line_set": null,
       "indicator": null
     },
-    "disposition": "products",
+    "disposition": "EXPERIMENTAL-NOT-ADOPTED",
     "quarantine_codes": [],
     "visible": true,
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-eb8e2331767e",
+    "publication_id": "Ni-products-fd6fb9249c1b",
     "source_bucket": "products",
     "source_index": 96,
     "identity": {
@@ -2124,50 +2124,6 @@
       "tier": "ALL",
       "selector": "SET-NI_AGSS21",
       "route": "SYNTH",
-      "treatment": "synth-1D-NLTE-openmulti3d",
-      "line_set": null,
-      "indicator": null
-    },
-    "disposition": "products",
-    "quarantine_codes": [],
-    "visible": true,
-    "omission_reason": ""
-  },
-  {
-    "publication_id": "Ni-products-c88a82f86ea4",
-    "source_bucket": "products",
-    "source_index": 97,
-    "identity": {
-      "element": "Ni",
-      "ion": "I",
-      "band": "VIS",
-      "instrument": "harps",
-      "holding": "solar_harps_molecfit_corrected",
-      "tier": "ALL",
-      "selector": "SET-NI_AGSS21",
-      "route": "SYNTH",
-      "treatment": "synth-mean3D-LTE-gerber-stagger",
-      "line_set": null,
-      "indicator": null
-    },
-    "disposition": "EXPERIMENTAL-NOT-ADOPTED",
-    "quarantine_codes": [],
-    "visible": true,
-    "omission_reason": ""
-  },
-  {
-    "publication_id": "Ni-products-fe8ff08cc47a",
-    "source_bucket": "products",
-    "source_index": 98,
-    "identity": {
-      "element": "Ni",
-      "ion": "I",
-      "band": "VIS",
-      "instrument": "harps",
-      "holding": "solar_harps_molecfit_corrected",
-      "tier": "ALL",
-      "selector": "SET-NI_AGSS21",
-      "route": "SYNTH",
       "treatment": "synth-mean3D-NLTE-gerber-stagger",
       "line_set": null,
       "indicator": null
@@ -2178,7 +2134,51 @@
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-44b43c7754f8",
+    "publication_id": "Ni-products-ff2751585b63",
+    "source_bucket": "products",
+    "source_index": 97,
+    "identity": {
+      "element": "Ni",
+      "ion": "I",
+      "band": "VIS",
+      "instrument": "harps",
+      "holding": "solar_harps_molecfit_corrected",
+      "tier": "DEEPGRADED",
+      "selector": "DEEPGRADED",
+      "route": "SYNTH",
+      "treatment": "1D-LTE",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "products",
+    "quarantine_codes": [],
+    "visible": true,
+    "omission_reason": ""
+  },
+  {
+    "publication_id": "Ni-products-e12aa2131e6f",
+    "source_bucket": "products",
+    "source_index": 98,
+    "identity": {
+      "element": "Ni",
+      "ion": "I",
+      "band": "VIS",
+      "instrument": "harps",
+      "holding": "solar_harps_molecfit_corrected",
+      "tier": "DEEPGRADED",
+      "selector": "DEEPGRADED",
+      "route": "SYNTH",
+      "treatment": "ENGINE-B-NLTE",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "products",
+    "quarantine_codes": [],
+    "visible": true,
+    "omission_reason": ""
+  },
+  {
+    "publication_id": "Ni-products-6edbb806c57d",
     "source_bucket": "products",
     "source_index": 99,
     "identity": {
@@ -2190,7 +2190,7 @@
       "tier": "DEEPGRADED",
       "selector": "DEEPGRADED",
       "route": "SYNTH",
-      "treatment": "1D-LTE",
+      "treatment": "synth-1D-LTE-gerber",
       "line_set": null,
       "indicator": null
     },
@@ -2200,7 +2200,7 @@
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-c58e9b8025ab",
+    "publication_id": "Ni-products-547ce035920c",
     "source_bucket": "products",
     "source_index": 100,
     "identity": {
@@ -2212,7 +2212,7 @@
       "tier": "DEEPGRADED",
       "selector": "DEEPGRADED",
       "route": "SYNTH",
-      "treatment": "ENGINE-B-NLTE",
+      "treatment": "synth-1D-LTE-openmulti3d",
       "line_set": null,
       "indicator": null
     },
@@ -2222,7 +2222,7 @@
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-9fffbcb67b39",
+    "publication_id": "Ni-products-769007253dae",
     "source_bucket": "products",
     "source_index": 101,
     "identity": {
@@ -2234,7 +2234,7 @@
       "tier": "DEEPGRADED",
       "selector": "DEEPGRADED",
       "route": "SYNTH",
-      "treatment": "synth-1D-LTE-gerber",
+      "treatment": "synth-1D-NLTE-openmulti3d",
       "line_set": null,
       "indicator": null
     },
@@ -2244,7 +2244,7 @@
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-654e4b7516d6",
+    "publication_id": "Ni-products-353c91d9b6ed",
     "source_bucket": "products",
     "source_index": 102,
     "identity": {
@@ -2256,17 +2256,17 @@
       "tier": "DEEPGRADED",
       "selector": "DEEPGRADED",
       "route": "SYNTH",
-      "treatment": "synth-1D-LTE-openmulti3d",
+      "treatment": "synth-mean3D-LTE-gerber-stagger",
       "line_set": null,
       "indicator": null
     },
-    "disposition": "products",
+    "disposition": "EXPERIMENTAL-NOT-ADOPTED",
     "quarantine_codes": [],
     "visible": true,
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-4eccc6180bc3",
+    "publication_id": "Ni-products-d90f42271607",
     "source_bucket": "products",
     "source_index": 103,
     "identity": {
@@ -2278,50 +2278,6 @@
       "tier": "DEEPGRADED",
       "selector": "DEEPGRADED",
       "route": "SYNTH",
-      "treatment": "synth-1D-NLTE-openmulti3d",
-      "line_set": null,
-      "indicator": null
-    },
-    "disposition": "products",
-    "quarantine_codes": [],
-    "visible": true,
-    "omission_reason": ""
-  },
-  {
-    "publication_id": "Ni-products-9f8554489ed7",
-    "source_bucket": "products",
-    "source_index": 104,
-    "identity": {
-      "element": "Ni",
-      "ion": "I",
-      "band": "VIS",
-      "instrument": "harps",
-      "holding": "solar_harps_molecfit_corrected",
-      "tier": "DEEPGRADED",
-      "selector": "DEEPGRADED",
-      "route": "SYNTH",
-      "treatment": "synth-mean3D-LTE-gerber-stagger",
-      "line_set": null,
-      "indicator": null
-    },
-    "disposition": "EXPERIMENTAL-NOT-ADOPTED",
-    "quarantine_codes": [],
-    "visible": true,
-    "omission_reason": ""
-  },
-  {
-    "publication_id": "Ni-products-957117cf7626",
-    "source_bucket": "products",
-    "source_index": 105,
-    "identity": {
-      "element": "Ni",
-      "ion": "I",
-      "band": "VIS",
-      "instrument": "harps",
-      "holding": "solar_harps_molecfit_corrected",
-      "tier": "DEEPGRADED",
-      "selector": "DEEPGRADED",
-      "route": "SYNTH",
       "treatment": "synth-mean3D-NLTE-gerber-stagger",
       "line_set": null,
       "indicator": null
@@ -2332,7 +2288,51 @@
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-f008917074eb",
+    "publication_id": "Ni-products-24f642d0e345",
+    "source_bucket": "products",
+    "source_index": 104,
+    "identity": {
+      "element": "Ni",
+      "ion": "I",
+      "band": "VIS",
+      "instrument": "harps",
+      "holding": "solar_harps_molecfit_corrected",
+      "tier": "GRADED",
+      "selector": "GRADED",
+      "route": "SYNTH",
+      "treatment": "1D-LTE",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "products",
+    "quarantine_codes": [],
+    "visible": true,
+    "omission_reason": ""
+  },
+  {
+    "publication_id": "Ni-products-d3c39c0cc255",
+    "source_bucket": "products",
+    "source_index": 105,
+    "identity": {
+      "element": "Ni",
+      "ion": "I",
+      "band": "VIS",
+      "instrument": "harps",
+      "holding": "solar_harps_molecfit_corrected",
+      "tier": "GRADED",
+      "selector": "GRADED",
+      "route": "SYNTH",
+      "treatment": "ENGINE-B-NLTE",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "products",
+    "quarantine_codes": [],
+    "visible": true,
+    "omission_reason": ""
+  },
+  {
+    "publication_id": "Ni-products-aa53acb78b67",
     "source_bucket": "products",
     "source_index": 106,
     "identity": {
@@ -2344,7 +2344,7 @@
       "tier": "GRADED",
       "selector": "GRADED",
       "route": "SYNTH",
-      "treatment": "1D-LTE",
+      "treatment": "synth-1D-LTE-gerber",
       "line_set": null,
       "indicator": null
     },
@@ -2354,7 +2354,7 @@
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-9f020dcbccb7",
+    "publication_id": "Ni-products-3b417b86f8aa",
     "source_bucket": "products",
     "source_index": 107,
     "identity": {
@@ -2366,7 +2366,7 @@
       "tier": "GRADED",
       "selector": "GRADED",
       "route": "SYNTH",
-      "treatment": "ENGINE-B-NLTE",
+      "treatment": "synth-1D-LTE-openmulti3d",
       "line_set": null,
       "indicator": null
     },
@@ -2376,7 +2376,7 @@
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-b9506d0ff86c",
+    "publication_id": "Ni-products-87fa2acb1997",
     "source_bucket": "products",
     "source_index": 108,
     "identity": {
@@ -2388,7 +2388,7 @@
       "tier": "GRADED",
       "selector": "GRADED",
       "route": "SYNTH",
-      "treatment": "synth-1D-LTE-gerber",
+      "treatment": "synth-1D-NLTE-openmulti3d",
       "line_set": null,
       "indicator": null
     },
@@ -2398,7 +2398,7 @@
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-def8c0f1d7e5",
+    "publication_id": "Ni-products-a83794a2a5da",
     "source_bucket": "products",
     "source_index": 109,
     "identity": {
@@ -2410,17 +2410,17 @@
       "tier": "GRADED",
       "selector": "GRADED",
       "route": "SYNTH",
-      "treatment": "synth-1D-LTE-openmulti3d",
+      "treatment": "synth-mean3D-LTE-gerber-stagger",
       "line_set": null,
       "indicator": null
     },
-    "disposition": "products",
+    "disposition": "EXPERIMENTAL-NOT-ADOPTED",
     "quarantine_codes": [],
     "visible": true,
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-0cb70693affc",
+    "publication_id": "Ni-products-5bf30b6b1046",
     "source_bucket": "products",
     "source_index": 110,
     "identity": {
@@ -2432,50 +2432,6 @@
       "tier": "GRADED",
       "selector": "GRADED",
       "route": "SYNTH",
-      "treatment": "synth-1D-NLTE-openmulti3d",
-      "line_set": null,
-      "indicator": null
-    },
-    "disposition": "products",
-    "quarantine_codes": [],
-    "visible": true,
-    "omission_reason": ""
-  },
-  {
-    "publication_id": "Ni-products-d13ca86f7a94",
-    "source_bucket": "products",
-    "source_index": 111,
-    "identity": {
-      "element": "Ni",
-      "ion": "I",
-      "band": "VIS",
-      "instrument": "harps",
-      "holding": "solar_harps_molecfit_corrected",
-      "tier": "GRADED",
-      "selector": "GRADED",
-      "route": "SYNTH",
-      "treatment": "synth-mean3D-LTE-gerber-stagger",
-      "line_set": null,
-      "indicator": null
-    },
-    "disposition": "EXPERIMENTAL-NOT-ADOPTED",
-    "quarantine_codes": [],
-    "visible": true,
-    "omission_reason": ""
-  },
-  {
-    "publication_id": "Ni-products-485ff9d911bf",
-    "source_bucket": "products",
-    "source_index": 112,
-    "identity": {
-      "element": "Ni",
-      "ion": "I",
-      "band": "VIS",
-      "instrument": "harps",
-      "holding": "solar_harps_molecfit_corrected",
-      "tier": "GRADED",
-      "selector": "GRADED",
-      "route": "SYNTH",
       "treatment": "synth-mean3D-NLTE-gerber-stagger",
       "line_set": null,
       "indicator": null
@@ -2486,7 +2442,51 @@
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-1e8f6092204f",
+    "publication_id": "Ni-products-62f4aa900571",
+    "source_bucket": "products",
+    "source_index": 111,
+    "identity": {
+      "element": "Ni",
+      "ion": "I",
+      "band": "VIS",
+      "instrument": "harps",
+      "holding": "solar_harps_molecfit_corrected",
+      "tier": "REFERENCE",
+      "selector": "REFERENCE",
+      "route": "SYNTH",
+      "treatment": "1D-LTE",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "products",
+    "quarantine_codes": [],
+    "visible": true,
+    "omission_reason": ""
+  },
+  {
+    "publication_id": "Ni-products-42e7d5c7b942",
+    "source_bucket": "products",
+    "source_index": 112,
+    "identity": {
+      "element": "Ni",
+      "ion": "I",
+      "band": "VIS",
+      "instrument": "harps",
+      "holding": "solar_harps_molecfit_corrected",
+      "tier": "REFERENCE",
+      "selector": "REFERENCE",
+      "route": "SYNTH",
+      "treatment": "ENGINE-B-NLTE",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "products",
+    "quarantine_codes": [],
+    "visible": true,
+    "omission_reason": ""
+  },
+  {
+    "publication_id": "Ni-products-eedba77924ea",
     "source_bucket": "products",
     "source_index": 113,
     "identity": {
@@ -2498,7 +2498,7 @@
       "tier": "REFERENCE",
       "selector": "REFERENCE",
       "route": "SYNTH",
-      "treatment": "1D-LTE",
+      "treatment": "synth-1D-LTE-gerber",
       "line_set": null,
       "indicator": null
     },
@@ -2508,7 +2508,7 @@
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-397da7217db4",
+    "publication_id": "Ni-products-7e556d56cad1",
     "source_bucket": "products",
     "source_index": 114,
     "identity": {
@@ -2520,7 +2520,7 @@
       "tier": "REFERENCE",
       "selector": "REFERENCE",
       "route": "SYNTH",
-      "treatment": "ENGINE-B-NLTE",
+      "treatment": "synth-1D-LTE-openmulti3d",
       "line_set": null,
       "indicator": null
     },
@@ -2530,7 +2530,7 @@
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-4ce819079bd2",
+    "publication_id": "Ni-products-bffefef3f368",
     "source_bucket": "products",
     "source_index": 115,
     "identity": {
@@ -2542,7 +2542,7 @@
       "tier": "REFERENCE",
       "selector": "REFERENCE",
       "route": "SYNTH",
-      "treatment": "synth-1D-LTE-gerber",
+      "treatment": "synth-1D-NLTE-openmulti3d",
       "line_set": null,
       "indicator": null
     },
@@ -2552,7 +2552,7 @@
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-191d32571d01",
+    "publication_id": "Ni-products-1c37f71876bc",
     "source_bucket": "products",
     "source_index": 116,
     "identity": {
@@ -2564,17 +2564,17 @@
       "tier": "REFERENCE",
       "selector": "REFERENCE",
       "route": "SYNTH",
-      "treatment": "synth-1D-LTE-openmulti3d",
+      "treatment": "synth-mean3D-LTE-gerber-stagger",
       "line_set": null,
       "indicator": null
     },
-    "disposition": "products",
+    "disposition": "EXPERIMENTAL-NOT-ADOPTED",
     "quarantine_codes": [],
     "visible": true,
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-d5e742604b74",
+    "publication_id": "Ni-products-de1b38d95151",
     "source_bucket": "products",
     "source_index": 117,
     "identity": {
@@ -2586,50 +2586,6 @@
       "tier": "REFERENCE",
       "selector": "REFERENCE",
       "route": "SYNTH",
-      "treatment": "synth-1D-NLTE-openmulti3d",
-      "line_set": null,
-      "indicator": null
-    },
-    "disposition": "products",
-    "quarantine_codes": [],
-    "visible": true,
-    "omission_reason": ""
-  },
-  {
-    "publication_id": "Ni-products-c911c11e7451",
-    "source_bucket": "products",
-    "source_index": 118,
-    "identity": {
-      "element": "Ni",
-      "ion": "I",
-      "band": "VIS",
-      "instrument": "harps",
-      "holding": "solar_harps_molecfit_corrected",
-      "tier": "REFERENCE",
-      "selector": "REFERENCE",
-      "route": "SYNTH",
-      "treatment": "synth-mean3D-LTE-gerber-stagger",
-      "line_set": null,
-      "indicator": null
-    },
-    "disposition": "EXPERIMENTAL-NOT-ADOPTED",
-    "quarantine_codes": [],
-    "visible": true,
-    "omission_reason": ""
-  },
-  {
-    "publication_id": "Ni-products-2084379de144",
-    "source_bucket": "products",
-    "source_index": 119,
-    "identity": {
-      "element": "Ni",
-      "ion": "I",
-      "band": "VIS",
-      "instrument": "harps",
-      "holding": "solar_harps_molecfit_corrected",
-      "tier": "REFERENCE",
-      "selector": "REFERENCE",
-      "route": "SYNTH",
       "treatment": "synth-mean3D-NLTE-gerber-stagger",
       "line_set": null,
       "indicator": null
@@ -2640,7 +2596,51 @@
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-161c73bd087d",
+    "publication_id": "Ni-products-38ccab494380",
+    "source_bucket": "products",
+    "source_index": 118,
+    "identity": {
+      "element": "Ni",
+      "ion": "I",
+      "band": "VIS",
+      "instrument": "kpno_solar_atlas",
+      "holding": "solar_kpno_kurucz2005_corrected",
+      "tier": "ALL",
+      "selector": "SET-NI_AGSS21",
+      "route": "SYNTH",
+      "treatment": "1D-LTE",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "products",
+    "quarantine_codes": [],
+    "visible": true,
+    "omission_reason": ""
+  },
+  {
+    "publication_id": "Ni-products-c816df7291b6",
+    "source_bucket": "products",
+    "source_index": 119,
+    "identity": {
+      "element": "Ni",
+      "ion": "I",
+      "band": "VIS",
+      "instrument": "kpno_solar_atlas",
+      "holding": "solar_kpno_kurucz2005_corrected",
+      "tier": "ALL",
+      "selector": "SET-NI_AGSS21",
+      "route": "SYNTH",
+      "treatment": "ENGINE-B-NLTE",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "products",
+    "quarantine_codes": [],
+    "visible": true,
+    "omission_reason": ""
+  },
+  {
+    "publication_id": "Ni-products-41c49414fb82",
     "source_bucket": "products",
     "source_index": 120,
     "identity": {
@@ -2652,7 +2652,7 @@
       "tier": "ALL",
       "selector": "SET-NI_AGSS21",
       "route": "SYNTH",
-      "treatment": "1D-LTE",
+      "treatment": "synth-1D-LTE-gerber",
       "line_set": null,
       "indicator": null
     },
@@ -2662,7 +2662,7 @@
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-6d327f514569",
+    "publication_id": "Ni-products-d99061931b59",
     "source_bucket": "products",
     "source_index": 121,
     "identity": {
@@ -2674,7 +2674,7 @@
       "tier": "ALL",
       "selector": "SET-NI_AGSS21",
       "route": "SYNTH",
-      "treatment": "ENGINE-B-NLTE",
+      "treatment": "synth-1D-LTE-openmulti3d",
       "line_set": null,
       "indicator": null
     },
@@ -2684,7 +2684,7 @@
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-4e88cfabc624",
+    "publication_id": "Ni-products-923a595823ac",
     "source_bucket": "products",
     "source_index": 122,
     "identity": {
@@ -2696,7 +2696,7 @@
       "tier": "ALL",
       "selector": "SET-NI_AGSS21",
       "route": "SYNTH",
-      "treatment": "synth-1D-LTE-gerber",
+      "treatment": "synth-1D-NLTE-openmulti3d",
       "line_set": null,
       "indicator": null
     },
@@ -2706,7 +2706,7 @@
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-6ac7eb8092d9",
+    "publication_id": "Ni-products-95c0161dbdfd",
     "source_bucket": "products",
     "source_index": 123,
     "identity": {
@@ -2718,17 +2718,17 @@
       "tier": "ALL",
       "selector": "SET-NI_AGSS21",
       "route": "SYNTH",
-      "treatment": "synth-1D-LTE-openmulti3d",
+      "treatment": "synth-mean3D-LTE-gerber-stagger",
       "line_set": null,
       "indicator": null
     },
-    "disposition": "products",
+    "disposition": "EXPERIMENTAL-NOT-ADOPTED",
     "quarantine_codes": [],
     "visible": true,
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-fbefac62b25e",
+    "publication_id": "Ni-products-7a23743d06b7",
     "source_bucket": "products",
     "source_index": 124,
     "identity": {
@@ -2740,50 +2740,6 @@
       "tier": "ALL",
       "selector": "SET-NI_AGSS21",
       "route": "SYNTH",
-      "treatment": "synth-1D-NLTE-openmulti3d",
-      "line_set": null,
-      "indicator": null
-    },
-    "disposition": "products",
-    "quarantine_codes": [],
-    "visible": true,
-    "omission_reason": ""
-  },
-  {
-    "publication_id": "Ni-products-666ad6caa1b2",
-    "source_bucket": "products",
-    "source_index": 125,
-    "identity": {
-      "element": "Ni",
-      "ion": "I",
-      "band": "VIS",
-      "instrument": "kpno_solar_atlas",
-      "holding": "solar_kpno_kurucz2005_corrected",
-      "tier": "ALL",
-      "selector": "SET-NI_AGSS21",
-      "route": "SYNTH",
-      "treatment": "synth-mean3D-LTE-gerber-stagger",
-      "line_set": null,
-      "indicator": null
-    },
-    "disposition": "EXPERIMENTAL-NOT-ADOPTED",
-    "quarantine_codes": [],
-    "visible": true,
-    "omission_reason": ""
-  },
-  {
-    "publication_id": "Ni-products-47784a127d7d",
-    "source_bucket": "products",
-    "source_index": 126,
-    "identity": {
-      "element": "Ni",
-      "ion": "I",
-      "band": "VIS",
-      "instrument": "kpno_solar_atlas",
-      "holding": "solar_kpno_kurucz2005_corrected",
-      "tier": "ALL",
-      "selector": "SET-NI_AGSS21",
-      "route": "SYNTH",
       "treatment": "synth-mean3D-NLTE-gerber-stagger",
       "line_set": null,
       "indicator": null
@@ -2794,7 +2750,51 @@
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-63deee71bc2b",
+    "publication_id": "Ni-products-382a516dc912",
+    "source_bucket": "products",
+    "source_index": 125,
+    "identity": {
+      "element": "Ni",
+      "ion": "I",
+      "band": "VIS",
+      "instrument": "kpno_solar_atlas",
+      "holding": "solar_kpno_kurucz2005_corrected",
+      "tier": "DEEPGRADED",
+      "selector": "DEEPGRADED",
+      "route": "SYNTH",
+      "treatment": "1D-LTE",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "products",
+    "quarantine_codes": [],
+    "visible": true,
+    "omission_reason": ""
+  },
+  {
+    "publication_id": "Ni-products-925b048832cc",
+    "source_bucket": "products",
+    "source_index": 126,
+    "identity": {
+      "element": "Ni",
+      "ion": "I",
+      "band": "VIS",
+      "instrument": "kpno_solar_atlas",
+      "holding": "solar_kpno_kurucz2005_corrected",
+      "tier": "DEEPGRADED",
+      "selector": "DEEPGRADED",
+      "route": "SYNTH",
+      "treatment": "ENGINE-B-NLTE",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "products",
+    "quarantine_codes": [],
+    "visible": true,
+    "omission_reason": ""
+  },
+  {
+    "publication_id": "Ni-products-a3dfab240c5e",
     "source_bucket": "products",
     "source_index": 127,
     "identity": {
@@ -2806,7 +2806,7 @@
       "tier": "DEEPGRADED",
       "selector": "DEEPGRADED",
       "route": "SYNTH",
-      "treatment": "1D-LTE",
+      "treatment": "synth-1D-LTE-gerber",
       "line_set": null,
       "indicator": null
     },
@@ -2816,7 +2816,7 @@
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-e9ab7b115246",
+    "publication_id": "Ni-products-2441fd54bfff",
     "source_bucket": "products",
     "source_index": 128,
     "identity": {
@@ -2828,7 +2828,7 @@
       "tier": "DEEPGRADED",
       "selector": "DEEPGRADED",
       "route": "SYNTH",
-      "treatment": "ENGINE-B-NLTE",
+      "treatment": "synth-1D-LTE-openmulti3d",
       "line_set": null,
       "indicator": null
     },
@@ -2838,7 +2838,7 @@
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-110d7e938ef1",
+    "publication_id": "Ni-products-3d5e130e63d5",
     "source_bucket": "products",
     "source_index": 129,
     "identity": {
@@ -2850,7 +2850,7 @@
       "tier": "DEEPGRADED",
       "selector": "DEEPGRADED",
       "route": "SYNTH",
-      "treatment": "synth-1D-LTE-gerber",
+      "treatment": "synth-1D-NLTE-openmulti3d",
       "line_set": null,
       "indicator": null
     },
@@ -2860,7 +2860,7 @@
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-997d26b7b2ca",
+    "publication_id": "Ni-products-f1845e21bf1b",
     "source_bucket": "products",
     "source_index": 130,
     "identity": {
@@ -2872,17 +2872,17 @@
       "tier": "DEEPGRADED",
       "selector": "DEEPGRADED",
       "route": "SYNTH",
-      "treatment": "synth-1D-LTE-openmulti3d",
+      "treatment": "synth-mean3D-LTE-gerber-stagger",
       "line_set": null,
       "indicator": null
     },
-    "disposition": "products",
+    "disposition": "EXPERIMENTAL-NOT-ADOPTED",
     "quarantine_codes": [],
     "visible": true,
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-993114f381ff",
+    "publication_id": "Ni-products-c4eb0e61d6d0",
     "source_bucket": "products",
     "source_index": 131,
     "identity": {
@@ -2894,50 +2894,6 @@
       "tier": "DEEPGRADED",
       "selector": "DEEPGRADED",
       "route": "SYNTH",
-      "treatment": "synth-1D-NLTE-openmulti3d",
-      "line_set": null,
-      "indicator": null
-    },
-    "disposition": "products",
-    "quarantine_codes": [],
-    "visible": true,
-    "omission_reason": ""
-  },
-  {
-    "publication_id": "Ni-products-b1d8e36e2896",
-    "source_bucket": "products",
-    "source_index": 132,
-    "identity": {
-      "element": "Ni",
-      "ion": "I",
-      "band": "VIS",
-      "instrument": "kpno_solar_atlas",
-      "holding": "solar_kpno_kurucz2005_corrected",
-      "tier": "DEEPGRADED",
-      "selector": "DEEPGRADED",
-      "route": "SYNTH",
-      "treatment": "synth-mean3D-LTE-gerber-stagger",
-      "line_set": null,
-      "indicator": null
-    },
-    "disposition": "EXPERIMENTAL-NOT-ADOPTED",
-    "quarantine_codes": [],
-    "visible": true,
-    "omission_reason": ""
-  },
-  {
-    "publication_id": "Ni-products-19a55ad9b83e",
-    "source_bucket": "products",
-    "source_index": 133,
-    "identity": {
-      "element": "Ni",
-      "ion": "I",
-      "band": "VIS",
-      "instrument": "kpno_solar_atlas",
-      "holding": "solar_kpno_kurucz2005_corrected",
-      "tier": "DEEPGRADED",
-      "selector": "DEEPGRADED",
-      "route": "SYNTH",
       "treatment": "synth-mean3D-NLTE-gerber-stagger",
       "line_set": null,
       "indicator": null
@@ -2948,7 +2904,51 @@
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-d096e0f6ef65",
+    "publication_id": "Ni-products-a002c295a706",
+    "source_bucket": "products",
+    "source_index": 132,
+    "identity": {
+      "element": "Ni",
+      "ion": "I",
+      "band": "VIS",
+      "instrument": "kpno_solar_atlas",
+      "holding": "solar_kpno_kurucz2005_corrected",
+      "tier": "GRADED",
+      "selector": "GRADED",
+      "route": "SYNTH",
+      "treatment": "1D-LTE",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "products",
+    "quarantine_codes": [],
+    "visible": true,
+    "omission_reason": ""
+  },
+  {
+    "publication_id": "Ni-products-e0848ebf8742",
+    "source_bucket": "products",
+    "source_index": 133,
+    "identity": {
+      "element": "Ni",
+      "ion": "I",
+      "band": "VIS",
+      "instrument": "kpno_solar_atlas",
+      "holding": "solar_kpno_kurucz2005_corrected",
+      "tier": "GRADED",
+      "selector": "GRADED",
+      "route": "SYNTH",
+      "treatment": "ENGINE-B-NLTE",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "products",
+    "quarantine_codes": [],
+    "visible": true,
+    "omission_reason": ""
+  },
+  {
+    "publication_id": "Ni-products-ff895ff318bf",
     "source_bucket": "products",
     "source_index": 134,
     "identity": {
@@ -2960,7 +2960,7 @@
       "tier": "GRADED",
       "selector": "GRADED",
       "route": "SYNTH",
-      "treatment": "1D-LTE",
+      "treatment": "synth-1D-LTE-gerber",
       "line_set": null,
       "indicator": null
     },
@@ -2970,7 +2970,7 @@
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-beba322d41eb",
+    "publication_id": "Ni-products-95dd9a6c6c20",
     "source_bucket": "products",
     "source_index": 135,
     "identity": {
@@ -2982,7 +2982,7 @@
       "tier": "GRADED",
       "selector": "GRADED",
       "route": "SYNTH",
-      "treatment": "ENGINE-B-NLTE",
+      "treatment": "synth-1D-LTE-openmulti3d",
       "line_set": null,
       "indicator": null
     },
@@ -2992,7 +2992,7 @@
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-0decf976a8bd",
+    "publication_id": "Ni-products-30a0e5dd2bcf",
     "source_bucket": "products",
     "source_index": 136,
     "identity": {
@@ -3004,7 +3004,7 @@
       "tier": "GRADED",
       "selector": "GRADED",
       "route": "SYNTH",
-      "treatment": "synth-1D-LTE-gerber",
+      "treatment": "synth-1D-NLTE-openmulti3d",
       "line_set": null,
       "indicator": null
     },
@@ -3014,7 +3014,7 @@
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-c1ae29ad51c0",
+    "publication_id": "Ni-products-9ec58648ba46",
     "source_bucket": "products",
     "source_index": 137,
     "identity": {
@@ -3026,17 +3026,17 @@
       "tier": "GRADED",
       "selector": "GRADED",
       "route": "SYNTH",
-      "treatment": "synth-1D-LTE-openmulti3d",
+      "treatment": "synth-mean3D-LTE-gerber-stagger",
       "line_set": null,
       "indicator": null
     },
-    "disposition": "products",
+    "disposition": "EXPERIMENTAL-NOT-ADOPTED",
     "quarantine_codes": [],
     "visible": true,
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-ba291caf03f0",
+    "publication_id": "Ni-products-c2d64920c938",
     "source_bucket": "products",
     "source_index": 138,
     "identity": {
@@ -3048,50 +3048,6 @@
       "tier": "GRADED",
       "selector": "GRADED",
       "route": "SYNTH",
-      "treatment": "synth-1D-NLTE-openmulti3d",
-      "line_set": null,
-      "indicator": null
-    },
-    "disposition": "products",
-    "quarantine_codes": [],
-    "visible": true,
-    "omission_reason": ""
-  },
-  {
-    "publication_id": "Ni-products-f8e66723bb21",
-    "source_bucket": "products",
-    "source_index": 139,
-    "identity": {
-      "element": "Ni",
-      "ion": "I",
-      "band": "VIS",
-      "instrument": "kpno_solar_atlas",
-      "holding": "solar_kpno_kurucz2005_corrected",
-      "tier": "GRADED",
-      "selector": "GRADED",
-      "route": "SYNTH",
-      "treatment": "synth-mean3D-LTE-gerber-stagger",
-      "line_set": null,
-      "indicator": null
-    },
-    "disposition": "EXPERIMENTAL-NOT-ADOPTED",
-    "quarantine_codes": [],
-    "visible": true,
-    "omission_reason": ""
-  },
-  {
-    "publication_id": "Ni-products-cf9e721f6afb",
-    "source_bucket": "products",
-    "source_index": 140,
-    "identity": {
-      "element": "Ni",
-      "ion": "I",
-      "band": "VIS",
-      "instrument": "kpno_solar_atlas",
-      "holding": "solar_kpno_kurucz2005_corrected",
-      "tier": "GRADED",
-      "selector": "GRADED",
-      "route": "SYNTH",
       "treatment": "synth-mean3D-NLTE-gerber-stagger",
       "line_set": null,
       "indicator": null
@@ -3102,7 +3058,51 @@
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-58315beff595",
+    "publication_id": "Ni-products-48ff76c5b30f",
+    "source_bucket": "products",
+    "source_index": 139,
+    "identity": {
+      "element": "Ni",
+      "ion": "I",
+      "band": "VIS",
+      "instrument": "kpno_solar_atlas",
+      "holding": "solar_kpno_kurucz2005_corrected",
+      "tier": "REFERENCE",
+      "selector": "REFERENCE",
+      "route": "SYNTH",
+      "treatment": "1D-LTE",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "products",
+    "quarantine_codes": [],
+    "visible": true,
+    "omission_reason": ""
+  },
+  {
+    "publication_id": "Ni-products-b1b1ad1f7eda",
+    "source_bucket": "products",
+    "source_index": 140,
+    "identity": {
+      "element": "Ni",
+      "ion": "I",
+      "band": "VIS",
+      "instrument": "kpno_solar_atlas",
+      "holding": "solar_kpno_kurucz2005_corrected",
+      "tier": "REFERENCE",
+      "selector": "REFERENCE",
+      "route": "SYNTH",
+      "treatment": "ENGINE-B-NLTE",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "products",
+    "quarantine_codes": [],
+    "visible": true,
+    "omission_reason": ""
+  },
+  {
+    "publication_id": "Ni-products-c422096a6a03",
     "source_bucket": "products",
     "source_index": 141,
     "identity": {
@@ -3114,7 +3114,7 @@
       "tier": "REFERENCE",
       "selector": "REFERENCE",
       "route": "SYNTH",
-      "treatment": "1D-LTE",
+      "treatment": "synth-1D-LTE-gerber",
       "line_set": null,
       "indicator": null
     },
@@ -3124,7 +3124,7 @@
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-c11d995cb7bd",
+    "publication_id": "Ni-products-d458ec18c8a9",
     "source_bucket": "products",
     "source_index": 142,
     "identity": {
@@ -3136,7 +3136,7 @@
       "tier": "REFERENCE",
       "selector": "REFERENCE",
       "route": "SYNTH",
-      "treatment": "ENGINE-B-NLTE",
+      "treatment": "synth-1D-LTE-openmulti3d",
       "line_set": null,
       "indicator": null
     },
@@ -3146,7 +3146,7 @@
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-32e551341089",
+    "publication_id": "Ni-products-85091df36df6",
     "source_bucket": "products",
     "source_index": 143,
     "identity": {
@@ -3158,7 +3158,7 @@
       "tier": "REFERENCE",
       "selector": "REFERENCE",
       "route": "SYNTH",
-      "treatment": "synth-1D-LTE-gerber",
+      "treatment": "synth-1D-NLTE-openmulti3d",
       "line_set": null,
       "indicator": null
     },
@@ -3168,7 +3168,7 @@
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-d6faea650ce7",
+    "publication_id": "Ni-products-3b28af91b7ed",
     "source_bucket": "products",
     "source_index": 144,
     "identity": {
@@ -3180,17 +3180,17 @@
       "tier": "REFERENCE",
       "selector": "REFERENCE",
       "route": "SYNTH",
-      "treatment": "synth-1D-LTE-openmulti3d",
+      "treatment": "synth-mean3D-LTE-gerber-stagger",
       "line_set": null,
       "indicator": null
     },
-    "disposition": "products",
+    "disposition": "EXPERIMENTAL-NOT-ADOPTED",
     "quarantine_codes": [],
     "visible": true,
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-cd16b824b83a",
+    "publication_id": "Ni-products-fd3e7fd86f44",
     "source_bucket": "products",
     "source_index": 145,
     "identity": {
@@ -3202,50 +3202,6 @@
       "tier": "REFERENCE",
       "selector": "REFERENCE",
       "route": "SYNTH",
-      "treatment": "synth-1D-NLTE-openmulti3d",
-      "line_set": null,
-      "indicator": null
-    },
-    "disposition": "products",
-    "quarantine_codes": [],
-    "visible": true,
-    "omission_reason": ""
-  },
-  {
-    "publication_id": "Ni-products-1dbe520a0470",
-    "source_bucket": "products",
-    "source_index": 146,
-    "identity": {
-      "element": "Ni",
-      "ion": "I",
-      "band": "VIS",
-      "instrument": "kpno_solar_atlas",
-      "holding": "solar_kpno_kurucz2005_corrected",
-      "tier": "REFERENCE",
-      "selector": "REFERENCE",
-      "route": "SYNTH",
-      "treatment": "synth-mean3D-LTE-gerber-stagger",
-      "line_set": null,
-      "indicator": null
-    },
-    "disposition": "EXPERIMENTAL-NOT-ADOPTED",
-    "quarantine_codes": [],
-    "visible": true,
-    "omission_reason": ""
-  },
-  {
-    "publication_id": "Ni-products-296f46a8f4d8",
-    "source_bucket": "products",
-    "source_index": 147,
-    "identity": {
-      "element": "Ni",
-      "ion": "I",
-      "band": "VIS",
-      "instrument": "kpno_solar_atlas",
-      "holding": "solar_kpno_kurucz2005_corrected",
-      "tier": "REFERENCE",
-      "selector": "REFERENCE",
-      "route": "SYNTH",
       "treatment": "synth-mean3D-NLTE-gerber-stagger",
       "line_set": null,
       "indicator": null
@@ -3256,7 +3212,51 @@
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-f3cf797d9923",
+    "publication_id": "Ni-products-513b4b4b4591",
+    "source_bucket": "products",
+    "source_index": 146,
+    "identity": {
+      "element": "Ni",
+      "ion": "I",
+      "band": "VIS",
+      "instrument": "kpno_solar_atlas",
+      "holding": "solar_kpno_molecfit_corrected",
+      "tier": "ALL",
+      "selector": "SET-NI_AGSS21",
+      "route": "SYNTH",
+      "treatment": "1D-LTE",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "products",
+    "quarantine_codes": [],
+    "visible": true,
+    "omission_reason": ""
+  },
+  {
+    "publication_id": "Ni-products-a6d69bcb67f2",
+    "source_bucket": "products",
+    "source_index": 147,
+    "identity": {
+      "element": "Ni",
+      "ion": "I",
+      "band": "VIS",
+      "instrument": "kpno_solar_atlas",
+      "holding": "solar_kpno_molecfit_corrected",
+      "tier": "ALL",
+      "selector": "SET-NI_AGSS21",
+      "route": "SYNTH",
+      "treatment": "ENGINE-B-NLTE",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "products",
+    "quarantine_codes": [],
+    "visible": true,
+    "omission_reason": ""
+  },
+  {
+    "publication_id": "Ni-products-1f19c96a00a2",
     "source_bucket": "products",
     "source_index": 148,
     "identity": {
@@ -3268,7 +3268,7 @@
       "tier": "ALL",
       "selector": "SET-NI_AGSS21",
       "route": "SYNTH",
-      "treatment": "1D-LTE",
+      "treatment": "synth-1D-LTE-gerber",
       "line_set": null,
       "indicator": null
     },
@@ -3278,7 +3278,7 @@
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-2ab45e1a4f03",
+    "publication_id": "Ni-products-e49aff515cc1",
     "source_bucket": "products",
     "source_index": 149,
     "identity": {
@@ -3290,7 +3290,7 @@
       "tier": "ALL",
       "selector": "SET-NI_AGSS21",
       "route": "SYNTH",
-      "treatment": "ENGINE-B-NLTE",
+      "treatment": "synth-1D-LTE-openmulti3d",
       "line_set": null,
       "indicator": null
     },
@@ -3300,7 +3300,7 @@
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-ec7239b354d1",
+    "publication_id": "Ni-products-7ba50923e133",
     "source_bucket": "products",
     "source_index": 150,
     "identity": {
@@ -3312,7 +3312,7 @@
       "tier": "ALL",
       "selector": "SET-NI_AGSS21",
       "route": "SYNTH",
-      "treatment": "synth-1D-LTE-gerber",
+      "treatment": "synth-1D-NLTE-openmulti3d",
       "line_set": null,
       "indicator": null
     },
@@ -3322,7 +3322,7 @@
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-eae9eca02a91",
+    "publication_id": "Ni-products-64d4b7162e46",
     "source_bucket": "products",
     "source_index": 151,
     "identity": {
@@ -3334,17 +3334,17 @@
       "tier": "ALL",
       "selector": "SET-NI_AGSS21",
       "route": "SYNTH",
-      "treatment": "synth-1D-LTE-openmulti3d",
+      "treatment": "synth-mean3D-LTE-gerber-stagger",
       "line_set": null,
       "indicator": null
     },
-    "disposition": "products",
+    "disposition": "EXPERIMENTAL-NOT-ADOPTED",
     "quarantine_codes": [],
     "visible": true,
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-2e03b98efe4e",
+    "publication_id": "Ni-products-94ae54abde31",
     "source_bucket": "products",
     "source_index": 152,
     "identity": {
@@ -3356,50 +3356,6 @@
       "tier": "ALL",
       "selector": "SET-NI_AGSS21",
       "route": "SYNTH",
-      "treatment": "synth-1D-NLTE-openmulti3d",
-      "line_set": null,
-      "indicator": null
-    },
-    "disposition": "products",
-    "quarantine_codes": [],
-    "visible": true,
-    "omission_reason": ""
-  },
-  {
-    "publication_id": "Ni-products-e019aa973739",
-    "source_bucket": "products",
-    "source_index": 153,
-    "identity": {
-      "element": "Ni",
-      "ion": "I",
-      "band": "VIS",
-      "instrument": "kpno_solar_atlas",
-      "holding": "solar_kpno_molecfit_corrected",
-      "tier": "ALL",
-      "selector": "SET-NI_AGSS21",
-      "route": "SYNTH",
-      "treatment": "synth-mean3D-LTE-gerber-stagger",
-      "line_set": null,
-      "indicator": null
-    },
-    "disposition": "EXPERIMENTAL-NOT-ADOPTED",
-    "quarantine_codes": [],
-    "visible": true,
-    "omission_reason": ""
-  },
-  {
-    "publication_id": "Ni-products-fd19445c8f94",
-    "source_bucket": "products",
-    "source_index": 154,
-    "identity": {
-      "element": "Ni",
-      "ion": "I",
-      "band": "VIS",
-      "instrument": "kpno_solar_atlas",
-      "holding": "solar_kpno_molecfit_corrected",
-      "tier": "ALL",
-      "selector": "SET-NI_AGSS21",
-      "route": "SYNTH",
       "treatment": "synth-mean3D-NLTE-gerber-stagger",
       "line_set": null,
       "indicator": null
@@ -3410,7 +3366,51 @@
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-5d34de8070af",
+    "publication_id": "Ni-products-91adcc9d5cfc",
+    "source_bucket": "products",
+    "source_index": 153,
+    "identity": {
+      "element": "Ni",
+      "ion": "I",
+      "band": "VIS",
+      "instrument": "kpno_solar_atlas",
+      "holding": "solar_kpno_molecfit_corrected",
+      "tier": "DEEPGRADED",
+      "selector": "DEEPGRADED",
+      "route": "SYNTH",
+      "treatment": "1D-LTE",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "products",
+    "quarantine_codes": [],
+    "visible": true,
+    "omission_reason": ""
+  },
+  {
+    "publication_id": "Ni-products-b06e02e8a730",
+    "source_bucket": "products",
+    "source_index": 154,
+    "identity": {
+      "element": "Ni",
+      "ion": "I",
+      "band": "VIS",
+      "instrument": "kpno_solar_atlas",
+      "holding": "solar_kpno_molecfit_corrected",
+      "tier": "DEEPGRADED",
+      "selector": "DEEPGRADED",
+      "route": "SYNTH",
+      "treatment": "ENGINE-B-NLTE",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "products",
+    "quarantine_codes": [],
+    "visible": true,
+    "omission_reason": ""
+  },
+  {
+    "publication_id": "Ni-products-e53998297d68",
     "source_bucket": "products",
     "source_index": 155,
     "identity": {
@@ -3422,7 +3422,7 @@
       "tier": "DEEPGRADED",
       "selector": "DEEPGRADED",
       "route": "SYNTH",
-      "treatment": "1D-LTE",
+      "treatment": "synth-1D-LTE-gerber",
       "line_set": null,
       "indicator": null
     },
@@ -3432,7 +3432,7 @@
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-5124e68a463b",
+    "publication_id": "Ni-products-8afc5f40fbb1",
     "source_bucket": "products",
     "source_index": 156,
     "identity": {
@@ -3444,7 +3444,7 @@
       "tier": "DEEPGRADED",
       "selector": "DEEPGRADED",
       "route": "SYNTH",
-      "treatment": "ENGINE-B-NLTE",
+      "treatment": "synth-1D-LTE-openmulti3d",
       "line_set": null,
       "indicator": null
     },
@@ -3454,7 +3454,7 @@
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-db5bf6713ed9",
+    "publication_id": "Ni-products-821f15ce11f9",
     "source_bucket": "products",
     "source_index": 157,
     "identity": {
@@ -3466,7 +3466,7 @@
       "tier": "DEEPGRADED",
       "selector": "DEEPGRADED",
       "route": "SYNTH",
-      "treatment": "synth-1D-LTE-gerber",
+      "treatment": "synth-1D-NLTE-openmulti3d",
       "line_set": null,
       "indicator": null
     },
@@ -3476,7 +3476,7 @@
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-b1b2449aed3b",
+    "publication_id": "Ni-products-eb52f6ec1eb5",
     "source_bucket": "products",
     "source_index": 158,
     "identity": {
@@ -3488,17 +3488,17 @@
       "tier": "DEEPGRADED",
       "selector": "DEEPGRADED",
       "route": "SYNTH",
-      "treatment": "synth-1D-LTE-openmulti3d",
+      "treatment": "synth-mean3D-LTE-gerber-stagger",
       "line_set": null,
       "indicator": null
     },
-    "disposition": "products",
+    "disposition": "EXPERIMENTAL-NOT-ADOPTED",
     "quarantine_codes": [],
     "visible": true,
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-6f9a2ba032d6",
+    "publication_id": "Ni-products-0b845eaa2b05",
     "source_bucket": "products",
     "source_index": 159,
     "identity": {
@@ -3510,50 +3510,6 @@
       "tier": "DEEPGRADED",
       "selector": "DEEPGRADED",
       "route": "SYNTH",
-      "treatment": "synth-1D-NLTE-openmulti3d",
-      "line_set": null,
-      "indicator": null
-    },
-    "disposition": "products",
-    "quarantine_codes": [],
-    "visible": true,
-    "omission_reason": ""
-  },
-  {
-    "publication_id": "Ni-products-c5b2cc914d0b",
-    "source_bucket": "products",
-    "source_index": 160,
-    "identity": {
-      "element": "Ni",
-      "ion": "I",
-      "band": "VIS",
-      "instrument": "kpno_solar_atlas",
-      "holding": "solar_kpno_molecfit_corrected",
-      "tier": "DEEPGRADED",
-      "selector": "DEEPGRADED",
-      "route": "SYNTH",
-      "treatment": "synth-mean3D-LTE-gerber-stagger",
-      "line_set": null,
-      "indicator": null
-    },
-    "disposition": "EXPERIMENTAL-NOT-ADOPTED",
-    "quarantine_codes": [],
-    "visible": true,
-    "omission_reason": ""
-  },
-  {
-    "publication_id": "Ni-products-31ce3d1b5cd2",
-    "source_bucket": "products",
-    "source_index": 161,
-    "identity": {
-      "element": "Ni",
-      "ion": "I",
-      "band": "VIS",
-      "instrument": "kpno_solar_atlas",
-      "holding": "solar_kpno_molecfit_corrected",
-      "tier": "DEEPGRADED",
-      "selector": "DEEPGRADED",
-      "route": "SYNTH",
       "treatment": "synth-mean3D-NLTE-gerber-stagger",
       "line_set": null,
       "indicator": null
@@ -3564,7 +3520,51 @@
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-78453e4c63f2",
+    "publication_id": "Ni-products-6ac1b0ce4d84",
+    "source_bucket": "products",
+    "source_index": 160,
+    "identity": {
+      "element": "Ni",
+      "ion": "I",
+      "band": "VIS",
+      "instrument": "kpno_solar_atlas",
+      "holding": "solar_kpno_molecfit_corrected",
+      "tier": "GRADED",
+      "selector": "GRADED",
+      "route": "SYNTH",
+      "treatment": "1D-LTE",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "products",
+    "quarantine_codes": [],
+    "visible": true,
+    "omission_reason": ""
+  },
+  {
+    "publication_id": "Ni-products-6c9eca581293",
+    "source_bucket": "products",
+    "source_index": 161,
+    "identity": {
+      "element": "Ni",
+      "ion": "I",
+      "band": "VIS",
+      "instrument": "kpno_solar_atlas",
+      "holding": "solar_kpno_molecfit_corrected",
+      "tier": "GRADED",
+      "selector": "GRADED",
+      "route": "SYNTH",
+      "treatment": "ENGINE-B-NLTE",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "products",
+    "quarantine_codes": [],
+    "visible": true,
+    "omission_reason": ""
+  },
+  {
+    "publication_id": "Ni-products-e06d3d2b98ee",
     "source_bucket": "products",
     "source_index": 162,
     "identity": {
@@ -3576,7 +3576,7 @@
       "tier": "GRADED",
       "selector": "GRADED",
       "route": "SYNTH",
-      "treatment": "1D-LTE",
+      "treatment": "synth-1D-LTE-gerber",
       "line_set": null,
       "indicator": null
     },
@@ -3586,7 +3586,7 @@
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-a86ca42b7141",
+    "publication_id": "Ni-products-657c643bda83",
     "source_bucket": "products",
     "source_index": 163,
     "identity": {
@@ -3598,7 +3598,7 @@
       "tier": "GRADED",
       "selector": "GRADED",
       "route": "SYNTH",
-      "treatment": "ENGINE-B-NLTE",
+      "treatment": "synth-1D-LTE-openmulti3d",
       "line_set": null,
       "indicator": null
     },
@@ -3608,7 +3608,7 @@
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-f9dc591a2d05",
+    "publication_id": "Ni-products-2f5b7915b32d",
     "source_bucket": "products",
     "source_index": 164,
     "identity": {
@@ -3620,7 +3620,7 @@
       "tier": "GRADED",
       "selector": "GRADED",
       "route": "SYNTH",
-      "treatment": "synth-1D-LTE-gerber",
+      "treatment": "synth-1D-NLTE-openmulti3d",
       "line_set": null,
       "indicator": null
     },
@@ -3630,7 +3630,7 @@
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-1f20984ca55b",
+    "publication_id": "Ni-products-39db516bd284",
     "source_bucket": "products",
     "source_index": 165,
     "identity": {
@@ -3642,17 +3642,17 @@
       "tier": "GRADED",
       "selector": "GRADED",
       "route": "SYNTH",
-      "treatment": "synth-1D-LTE-openmulti3d",
+      "treatment": "synth-mean3D-LTE-gerber-stagger",
       "line_set": null,
       "indicator": null
     },
-    "disposition": "products",
+    "disposition": "EXPERIMENTAL-NOT-ADOPTED",
     "quarantine_codes": [],
     "visible": true,
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-78f72abafd2e",
+    "publication_id": "Ni-products-7e66a81cd3cc",
     "source_bucket": "products",
     "source_index": 166,
     "identity": {
@@ -3664,50 +3664,6 @@
       "tier": "GRADED",
       "selector": "GRADED",
       "route": "SYNTH",
-      "treatment": "synth-1D-NLTE-openmulti3d",
-      "line_set": null,
-      "indicator": null
-    },
-    "disposition": "products",
-    "quarantine_codes": [],
-    "visible": true,
-    "omission_reason": ""
-  },
-  {
-    "publication_id": "Ni-products-b1745beacb5e",
-    "source_bucket": "products",
-    "source_index": 167,
-    "identity": {
-      "element": "Ni",
-      "ion": "I",
-      "band": "VIS",
-      "instrument": "kpno_solar_atlas",
-      "holding": "solar_kpno_molecfit_corrected",
-      "tier": "GRADED",
-      "selector": "GRADED",
-      "route": "SYNTH",
-      "treatment": "synth-mean3D-LTE-gerber-stagger",
-      "line_set": null,
-      "indicator": null
-    },
-    "disposition": "EXPERIMENTAL-NOT-ADOPTED",
-    "quarantine_codes": [],
-    "visible": true,
-    "omission_reason": ""
-  },
-  {
-    "publication_id": "Ni-products-00ebabc62362",
-    "source_bucket": "products",
-    "source_index": 168,
-    "identity": {
-      "element": "Ni",
-      "ion": "I",
-      "band": "VIS",
-      "instrument": "kpno_solar_atlas",
-      "holding": "solar_kpno_molecfit_corrected",
-      "tier": "GRADED",
-      "selector": "GRADED",
-      "route": "SYNTH",
       "treatment": "synth-mean3D-NLTE-gerber-stagger",
       "line_set": null,
       "indicator": null
@@ -3718,7 +3674,51 @@
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-e23d0f868217",
+    "publication_id": "Ni-products-afe002bb56fd",
+    "source_bucket": "products",
+    "source_index": 167,
+    "identity": {
+      "element": "Ni",
+      "ion": "I",
+      "band": "VIS",
+      "instrument": "kpno_solar_atlas",
+      "holding": "solar_kpno_molecfit_corrected",
+      "tier": "REFERENCE",
+      "selector": "REFERENCE",
+      "route": "SYNTH",
+      "treatment": "1D-LTE",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "products",
+    "quarantine_codes": [],
+    "visible": true,
+    "omission_reason": ""
+  },
+  {
+    "publication_id": "Ni-products-89e973b4ac5e",
+    "source_bucket": "products",
+    "source_index": 168,
+    "identity": {
+      "element": "Ni",
+      "ion": "I",
+      "band": "VIS",
+      "instrument": "kpno_solar_atlas",
+      "holding": "solar_kpno_molecfit_corrected",
+      "tier": "REFERENCE",
+      "selector": "REFERENCE",
+      "route": "SYNTH",
+      "treatment": "ENGINE-B-NLTE",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "products",
+    "quarantine_codes": [],
+    "visible": true,
+    "omission_reason": ""
+  },
+  {
+    "publication_id": "Ni-products-13d588b787c3",
     "source_bucket": "products",
     "source_index": 169,
     "identity": {
@@ -3730,7 +3730,7 @@
       "tier": "REFERENCE",
       "selector": "REFERENCE",
       "route": "SYNTH",
-      "treatment": "1D-LTE",
+      "treatment": "synth-1D-LTE-gerber",
       "line_set": null,
       "indicator": null
     },
@@ -3740,7 +3740,7 @@
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-9470d539294c",
+    "publication_id": "Ni-products-c6208ca9ec2a",
     "source_bucket": "products",
     "source_index": 170,
     "identity": {
@@ -3752,7 +3752,7 @@
       "tier": "REFERENCE",
       "selector": "REFERENCE",
       "route": "SYNTH",
-      "treatment": "ENGINE-B-NLTE",
+      "treatment": "synth-1D-LTE-openmulti3d",
       "line_set": null,
       "indicator": null
     },
@@ -3762,7 +3762,7 @@
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-c64a5abdfe83",
+    "publication_id": "Ni-products-7b8501be3156",
     "source_bucket": "products",
     "source_index": 171,
     "identity": {
@@ -3774,7 +3774,7 @@
       "tier": "REFERENCE",
       "selector": "REFERENCE",
       "route": "SYNTH",
-      "treatment": "synth-1D-LTE-gerber",
+      "treatment": "synth-1D-NLTE-openmulti3d",
       "line_set": null,
       "indicator": null
     },
@@ -3784,7 +3784,7 @@
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-83e477c76996",
+    "publication_id": "Ni-products-61c928759d47",
     "source_bucket": "products",
     "source_index": 172,
     "identity": {
@@ -3796,17 +3796,17 @@
       "tier": "REFERENCE",
       "selector": "REFERENCE",
       "route": "SYNTH",
-      "treatment": "synth-1D-LTE-openmulti3d",
+      "treatment": "synth-mean3D-LTE-gerber-stagger",
       "line_set": null,
       "indicator": null
     },
-    "disposition": "products",
+    "disposition": "EXPERIMENTAL-NOT-ADOPTED",
     "quarantine_codes": [],
     "visible": true,
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-6b661a1fe286",
+    "publication_id": "Ni-products-6864351f2f7d",
     "source_bucket": "products",
     "source_index": 173,
     "identity": {
@@ -3818,50 +3818,6 @@
       "tier": "REFERENCE",
       "selector": "REFERENCE",
       "route": "SYNTH",
-      "treatment": "synth-1D-NLTE-openmulti3d",
-      "line_set": null,
-      "indicator": null
-    },
-    "disposition": "products",
-    "quarantine_codes": [],
-    "visible": true,
-    "omission_reason": ""
-  },
-  {
-    "publication_id": "Ni-products-be9544905a57",
-    "source_bucket": "products",
-    "source_index": 174,
-    "identity": {
-      "element": "Ni",
-      "ion": "I",
-      "band": "VIS",
-      "instrument": "kpno_solar_atlas",
-      "holding": "solar_kpno_molecfit_corrected",
-      "tier": "REFERENCE",
-      "selector": "REFERENCE",
-      "route": "SYNTH",
-      "treatment": "synth-mean3D-LTE-gerber-stagger",
-      "line_set": null,
-      "indicator": null
-    },
-    "disposition": "EXPERIMENTAL-NOT-ADOPTED",
-    "quarantine_codes": [],
-    "visible": true,
-    "omission_reason": ""
-  },
-  {
-    "publication_id": "Ni-products-9d00d2de1553",
-    "source_bucket": "products",
-    "source_index": 175,
-    "identity": {
-      "element": "Ni",
-      "ion": "I",
-      "band": "VIS",
-      "instrument": "kpno_solar_atlas",
-      "holding": "solar_kpno_molecfit_corrected",
-      "tier": "REFERENCE",
-      "selector": "REFERENCE",
-      "route": "SYNTH",
       "treatment": "synth-mean3D-NLTE-gerber-stagger",
       "line_set": null,
       "indicator": null
@@ -3872,7 +3828,51 @@
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-607be5db64ed",
+    "publication_id": "Ni-products-7e580a40d263",
+    "source_bucket": "products",
+    "source_index": 174,
+    "identity": {
+      "element": "Ni",
+      "ion": "I",
+      "band": "near-UV",
+      "instrument": "kpno_solar_atlas",
+      "holding": "solar_kpno_kurucz2005_corrected",
+      "tier": "GRADED",
+      "selector": "GRADED",
+      "route": "SYNTH",
+      "treatment": "ENGINE-B-NLTE",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "products",
+    "quarantine_codes": [],
+    "visible": true,
+    "omission_reason": ""
+  },
+  {
+    "publication_id": "Ni-products-46b0ae37cd4c",
+    "source_bucket": "products",
+    "source_index": 175,
+    "identity": {
+      "element": "Ni",
+      "ion": "I",
+      "band": "near-UV",
+      "instrument": "kpno_solar_atlas",
+      "holding": "solar_kpno_kurucz2005_corrected",
+      "tier": "GRADED",
+      "selector": "GRADED",
+      "route": "SYNTH",
+      "treatment": "synth-1D-LTE-gerber",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "products",
+    "quarantine_codes": [],
+    "visible": true,
+    "omission_reason": ""
+  },
+  {
+    "publication_id": "Ni-products-e4b1d70cce6c",
     "source_bucket": "products",
     "source_index": 176,
     "identity": {
@@ -3884,7 +3884,7 @@
       "tier": "GRADED",
       "selector": "GRADED",
       "route": "SYNTH",
-      "treatment": "ENGINE-B-NLTE",
+      "treatment": "synth-1D-LTE-openmulti3d",
       "line_set": null,
       "indicator": null
     },
@@ -3894,7 +3894,7 @@
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-3844d5a34bba",
+    "publication_id": "Ni-products-437d39124f91",
     "source_bucket": "products",
     "source_index": 177,
     "identity": {
@@ -3906,7 +3906,7 @@
       "tier": "GRADED",
       "selector": "GRADED",
       "route": "SYNTH",
-      "treatment": "synth-1D-LTE-gerber",
+      "treatment": "synth-1D-NLTE-openmulti3d",
       "line_set": null,
       "indicator": null
     },
@@ -3916,7 +3916,7 @@
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-969e0eb15008",
+    "publication_id": "Ni-products-3b0290414e00",
     "source_bucket": "products",
     "source_index": 178,
     "identity": {
@@ -3928,17 +3928,17 @@
       "tier": "GRADED",
       "selector": "GRADED",
       "route": "SYNTH",
-      "treatment": "synth-1D-LTE-openmulti3d",
+      "treatment": "synth-mean3D-LTE-gerber-stagger",
       "line_set": null,
       "indicator": null
     },
-    "disposition": "products",
+    "disposition": "EXPERIMENTAL-NOT-ADOPTED",
     "quarantine_codes": [],
     "visible": true,
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-8502855f3910",
+    "publication_id": "Ni-products-be00cb28f06e",
     "source_bucket": "products",
     "source_index": 179,
     "identity": {
@@ -3950,50 +3950,6 @@
       "tier": "GRADED",
       "selector": "GRADED",
       "route": "SYNTH",
-      "treatment": "synth-1D-NLTE-openmulti3d",
-      "line_set": null,
-      "indicator": null
-    },
-    "disposition": "products",
-    "quarantine_codes": [],
-    "visible": true,
-    "omission_reason": ""
-  },
-  {
-    "publication_id": "Ni-products-150c3c3fb2f9",
-    "source_bucket": "products",
-    "source_index": 180,
-    "identity": {
-      "element": "Ni",
-      "ion": "I",
-      "band": "near-UV",
-      "instrument": "kpno_solar_atlas",
-      "holding": "solar_kpno_kurucz2005_corrected",
-      "tier": "GRADED",
-      "selector": "GRADED",
-      "route": "SYNTH",
-      "treatment": "synth-mean3D-LTE-gerber-stagger",
-      "line_set": null,
-      "indicator": null
-    },
-    "disposition": "EXPERIMENTAL-NOT-ADOPTED",
-    "quarantine_codes": [],
-    "visible": true,
-    "omission_reason": ""
-  },
-  {
-    "publication_id": "Ni-products-b1c0a6679ca1",
-    "source_bucket": "products",
-    "source_index": 181,
-    "identity": {
-      "element": "Ni",
-      "ion": "I",
-      "band": "near-UV",
-      "instrument": "kpno_solar_atlas",
-      "holding": "solar_kpno_kurucz2005_corrected",
-      "tier": "GRADED",
-      "selector": "GRADED",
-      "route": "SYNTH",
       "treatment": "synth-mean3D-NLTE-gerber-stagger",
       "line_set": null,
       "indicator": null
@@ -4004,7 +3960,51 @@
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-11e35ea75c15",
+    "publication_id": "Ni-products-2a77fdda6e97",
+    "source_bucket": "products",
+    "source_index": 180,
+    "identity": {
+      "element": "Ni",
+      "ion": "I",
+      "band": "near-UV",
+      "instrument": "kpno_solar_atlas",
+      "holding": "solar_kpno_kurucz2005_corrected",
+      "tier": "REFERENCE",
+      "selector": "REFERENCE",
+      "route": "SYNTH",
+      "treatment": "1D-LTE",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "products",
+    "quarantine_codes": [],
+    "visible": true,
+    "omission_reason": ""
+  },
+  {
+    "publication_id": "Ni-products-a7dbce8bd6a6",
+    "source_bucket": "products",
+    "source_index": 181,
+    "identity": {
+      "element": "Ni",
+      "ion": "I",
+      "band": "near-UV",
+      "instrument": "kpno_solar_atlas",
+      "holding": "solar_kpno_kurucz2005_corrected",
+      "tier": "REFERENCE",
+      "selector": "REFERENCE",
+      "route": "SYNTH",
+      "treatment": "ENGINE-B-NLTE",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "products",
+    "quarantine_codes": [],
+    "visible": true,
+    "omission_reason": ""
+  },
+  {
+    "publication_id": "Ni-products-b0b348e4dbe9",
     "source_bucket": "products",
     "source_index": 182,
     "identity": {
@@ -4016,7 +4016,7 @@
       "tier": "REFERENCE",
       "selector": "REFERENCE",
       "route": "SYNTH",
-      "treatment": "1D-LTE",
+      "treatment": "synth-1D-LTE-gerber",
       "line_set": null,
       "indicator": null
     },
@@ -4026,7 +4026,7 @@
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-22962ac53a7f",
+    "publication_id": "Ni-products-f04b4f264fda",
     "source_bucket": "products",
     "source_index": 183,
     "identity": {
@@ -4038,7 +4038,7 @@
       "tier": "REFERENCE",
       "selector": "REFERENCE",
       "route": "SYNTH",
-      "treatment": "ENGINE-B-NLTE",
+      "treatment": "synth-1D-LTE-openmulti3d",
       "line_set": null,
       "indicator": null
     },
@@ -4048,7 +4048,7 @@
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-50c143c8c547",
+    "publication_id": "Ni-products-02b9ac4f9c28",
     "source_bucket": "products",
     "source_index": 184,
     "identity": {
@@ -4060,7 +4060,7 @@
       "tier": "REFERENCE",
       "selector": "REFERENCE",
       "route": "SYNTH",
-      "treatment": "synth-1D-LTE-gerber",
+      "treatment": "synth-1D-NLTE-openmulti3d",
       "line_set": null,
       "indicator": null
     },
@@ -4070,7 +4070,7 @@
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-4fa46c4a4b97",
+    "publication_id": "Ni-products-e4d9bb1c3ce2",
     "source_bucket": "products",
     "source_index": 185,
     "identity": {
@@ -4082,17 +4082,17 @@
       "tier": "REFERENCE",
       "selector": "REFERENCE",
       "route": "SYNTH",
-      "treatment": "synth-1D-LTE-openmulti3d",
+      "treatment": "synth-mean3D-LTE-gerber-stagger",
       "line_set": null,
       "indicator": null
     },
-    "disposition": "products",
+    "disposition": "EXPERIMENTAL-NOT-ADOPTED",
     "quarantine_codes": [],
     "visible": true,
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-c117c8076c65",
+    "publication_id": "Ni-products-189de410f391",
     "source_bucket": "products",
     "source_index": 186,
     "identity": {
@@ -4104,50 +4104,6 @@
       "tier": "REFERENCE",
       "selector": "REFERENCE",
       "route": "SYNTH",
-      "treatment": "synth-1D-NLTE-openmulti3d",
-      "line_set": null,
-      "indicator": null
-    },
-    "disposition": "products",
-    "quarantine_codes": [],
-    "visible": true,
-    "omission_reason": ""
-  },
-  {
-    "publication_id": "Ni-products-be168a2c81d2",
-    "source_bucket": "products",
-    "source_index": 187,
-    "identity": {
-      "element": "Ni",
-      "ion": "I",
-      "band": "near-UV",
-      "instrument": "kpno_solar_atlas",
-      "holding": "solar_kpno_kurucz2005_corrected",
-      "tier": "REFERENCE",
-      "selector": "REFERENCE",
-      "route": "SYNTH",
-      "treatment": "synth-mean3D-LTE-gerber-stagger",
-      "line_set": null,
-      "indicator": null
-    },
-    "disposition": "EXPERIMENTAL-NOT-ADOPTED",
-    "quarantine_codes": [],
-    "visible": true,
-    "omission_reason": ""
-  },
-  {
-    "publication_id": "Ni-products-a3390dd9639f",
-    "source_bucket": "products",
-    "source_index": 188,
-    "identity": {
-      "element": "Ni",
-      "ion": "I",
-      "band": "near-UV",
-      "instrument": "kpno_solar_atlas",
-      "holding": "solar_kpno_kurucz2005_corrected",
-      "tier": "REFERENCE",
-      "selector": "REFERENCE",
-      "route": "SYNTH",
       "treatment": "synth-mean3D-NLTE-gerber-stagger",
       "line_set": null,
       "indicator": null
@@ -4158,7 +4114,51 @@
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-7a0065090bc2",
+    "publication_id": "Ni-products-07a656f58de7",
+    "source_bucket": "products",
+    "source_index": 187,
+    "identity": {
+      "element": "Ni",
+      "ion": "I",
+      "band": "near-UV",
+      "instrument": "kpno_solar_atlas",
+      "holding": "solar_kpno_molecfit_corrected",
+      "tier": "GRADED",
+      "selector": "GRADED",
+      "route": "SYNTH",
+      "treatment": "1D-LTE",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "products",
+    "quarantine_codes": [],
+    "visible": true,
+    "omission_reason": ""
+  },
+  {
+    "publication_id": "Ni-products-ed50f2da93e7",
+    "source_bucket": "products",
+    "source_index": 188,
+    "identity": {
+      "element": "Ni",
+      "ion": "I",
+      "band": "near-UV",
+      "instrument": "kpno_solar_atlas",
+      "holding": "solar_kpno_molecfit_corrected",
+      "tier": "GRADED",
+      "selector": "GRADED",
+      "route": "SYNTH",
+      "treatment": "ENGINE-B-NLTE",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "products",
+    "quarantine_codes": [],
+    "visible": true,
+    "omission_reason": ""
+  },
+  {
+    "publication_id": "Ni-products-795d141961fe",
     "source_bucket": "products",
     "source_index": 189,
     "identity": {
@@ -4170,7 +4170,7 @@
       "tier": "GRADED",
       "selector": "GRADED",
       "route": "SYNTH",
-      "treatment": "1D-LTE",
+      "treatment": "synth-1D-LTE-gerber",
       "line_set": null,
       "indicator": null
     },
@@ -4180,7 +4180,7 @@
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-0731819a5294",
+    "publication_id": "Ni-products-a39c9e6482b1",
     "source_bucket": "products",
     "source_index": 190,
     "identity": {
@@ -4192,7 +4192,7 @@
       "tier": "GRADED",
       "selector": "GRADED",
       "route": "SYNTH",
-      "treatment": "ENGINE-B-NLTE",
+      "treatment": "synth-1D-LTE-openmulti3d",
       "line_set": null,
       "indicator": null
     },
@@ -4202,7 +4202,7 @@
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-59df733e62d3",
+    "publication_id": "Ni-products-d1a4907a0650",
     "source_bucket": "products",
     "source_index": 191,
     "identity": {
@@ -4214,7 +4214,7 @@
       "tier": "GRADED",
       "selector": "GRADED",
       "route": "SYNTH",
-      "treatment": "synth-1D-LTE-gerber",
+      "treatment": "synth-1D-NLTE-openmulti3d",
       "line_set": null,
       "indicator": null
     },
@@ -4224,7 +4224,7 @@
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-4fbc57847db0",
+    "publication_id": "Ni-products-0359b48a3466",
     "source_bucket": "products",
     "source_index": 192,
     "identity": {
@@ -4236,17 +4236,17 @@
       "tier": "GRADED",
       "selector": "GRADED",
       "route": "SYNTH",
-      "treatment": "synth-1D-LTE-openmulti3d",
+      "treatment": "synth-mean3D-LTE-gerber-stagger",
       "line_set": null,
       "indicator": null
     },
-    "disposition": "products",
+    "disposition": "EXPERIMENTAL-NOT-ADOPTED",
     "quarantine_codes": [],
     "visible": true,
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-3d47db7452d7",
+    "publication_id": "Ni-products-c8e790a996f9",
     "source_bucket": "products",
     "source_index": 193,
     "identity": {
@@ -4258,50 +4258,6 @@
       "tier": "GRADED",
       "selector": "GRADED",
       "route": "SYNTH",
-      "treatment": "synth-1D-NLTE-openmulti3d",
-      "line_set": null,
-      "indicator": null
-    },
-    "disposition": "products",
-    "quarantine_codes": [],
-    "visible": true,
-    "omission_reason": ""
-  },
-  {
-    "publication_id": "Ni-products-87f457322966",
-    "source_bucket": "products",
-    "source_index": 194,
-    "identity": {
-      "element": "Ni",
-      "ion": "I",
-      "band": "near-UV",
-      "instrument": "kpno_solar_atlas",
-      "holding": "solar_kpno_molecfit_corrected",
-      "tier": "GRADED",
-      "selector": "GRADED",
-      "route": "SYNTH",
-      "treatment": "synth-mean3D-LTE-gerber-stagger",
-      "line_set": null,
-      "indicator": null
-    },
-    "disposition": "EXPERIMENTAL-NOT-ADOPTED",
-    "quarantine_codes": [],
-    "visible": true,
-    "omission_reason": ""
-  },
-  {
-    "publication_id": "Ni-products-8df92384b8c9",
-    "source_bucket": "products",
-    "source_index": 195,
-    "identity": {
-      "element": "Ni",
-      "ion": "I",
-      "band": "near-UV",
-      "instrument": "kpno_solar_atlas",
-      "holding": "solar_kpno_molecfit_corrected",
-      "tier": "GRADED",
-      "selector": "GRADED",
-      "route": "SYNTH",
       "treatment": "synth-mean3D-NLTE-gerber-stagger",
       "line_set": null,
       "indicator": null
@@ -4312,7 +4268,51 @@
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-d36d7424f14c",
+    "publication_id": "Ni-products-495e76ab5c82",
+    "source_bucket": "products",
+    "source_index": 194,
+    "identity": {
+      "element": "Ni",
+      "ion": "I",
+      "band": "near-UV",
+      "instrument": "kpno_solar_atlas",
+      "holding": "solar_kpno_molecfit_corrected",
+      "tier": "REFERENCE",
+      "selector": "REFERENCE",
+      "route": "SYNTH",
+      "treatment": "1D-LTE",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "products",
+    "quarantine_codes": [],
+    "visible": true,
+    "omission_reason": ""
+  },
+  {
+    "publication_id": "Ni-products-ac2199db26cf",
+    "source_bucket": "products",
+    "source_index": 195,
+    "identity": {
+      "element": "Ni",
+      "ion": "I",
+      "band": "near-UV",
+      "instrument": "kpno_solar_atlas",
+      "holding": "solar_kpno_molecfit_corrected",
+      "tier": "REFERENCE",
+      "selector": "REFERENCE",
+      "route": "SYNTH",
+      "treatment": "ENGINE-B-NLTE",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "products",
+    "quarantine_codes": [],
+    "visible": true,
+    "omission_reason": ""
+  },
+  {
+    "publication_id": "Ni-products-9d67075facca",
     "source_bucket": "products",
     "source_index": 196,
     "identity": {
@@ -4324,7 +4324,7 @@
       "tier": "REFERENCE",
       "selector": "REFERENCE",
       "route": "SYNTH",
-      "treatment": "1D-LTE",
+      "treatment": "synth-1D-LTE-gerber",
       "line_set": null,
       "indicator": null
     },
@@ -4334,7 +4334,7 @@
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-a77226677475",
+    "publication_id": "Ni-products-38cef9eb4cf0",
     "source_bucket": "products",
     "source_index": 197,
     "identity": {
@@ -4346,7 +4346,7 @@
       "tier": "REFERENCE",
       "selector": "REFERENCE",
       "route": "SYNTH",
-      "treatment": "ENGINE-B-NLTE",
+      "treatment": "synth-1D-LTE-openmulti3d",
       "line_set": null,
       "indicator": null
     },
@@ -4356,7 +4356,7 @@
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-1c58f5a26c05",
+    "publication_id": "Ni-products-47f1ef2f8c0f",
     "source_bucket": "products",
     "source_index": 198,
     "identity": {
@@ -4368,7 +4368,7 @@
       "tier": "REFERENCE",
       "selector": "REFERENCE",
       "route": "SYNTH",
-      "treatment": "synth-1D-LTE-gerber",
+      "treatment": "synth-1D-NLTE-openmulti3d",
       "line_set": null,
       "indicator": null
     },
@@ -4378,7 +4378,7 @@
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-c026a3ffc5c3",
+    "publication_id": "Ni-products-aa6176703679",
     "source_bucket": "products",
     "source_index": 199,
     "identity": {
@@ -4390,17 +4390,17 @@
       "tier": "REFERENCE",
       "selector": "REFERENCE",
       "route": "SYNTH",
-      "treatment": "synth-1D-LTE-openmulti3d",
+      "treatment": "synth-mean3D-LTE-gerber-stagger",
       "line_set": null,
       "indicator": null
     },
-    "disposition": "products",
+    "disposition": "EXPERIMENTAL-NOT-ADOPTED",
     "quarantine_codes": [],
     "visible": true,
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-055d82351c02",
+    "publication_id": "Ni-products-32a976517df6",
     "source_bucket": "products",
     "source_index": 200,
     "identity": {
@@ -4412,50 +4412,6 @@
       "tier": "REFERENCE",
       "selector": "REFERENCE",
       "route": "SYNTH",
-      "treatment": "synth-1D-NLTE-openmulti3d",
-      "line_set": null,
-      "indicator": null
-    },
-    "disposition": "products",
-    "quarantine_codes": [],
-    "visible": true,
-    "omission_reason": ""
-  },
-  {
-    "publication_id": "Ni-products-a3eaa9df04cf",
-    "source_bucket": "products",
-    "source_index": 201,
-    "identity": {
-      "element": "Ni",
-      "ion": "I",
-      "band": "near-UV",
-      "instrument": "kpno_solar_atlas",
-      "holding": "solar_kpno_molecfit_corrected",
-      "tier": "REFERENCE",
-      "selector": "REFERENCE",
-      "route": "SYNTH",
-      "treatment": "synth-mean3D-LTE-gerber-stagger",
-      "line_set": null,
-      "indicator": null
-    },
-    "disposition": "EXPERIMENTAL-NOT-ADOPTED",
-    "quarantine_codes": [],
-    "visible": true,
-    "omission_reason": ""
-  },
-  {
-    "publication_id": "Ni-products-4041b05907f7",
-    "source_bucket": "products",
-    "source_index": 202,
-    "identity": {
-      "element": "Ni",
-      "ion": "I",
-      "band": "near-UV",
-      "instrument": "kpno_solar_atlas",
-      "holding": "solar_kpno_molecfit_corrected",
-      "tier": "REFERENCE",
-      "selector": "REFERENCE",
-      "route": "SYNTH",
       "treatment": "synth-mean3D-NLTE-gerber-stagger",
       "line_set": null,
       "indicator": null
@@ -4466,7 +4422,51 @@
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-ce81f57af2f7",
+    "publication_id": "Ni-products-83eca45b97cf",
+    "source_bucket": "products",
+    "source_index": 201,
+    "identity": {
+      "element": "Ni",
+      "ion": "I",
+      "band": "red-optical",
+      "instrument": "iag_fts_solar_atlas",
+      "holding": "solar_iag",
+      "tier": "GRADED",
+      "selector": "GRADED",
+      "route": "SYNTH",
+      "treatment": "1D-LTE",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "products",
+    "quarantine_codes": [],
+    "visible": true,
+    "omission_reason": ""
+  },
+  {
+    "publication_id": "Ni-products-b0a42bd7f689",
+    "source_bucket": "products",
+    "source_index": 202,
+    "identity": {
+      "element": "Ni",
+      "ion": "I",
+      "band": "red-optical",
+      "instrument": "iag_fts_solar_atlas",
+      "holding": "solar_iag",
+      "tier": "GRADED",
+      "selector": "GRADED",
+      "route": "SYNTH",
+      "treatment": "ENGINE-B-NLTE",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "products",
+    "quarantine_codes": [],
+    "visible": true,
+    "omission_reason": ""
+  },
+  {
+    "publication_id": "Ni-products-68a2a4cf6de8",
     "source_bucket": "products",
     "source_index": 203,
     "identity": {
@@ -4478,7 +4478,7 @@
       "tier": "GRADED",
       "selector": "GRADED",
       "route": "SYNTH",
-      "treatment": "1D-LTE",
+      "treatment": "synth-1D-LTE-gerber",
       "line_set": null,
       "indicator": null
     },
@@ -4488,7 +4488,7 @@
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-5b7b6f595774",
+    "publication_id": "Ni-products-fbf928a8ad25",
     "source_bucket": "products",
     "source_index": 204,
     "identity": {
@@ -4500,7 +4500,7 @@
       "tier": "GRADED",
       "selector": "GRADED",
       "route": "SYNTH",
-      "treatment": "ENGINE-B-NLTE",
+      "treatment": "synth-1D-LTE-openmulti3d",
       "line_set": null,
       "indicator": null
     },
@@ -4510,7 +4510,7 @@
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-93bac0e26930",
+    "publication_id": "Ni-products-7918d8842a86",
     "source_bucket": "products",
     "source_index": 205,
     "identity": {
@@ -4522,7 +4522,7 @@
       "tier": "GRADED",
       "selector": "GRADED",
       "route": "SYNTH",
-      "treatment": "synth-1D-LTE-gerber",
+      "treatment": "synth-1D-NLTE-openmulti3d",
       "line_set": null,
       "indicator": null
     },
@@ -4532,7 +4532,7 @@
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-43a310471704",
+    "publication_id": "Ni-products-6cd428f94a42",
     "source_bucket": "products",
     "source_index": 206,
     "identity": {
@@ -4544,17 +4544,17 @@
       "tier": "GRADED",
       "selector": "GRADED",
       "route": "SYNTH",
-      "treatment": "synth-1D-LTE-openmulti3d",
+      "treatment": "synth-mean3D-LTE-gerber-stagger",
       "line_set": null,
       "indicator": null
     },
-    "disposition": "products",
+    "disposition": "EXPERIMENTAL-NOT-ADOPTED",
     "quarantine_codes": [],
     "visible": true,
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-b2b3d0a5a80e",
+    "publication_id": "Ni-products-bd41e3caf840",
     "source_bucket": "products",
     "source_index": 207,
     "identity": {
@@ -4566,50 +4566,6 @@
       "tier": "GRADED",
       "selector": "GRADED",
       "route": "SYNTH",
-      "treatment": "synth-1D-NLTE-openmulti3d",
-      "line_set": null,
-      "indicator": null
-    },
-    "disposition": "products",
-    "quarantine_codes": [],
-    "visible": true,
-    "omission_reason": ""
-  },
-  {
-    "publication_id": "Ni-products-5a0aea58fb26",
-    "source_bucket": "products",
-    "source_index": 208,
-    "identity": {
-      "element": "Ni",
-      "ion": "I",
-      "band": "red-optical",
-      "instrument": "iag_fts_solar_atlas",
-      "holding": "solar_iag",
-      "tier": "GRADED",
-      "selector": "GRADED",
-      "route": "SYNTH",
-      "treatment": "synth-mean3D-LTE-gerber-stagger",
-      "line_set": null,
-      "indicator": null
-    },
-    "disposition": "EXPERIMENTAL-NOT-ADOPTED",
-    "quarantine_codes": [],
-    "visible": true,
-    "omission_reason": ""
-  },
-  {
-    "publication_id": "Ni-products-b065e20990af",
-    "source_bucket": "products",
-    "source_index": 209,
-    "identity": {
-      "element": "Ni",
-      "ion": "I",
-      "band": "red-optical",
-      "instrument": "iag_fts_solar_atlas",
-      "holding": "solar_iag",
-      "tier": "GRADED",
-      "selector": "GRADED",
-      "route": "SYNTH",
       "treatment": "synth-mean3D-NLTE-gerber-stagger",
       "line_set": null,
       "indicator": null
@@ -4620,7 +4576,51 @@
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-3929c0776e54",
+    "publication_id": "Ni-products-bcb32233a47f",
+    "source_bucket": "products",
+    "source_index": 208,
+    "identity": {
+      "element": "Ni",
+      "ion": "I",
+      "band": "red-optical",
+      "instrument": "iag_fts_solar_atlas",
+      "holding": "solar_iag",
+      "tier": "REFERENCE",
+      "selector": "REFERENCE",
+      "route": "SYNTH",
+      "treatment": "1D-LTE",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "products",
+    "quarantine_codes": [],
+    "visible": true,
+    "omission_reason": ""
+  },
+  {
+    "publication_id": "Ni-products-e9d4e3305799",
+    "source_bucket": "products",
+    "source_index": 209,
+    "identity": {
+      "element": "Ni",
+      "ion": "I",
+      "band": "red-optical",
+      "instrument": "iag_fts_solar_atlas",
+      "holding": "solar_iag",
+      "tier": "REFERENCE",
+      "selector": "REFERENCE",
+      "route": "SYNTH",
+      "treatment": "ENGINE-B-NLTE",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "products",
+    "quarantine_codes": [],
+    "visible": true,
+    "omission_reason": ""
+  },
+  {
+    "publication_id": "Ni-products-8b66defe35e4",
     "source_bucket": "products",
     "source_index": 210,
     "identity": {
@@ -4632,7 +4632,7 @@
       "tier": "REFERENCE",
       "selector": "REFERENCE",
       "route": "SYNTH",
-      "treatment": "1D-LTE",
+      "treatment": "synth-1D-LTE-gerber",
       "line_set": null,
       "indicator": null
     },
@@ -4642,7 +4642,7 @@
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-059387e5c20d",
+    "publication_id": "Ni-products-ac22e51714e7",
     "source_bucket": "products",
     "source_index": 211,
     "identity": {
@@ -4654,7 +4654,7 @@
       "tier": "REFERENCE",
       "selector": "REFERENCE",
       "route": "SYNTH",
-      "treatment": "ENGINE-B-NLTE",
+      "treatment": "synth-1D-LTE-openmulti3d",
       "line_set": null,
       "indicator": null
     },
@@ -4664,7 +4664,7 @@
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-22d4f78fd6f3",
+    "publication_id": "Ni-products-d9055d654c9e",
     "source_bucket": "products",
     "source_index": 212,
     "identity": {
@@ -4676,7 +4676,7 @@
       "tier": "REFERENCE",
       "selector": "REFERENCE",
       "route": "SYNTH",
-      "treatment": "synth-1D-LTE-gerber",
+      "treatment": "synth-1D-NLTE-openmulti3d",
       "line_set": null,
       "indicator": null
     },
@@ -4686,7 +4686,7 @@
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-17406dfb1865",
+    "publication_id": "Ni-products-206a8927a04b",
     "source_bucket": "products",
     "source_index": 213,
     "identity": {
@@ -4698,17 +4698,17 @@
       "tier": "REFERENCE",
       "selector": "REFERENCE",
       "route": "SYNTH",
-      "treatment": "synth-1D-LTE-openmulti3d",
+      "treatment": "synth-mean3D-LTE-gerber-stagger",
       "line_set": null,
       "indicator": null
     },
-    "disposition": "products",
+    "disposition": "EXPERIMENTAL-NOT-ADOPTED",
     "quarantine_codes": [],
     "visible": true,
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-e2d4057ea883",
+    "publication_id": "Ni-products-2d3efd062d17",
     "source_bucket": "products",
     "source_index": 214,
     "identity": {
@@ -4720,50 +4720,6 @@
       "tier": "REFERENCE",
       "selector": "REFERENCE",
       "route": "SYNTH",
-      "treatment": "synth-1D-NLTE-openmulti3d",
-      "line_set": null,
-      "indicator": null
-    },
-    "disposition": "products",
-    "quarantine_codes": [],
-    "visible": true,
-    "omission_reason": ""
-  },
-  {
-    "publication_id": "Ni-products-5d964abc37f2",
-    "source_bucket": "products",
-    "source_index": 215,
-    "identity": {
-      "element": "Ni",
-      "ion": "I",
-      "band": "red-optical",
-      "instrument": "iag_fts_solar_atlas",
-      "holding": "solar_iag",
-      "tier": "REFERENCE",
-      "selector": "REFERENCE",
-      "route": "SYNTH",
-      "treatment": "synth-mean3D-LTE-gerber-stagger",
-      "line_set": null,
-      "indicator": null
-    },
-    "disposition": "EXPERIMENTAL-NOT-ADOPTED",
-    "quarantine_codes": [],
-    "visible": true,
-    "omission_reason": ""
-  },
-  {
-    "publication_id": "Ni-products-c61c5c06aeb8",
-    "source_bucket": "products",
-    "source_index": 216,
-    "identity": {
-      "element": "Ni",
-      "ion": "I",
-      "band": "red-optical",
-      "instrument": "iag_fts_solar_atlas",
-      "holding": "solar_iag",
-      "tier": "REFERENCE",
-      "selector": "REFERENCE",
-      "route": "SYNTH",
       "treatment": "synth-mean3D-NLTE-gerber-stagger",
       "line_set": null,
       "indicator": null
@@ -4774,7 +4730,51 @@
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-5947ecf6af38",
+    "publication_id": "Ni-products-1382602c3121",
+    "source_bucket": "products",
+    "source_index": 215,
+    "identity": {
+      "element": "Ni",
+      "ion": "I",
+      "band": "red-optical",
+      "instrument": "kpno_solar_atlas",
+      "holding": "solar_kpno_kurucz2005_corrected",
+      "tier": "GRADED",
+      "selector": "GRADED",
+      "route": "SYNTH",
+      "treatment": "1D-LTE",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "products",
+    "quarantine_codes": [],
+    "visible": true,
+    "omission_reason": ""
+  },
+  {
+    "publication_id": "Ni-products-00586e62854d",
+    "source_bucket": "products",
+    "source_index": 216,
+    "identity": {
+      "element": "Ni",
+      "ion": "I",
+      "band": "red-optical",
+      "instrument": "kpno_solar_atlas",
+      "holding": "solar_kpno_kurucz2005_corrected",
+      "tier": "GRADED",
+      "selector": "GRADED",
+      "route": "SYNTH",
+      "treatment": "ENGINE-B-NLTE",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "products",
+    "quarantine_codes": [],
+    "visible": true,
+    "omission_reason": ""
+  },
+  {
+    "publication_id": "Ni-products-6c9fab781871",
     "source_bucket": "products",
     "source_index": 217,
     "identity": {
@@ -4786,7 +4786,7 @@
       "tier": "GRADED",
       "selector": "GRADED",
       "route": "SYNTH",
-      "treatment": "1D-LTE",
+      "treatment": "synth-1D-LTE-gerber",
       "line_set": null,
       "indicator": null
     },
@@ -4796,7 +4796,7 @@
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-f1ccc56a2487",
+    "publication_id": "Ni-products-6ad046f32ee4",
     "source_bucket": "products",
     "source_index": 218,
     "identity": {
@@ -4808,7 +4808,7 @@
       "tier": "GRADED",
       "selector": "GRADED",
       "route": "SYNTH",
-      "treatment": "ENGINE-B-NLTE",
+      "treatment": "synth-1D-LTE-openmulti3d",
       "line_set": null,
       "indicator": null
     },
@@ -4818,7 +4818,7 @@
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-7ca979e47b43",
+    "publication_id": "Ni-products-79ea5e6314b3",
     "source_bucket": "products",
     "source_index": 219,
     "identity": {
@@ -4830,7 +4830,7 @@
       "tier": "GRADED",
       "selector": "GRADED",
       "route": "SYNTH",
-      "treatment": "synth-1D-LTE-gerber",
+      "treatment": "synth-1D-NLTE-openmulti3d",
       "line_set": null,
       "indicator": null
     },
@@ -4840,7 +4840,7 @@
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-28f3c5ace731",
+    "publication_id": "Ni-products-ee5337f5fdad",
     "source_bucket": "products",
     "source_index": 220,
     "identity": {
@@ -4852,17 +4852,17 @@
       "tier": "GRADED",
       "selector": "GRADED",
       "route": "SYNTH",
-      "treatment": "synth-1D-LTE-openmulti3d",
+      "treatment": "synth-mean3D-LTE-gerber-stagger",
       "line_set": null,
       "indicator": null
     },
-    "disposition": "products",
+    "disposition": "EXPERIMENTAL-NOT-ADOPTED",
     "quarantine_codes": [],
     "visible": true,
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-78e865770511",
+    "publication_id": "Ni-products-39397e612499",
     "source_bucket": "products",
     "source_index": 221,
     "identity": {
@@ -4874,50 +4874,6 @@
       "tier": "GRADED",
       "selector": "GRADED",
       "route": "SYNTH",
-      "treatment": "synth-1D-NLTE-openmulti3d",
-      "line_set": null,
-      "indicator": null
-    },
-    "disposition": "products",
-    "quarantine_codes": [],
-    "visible": true,
-    "omission_reason": ""
-  },
-  {
-    "publication_id": "Ni-products-c5ebabe77177",
-    "source_bucket": "products",
-    "source_index": 222,
-    "identity": {
-      "element": "Ni",
-      "ion": "I",
-      "band": "red-optical",
-      "instrument": "kpno_solar_atlas",
-      "holding": "solar_kpno_kurucz2005_corrected",
-      "tier": "GRADED",
-      "selector": "GRADED",
-      "route": "SYNTH",
-      "treatment": "synth-mean3D-LTE-gerber-stagger",
-      "line_set": null,
-      "indicator": null
-    },
-    "disposition": "EXPERIMENTAL-NOT-ADOPTED",
-    "quarantine_codes": [],
-    "visible": true,
-    "omission_reason": ""
-  },
-  {
-    "publication_id": "Ni-products-dc8174eb4601",
-    "source_bucket": "products",
-    "source_index": 223,
-    "identity": {
-      "element": "Ni",
-      "ion": "I",
-      "band": "red-optical",
-      "instrument": "kpno_solar_atlas",
-      "holding": "solar_kpno_kurucz2005_corrected",
-      "tier": "GRADED",
-      "selector": "GRADED",
-      "route": "SYNTH",
       "treatment": "synth-mean3D-NLTE-gerber-stagger",
       "line_set": null,
       "indicator": null
@@ -4928,7 +4884,51 @@
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-29b6a1863a10",
+    "publication_id": "Ni-products-c3be41ce53a2",
+    "source_bucket": "products",
+    "source_index": 222,
+    "identity": {
+      "element": "Ni",
+      "ion": "I",
+      "band": "red-optical",
+      "instrument": "kpno_solar_atlas",
+      "holding": "solar_kpno_kurucz2005_corrected",
+      "tier": "REFERENCE",
+      "selector": "REFERENCE",
+      "route": "SYNTH",
+      "treatment": "1D-LTE",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "products",
+    "quarantine_codes": [],
+    "visible": true,
+    "omission_reason": ""
+  },
+  {
+    "publication_id": "Ni-products-86d4a4b100ee",
+    "source_bucket": "products",
+    "source_index": 223,
+    "identity": {
+      "element": "Ni",
+      "ion": "I",
+      "band": "red-optical",
+      "instrument": "kpno_solar_atlas",
+      "holding": "solar_kpno_kurucz2005_corrected",
+      "tier": "REFERENCE",
+      "selector": "REFERENCE",
+      "route": "SYNTH",
+      "treatment": "ENGINE-B-NLTE",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "products",
+    "quarantine_codes": [],
+    "visible": true,
+    "omission_reason": ""
+  },
+  {
+    "publication_id": "Ni-products-606061d73114",
     "source_bucket": "products",
     "source_index": 224,
     "identity": {
@@ -4940,7 +4940,7 @@
       "tier": "REFERENCE",
       "selector": "REFERENCE",
       "route": "SYNTH",
-      "treatment": "1D-LTE",
+      "treatment": "synth-1D-LTE-gerber",
       "line_set": null,
       "indicator": null
     },
@@ -4950,7 +4950,7 @@
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-c36d954e940b",
+    "publication_id": "Ni-products-13dbe57432dd",
     "source_bucket": "products",
     "source_index": 225,
     "identity": {
@@ -4962,7 +4962,7 @@
       "tier": "REFERENCE",
       "selector": "REFERENCE",
       "route": "SYNTH",
-      "treatment": "ENGINE-B-NLTE",
+      "treatment": "synth-1D-LTE-openmulti3d",
       "line_set": null,
       "indicator": null
     },
@@ -4972,7 +4972,7 @@
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-340eed0f0078",
+    "publication_id": "Ni-products-ec491f314c71",
     "source_bucket": "products",
     "source_index": 226,
     "identity": {
@@ -4984,7 +4984,7 @@
       "tier": "REFERENCE",
       "selector": "REFERENCE",
       "route": "SYNTH",
-      "treatment": "synth-1D-LTE-gerber",
+      "treatment": "synth-1D-NLTE-openmulti3d",
       "line_set": null,
       "indicator": null
     },
@@ -4994,7 +4994,7 @@
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-e0a0589e8ec9",
+    "publication_id": "Ni-products-77d3fc5b1607",
     "source_bucket": "products",
     "source_index": 227,
     "identity": {
@@ -5006,17 +5006,17 @@
       "tier": "REFERENCE",
       "selector": "REFERENCE",
       "route": "SYNTH",
-      "treatment": "synth-1D-LTE-openmulti3d",
+      "treatment": "synth-mean3D-LTE-gerber-stagger",
       "line_set": null,
       "indicator": null
     },
-    "disposition": "products",
+    "disposition": "EXPERIMENTAL-NOT-ADOPTED",
     "quarantine_codes": [],
     "visible": true,
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-0e3e604a536a",
+    "publication_id": "Ni-products-5f7bc273291b",
     "source_bucket": "products",
     "source_index": 228,
     "identity": {
@@ -5028,50 +5028,6 @@
       "tier": "REFERENCE",
       "selector": "REFERENCE",
       "route": "SYNTH",
-      "treatment": "synth-1D-NLTE-openmulti3d",
-      "line_set": null,
-      "indicator": null
-    },
-    "disposition": "products",
-    "quarantine_codes": [],
-    "visible": true,
-    "omission_reason": ""
-  },
-  {
-    "publication_id": "Ni-products-49fce1b30de0",
-    "source_bucket": "products",
-    "source_index": 229,
-    "identity": {
-      "element": "Ni",
-      "ion": "I",
-      "band": "red-optical",
-      "instrument": "kpno_solar_atlas",
-      "holding": "solar_kpno_kurucz2005_corrected",
-      "tier": "REFERENCE",
-      "selector": "REFERENCE",
-      "route": "SYNTH",
-      "treatment": "synth-mean3D-LTE-gerber-stagger",
-      "line_set": null,
-      "indicator": null
-    },
-    "disposition": "EXPERIMENTAL-NOT-ADOPTED",
-    "quarantine_codes": [],
-    "visible": true,
-    "omission_reason": ""
-  },
-  {
-    "publication_id": "Ni-products-18fc669a2512",
-    "source_bucket": "products",
-    "source_index": 230,
-    "identity": {
-      "element": "Ni",
-      "ion": "I",
-      "band": "red-optical",
-      "instrument": "kpno_solar_atlas",
-      "holding": "solar_kpno_kurucz2005_corrected",
-      "tier": "REFERENCE",
-      "selector": "REFERENCE",
-      "route": "SYNTH",
       "treatment": "synth-mean3D-NLTE-gerber-stagger",
       "line_set": null,
       "indicator": null
@@ -5082,7 +5038,51 @@
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-594b3076f93d",
+    "publication_id": "Ni-products-3ba8bbe03826",
+    "source_bucket": "products",
+    "source_index": 229,
+    "identity": {
+      "element": "Ni",
+      "ion": "I",
+      "band": "red-optical",
+      "instrument": "kpno_solar_atlas",
+      "holding": "solar_kpno_molecfit_corrected",
+      "tier": "GRADED",
+      "selector": "GRADED",
+      "route": "SYNTH",
+      "treatment": "1D-LTE",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "products",
+    "quarantine_codes": [],
+    "visible": true,
+    "omission_reason": ""
+  },
+  {
+    "publication_id": "Ni-products-e342999e6385",
+    "source_bucket": "products",
+    "source_index": 230,
+    "identity": {
+      "element": "Ni",
+      "ion": "I",
+      "band": "red-optical",
+      "instrument": "kpno_solar_atlas",
+      "holding": "solar_kpno_molecfit_corrected",
+      "tier": "GRADED",
+      "selector": "GRADED",
+      "route": "SYNTH",
+      "treatment": "ENGINE-B-NLTE",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "products",
+    "quarantine_codes": [],
+    "visible": true,
+    "omission_reason": ""
+  },
+  {
+    "publication_id": "Ni-products-f7d8ae54d942",
     "source_bucket": "products",
     "source_index": 231,
     "identity": {
@@ -5094,50 +5094,6 @@
       "tier": "GRADED",
       "selector": "GRADED",
       "route": "SYNTH",
-      "treatment": "1D-LTE",
-      "line_set": null,
-      "indicator": null
-    },
-    "disposition": "products",
-    "quarantine_codes": [],
-    "visible": true,
-    "omission_reason": ""
-  },
-  {
-    "publication_id": "Ni-products-8ebe9d51a0a9",
-    "source_bucket": "products",
-    "source_index": 232,
-    "identity": {
-      "element": "Ni",
-      "ion": "I",
-      "band": "red-optical",
-      "instrument": "kpno_solar_atlas",
-      "holding": "solar_kpno_molecfit_corrected",
-      "tier": "GRADED",
-      "selector": "GRADED",
-      "route": "SYNTH",
-      "treatment": "ENGINE-B-NLTE",
-      "line_set": null,
-      "indicator": null
-    },
-    "disposition": "products",
-    "quarantine_codes": [],
-    "visible": true,
-    "omission_reason": ""
-  },
-  {
-    "publication_id": "Ni-products-229919bb875a",
-    "source_bucket": "products",
-    "source_index": 233,
-    "identity": {
-      "element": "Ni",
-      "ion": "I",
-      "band": "red-optical",
-      "instrument": "kpno_solar_atlas",
-      "holding": "solar_kpno_molecfit_corrected",
-      "tier": "GRADED",
-      "selector": "GRADED",
-      "route": "SYNTH",
       "treatment": "synth-1D-LTE-gerber",
       "line_set": null,
       "indicator": null
@@ -5148,9 +5104,9 @@
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-4a4427bf84d3",
+    "publication_id": "Ni-products-58da51fa999f",
     "source_bucket": "products",
-    "source_index": 234,
+    "source_index": 232,
     "identity": {
       "element": "Ni",
       "ion": "I",
@@ -5170,9 +5126,9 @@
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-e338de6d2d63",
+    "publication_id": "Ni-products-4d2c340717ef",
     "source_bucket": "products",
-    "source_index": 235,
+    "source_index": 233,
     "identity": {
       "element": "Ni",
       "ion": "I",
@@ -5192,9 +5148,9 @@
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-c600b612def3",
+    "publication_id": "Ni-products-0bf91ca2ad2b",
     "source_bucket": "products",
-    "source_index": 236,
+    "source_index": 234,
     "identity": {
       "element": "Ni",
       "ion": "I",
@@ -5214,9 +5170,9 @@
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-da1783d895a6",
+    "publication_id": "Ni-products-f4a6673cad78",
     "source_bucket": "products",
-    "source_index": 237,
+    "source_index": 235,
     "identity": {
       "element": "Ni",
       "ion": "I",
@@ -5236,9 +5192,9 @@
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-f05321114b2e",
+    "publication_id": "Ni-products-1f623e8bcc9b",
     "source_bucket": "products",
-    "source_index": 238,
+    "source_index": 236,
     "identity": {
       "element": "Ni",
       "ion": "I",
@@ -5258,9 +5214,9 @@
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-8a6006e65d66",
+    "publication_id": "Ni-products-d8da5e8607b0",
     "source_bucket": "products",
-    "source_index": 239,
+    "source_index": 237,
     "identity": {
       "element": "Ni",
       "ion": "I",
@@ -5280,9 +5236,9 @@
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-e5df3354f843",
+    "publication_id": "Ni-products-349427516b52",
     "source_bucket": "products",
-    "source_index": 240,
+    "source_index": 238,
     "identity": {
       "element": "Ni",
       "ion": "I",
@@ -5302,9 +5258,9 @@
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-e9099fcd8a8e",
+    "publication_id": "Ni-products-41b90c2caa85",
     "source_bucket": "products",
-    "source_index": 241,
+    "source_index": 239,
     "identity": {
       "element": "Ni",
       "ion": "I",
@@ -5324,9 +5280,9 @@
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-f192c3252793",
+    "publication_id": "Ni-products-7a8f49b7efb3",
     "source_bucket": "products",
-    "source_index": 242,
+    "source_index": 240,
     "identity": {
       "element": "Ni",
       "ion": "I",
@@ -5346,9 +5302,9 @@
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-125dd98bc507",
+    "publication_id": "Ni-products-13efead4ec6c",
     "source_bucket": "products",
-    "source_index": 243,
+    "source_index": 241,
     "identity": {
       "element": "Ni",
       "ion": "I",
@@ -5368,9 +5324,9 @@
     "omission_reason": ""
   },
   {
-    "publication_id": "Ni-products-ca2fc2f1b9c7",
+    "publication_id": "Ni-products-3642c1f536cc",
     "source_bucket": "products",
-    "source_index": 244,
+    "source_index": 242,
     "identity": {
       "element": "Ni",
       "ion": "I",
@@ -5412,5 +5368,49 @@
     ],
     "visible": false,
     "omission_reason": "RYA-1097 gated re-run precedence: this product does NOT pass the RYA-1092 eligibility gate, so it was published into quarantine and did not supersede anything. [ANOMALOUS_SCATTER] line-to-line scatter 0.4126 dex is 5.75x the median of the 4 other pools on the same species/band/holding -- grossly inconsistent with them (threshold 3.0)."
+  },
+  {
+    "publication_id": "Ni-quarantine-223053e9b8a9",
+    "source_bucket": "quarantine",
+    "source_index": 1,
+    "identity": {
+      "element": "Ni",
+      "ion": "I",
+      "band": "NIR",
+      "instrument": "iag_fts_solar_atlas",
+      "holding": "solar_iag",
+      "tier": "ALL",
+      "selector": "SET-NI_ELGUETA2026",
+      "route": "SYNTH",
+      "treatment": "ENGINE-B-NLTE",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "quarantine",
+    "quarantine_codes": [],
+    "visible": false,
+    "omission_reason": "RYA-731 Ryan 2026-11-29: withdrawn as unusable -- single-line IAG FTS near-IR Ni I fit (SET-NI_ELGUETA2026) returns A=5.32, ~1 dex below every other Ni product, with sigma_asplund ~1-3.5 dex; it distorts the product plot and is not a defensible measurement. Moved, not deleted."
+  },
+  {
+    "publication_id": "Ni-quarantine-863deab97c7b",
+    "source_bucket": "quarantine",
+    "source_index": 2,
+    "identity": {
+      "element": "Ni",
+      "ion": "I",
+      "band": "NIR",
+      "instrument": "iag_fts_solar_atlas",
+      "holding": "solar_iag",
+      "tier": "ALL",
+      "selector": "SET-NI_ELGUETA2026",
+      "route": "SYNTH",
+      "treatment": "synth-mean3D-NLTE-gerber-stagger",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "quarantine",
+    "quarantine_codes": [],
+    "visible": false,
+    "omission_reason": "RYA-731 Ryan 2026-11-29: withdrawn as unusable -- single-line IAG FTS near-IR Ni I fit (SET-NI_ELGUETA2026) returns A=5.32, ~1 dex below every other Ni product, with sigma_asplund ~1-3.5 dex; it distorts the product plot and is not a defensible measurement. Moved, not deleted."
   }
 ]

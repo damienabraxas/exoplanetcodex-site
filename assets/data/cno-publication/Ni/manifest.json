@@ -1,15 +1,15 @@
 {
   "generator": "scripts/generate_cno_publication.py",
   "version": "1.0.0",
-  "source_commit": "2f87c57e774111a061ef63fa95e5fa1b0b7bdb1a",
-  "source_url": "https://github.com/damienabraxas/exoplanetcodex/blob/2f87c57e774111a061ef63fa95e5fa1b0b7bdb1a",
-  "generated_at": "2026-11-27T05:33:55-07:00",
+  "source_commit": "4ef52931b6d05d0eb88997112f6c9969a1834d58",
+  "source_url": "https://github.com/damienabraxas/exoplanetcodex/blob/4ef52931b6d05d0eb88997112f6c9969a1834d58",
+  "generated_at": "2026-11-29T09:11:20-07:00",
   "timestamp_basis": "source commit timestamp (deterministic build)",
-  "feed_version": "1.183",
-  "feed_updated_at": "2026-11-27T12:21:18Z",
-  "feed_sha256": "a895904b0a40d11fef914885978e15e08e40ecf3d06638566e0ab94c73cebd93",
+  "feed_version": "1.185",
+  "feed_updated_at": "2026-11-29T16:10:56Z",
+  "feed_sha256": "e2c797271d4e47ec9b68f11f17d5be29b2d1bae8bb2c62f43a97892456b58301",
   "source_sha256": {
-    "data/products/solar/Ni.json": "a895904b0a40d11fef914885978e15e08e40ecf3d06638566e0ab94c73cebd93",
+    "data/products/solar/Ni.json": "e2c797271d4e47ec9b68f11f17d5be29b2d1bae8bb2c62f43a97892456b58301",
     "data/refs/bibliography.csv": "2bd1012eabd6fc6cd257d5a6edcda026abc5d80e0055318450e4dd1d39fd1fa1",
     "data/catalog/holdings_manifest_registry.csv": "4498f11d539efa251eb50be8851ca45de2a96b4e0634f293df55d279c23be13d",
     "data/reference/line_sets/REGISTRY.csv": "11cdb60987d5d1e33be805c57c484c7da5cc4bca8aa716393d88605dfba6d2b4",
@@ -18,7 +18,7 @@
     "data/reference/line_sets/ni_agss21_NiI.csv": "2180f70901d7a1a13f16c73d394659fc3be53dc29a4165795d4dc57d385a1800",
     "pipeline/openmulti3d_nlte.py": "9130578510b510b0e59fd7cac2611d764a54c1e64ea12f07d42de971e8b83954"
   },
-  "generator_sha256": "48872b084bdf996e1a533f43b1f28a9fae46c7484dad0a3419bb85d0a0f46ccc",
+  "generator_sha256": "e02ca8c730343bcab8a33360330c967e7ca8aaccb78a64d171566cb731307747",
   "reference_resolver_sha256": "3503bd3745ae317c3704c0baa579068ab619075ec79562bed3ffa7a12fbd570d",
   "reference_supplement_sha256": "0001bf4e51cdfa30a8b457f437d83f5320b7c833756b322cefb2a3fb416a6d73",
   "reference_count": 13,
@@ -27,16 +27,16 @@
   "pdf_generator_sha256": "be948cb041d498234ccead8280b5bdbe2526b4f776540f4e50093b985d9c5a22",
   "pdf_brand_sha256": "b8b854fc4bde7855b967369d62ac71a06e7580aa581a58c22832e43fe3ebb7f6",
   "counts": {
-    "products": 245,
-    "quarantine": 1,
+    "products": 243,
+    "quarantine": 3,
     "archive": 0,
     "superseded": 0
   },
-  "visible_products": 245,
+  "visible_products": 243,
   "dispositions": {
-    "products": 175,
-    "EXPERIMENTAL-NOT-ADOPTED": 70,
-    "quarantine": 1
+    "products": 174,
+    "EXPERIMENTAL-NOT-ADOPTED": 69,
+    "quarantine": 3
   },
   "highlight_selectors": [],
   "status": "products",
