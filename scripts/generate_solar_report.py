@@ -377,7 +377,8 @@ def main() -> None:
             # rather than being dropped from the table.
             "measurementNote": "" if value is not None else (row["method"] or ""),
         }
-        if symbol in ("Al", "C", "N", "O", "Si", "Mg", "Na", "Ca", "Ti", "Cr", "V") and row["ion"] == "I":
+        # Every element with a generated appendix page is linked (Ni was missed by a hand list).
+        if row["ion"] == "I" and (SITE_ROOT / f"systems/sol/elements/{symbol.lower()}/index.html").exists():
             item["appendixPath"] = f"/systems/sol/elements/{symbol.lower()}/"
         required_selector = cno_selection.REQUIRED_FAMILY_SELECTORS.get(symbol)
         if required_selector and row["ion"] == "I":

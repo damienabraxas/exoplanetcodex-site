@@ -1485,7 +1485,7 @@ window.SOLAR_REPORT = {
         "bandProductCommit": "74c1750a5856a19152b5e004f3eb7fc1614bcba1",
         "registryCommit": "34eabffe0c41600cf4710503b04e06bf5aa97ad7",
         "scienceGit": "2f87c57e774111a061ef63fa95e5fa1b0b7bdb1a",
-        "generatedAt": "2026-11-28T13:44:04+00:00"
+        "generatedAt": "2026-11-29T15:52:18+00:00"
       },
       "downloadPath": "/assets/data/solar/FeII_perline.csv",
       "statusDetail": "arbiter · generated"
@@ -1835,6 +1835,7 @@ window.SOLAR_REPORT = {
       "method": "harps VIS · REFERENCE · synth-mean3D-LTE-gerber-stagger (Reference Grade, Ni.json v1.183)",
       "asplund": 6.2,
       "measurementNote": "",
+      "appendixPath": "/systems/sol/elements/ni/",
       "primaryValue": {
         "value": 6.283,
         "sigmaTotal": 0.0445,
