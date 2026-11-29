@@ -264,6 +264,50 @@
     "omission_reason": ""
   },
   {
+    "publication_id": "N-products-7e4ba2355050",
+    "source_bucket": "products",
+    "source_index": 12,
+    "identity": {
+      "element": "N",
+      "ion": "I",
+      "band": "red-optical",
+      "instrument": "kpno_solar_atlas",
+      "holding": "solar_kpno_molecfit_corrected",
+      "tier": "ALL",
+      "selector": "SET-NI_CAFFAU_RYA1397",
+      "route": "SYNTH",
+      "treatment": "1D-LTE",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "products",
+    "quarantine_codes": [],
+    "visible": true,
+    "omission_reason": ""
+  },
+  {
+    "publication_id": "N-products-e550b9bf66a8",
+    "source_bucket": "products",
+    "source_index": 13,
+    "identity": {
+      "element": "N",
+      "ion": "I",
+      "band": "red-optical",
+      "instrument": "kpno_solar_atlas",
+      "holding": "solar_kpno_molecfit_corrected",
+      "tier": "ALL",
+      "selector": "SET-NI_CAFFAU_RYA1397",
+      "route": "SYNTH",
+      "treatment": "ENGINE-A",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "products",
+    "quarantine_codes": [],
+    "visible": true,
+    "omission_reason": ""
+  },
+  {
     "publication_id": "N-quarantine-fc1525ccd677",
     "source_bucket": "quarantine",
     "source_index": 0,
