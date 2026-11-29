@@ -4994,6 +4994,28 @@
     "omission_reason": ""
   },
   {
+    "publication_id": "Cr-products-f903c49da362",
+    "source_bucket": "products",
+    "source_index": 227,
+    "identity": {
+      "element": "Cr",
+      "ion": "I",
+      "band": "VIS",
+      "instrument": "kpno_solar_atlas",
+      "holding": "solar_kpno_molecfit_corrected",
+      "tier": "ALL",
+      "selector": "SET-CRI_RYA1397_4829",
+      "route": "SYNTH",
+      "treatment": "1D-LTE",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "products",
+    "quarantine_codes": [],
+    "visible": true,
+    "omission_reason": ""
+  },
+  {
     "publication_id": "Cr-quarantine-af030ee885a9",
     "source_bucket": "quarantine",
     "source_index": 0,

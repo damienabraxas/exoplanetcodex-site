@@ -115,6 +115,8 @@ def reconcile_atomic(science, element, feed, audit):
             # declared source to the canonical bibliography record.
             if key is None and 'nist asd' in str(s).lower():
                 key = 'nist_asd'
+            if key is None and sel == 'SET-CRI_RYA1397_4829' and str(s).startswith('Sobeck et al. 2007'):
+                key = 'sobeck2007'
             # GES truncates the Lawler et al. 2013 bibcode (ApJS 205, 11) to '2013ApJS..';
             # in canonical_gf it tags only Ti I lines, so it resolves there and nowhere else.
             if key is None and str(s).strip() == '2013ApJS..' and element == 'Ti' \

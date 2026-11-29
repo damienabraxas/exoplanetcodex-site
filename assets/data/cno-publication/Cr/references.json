@@ -253,10 +253,12 @@
         }
       ],
       "layers": [
-        "Atomic data and gf authorities"
+        "Atomic data and gf authorities",
+        "Solar abundance and indicator analyses"
       ],
       "roles": [
-        "Cr I oscillator strengths of this pool, as the product's own uncertainty budget records them (with their lineage)."
+        "Cr I oscillator strengths of this pool, as the product's own uncertainty budget records them (with their lineage).",
+        "Published line set CRI_RYA1397_4829 (the line selection)."
       ]
     },
     {
@@ -6395,6 +6397,39 @@
       ]
     },
     {
+      "subject": "Cr-products-f903c49da362",
+      "layer": "Solar abundance and indicator analyses",
+      "reference_ids": [
+        "sobeck2007"
+      ],
+      "claim": "Published line set CRI_RYA1397_4829 (the line selection).",
+      "evidence": [
+        "data/reference/line_sets/REGISTRY.csv"
+      ]
+    },
+    {
+      "subject": "Cr-products-f903c49da362",
+      "layer": "Atomic data and gf authorities",
+      "reference_ids": [
+        "sobeck2007"
+      ],
+      "claim": "Cr I oscillator strengths of this pool, as the product's own uncertainty budget records them (with their lineage).",
+      "evidence": [
+        "data/products/solar/Cr.json"
+      ]
+    },
+    {
+      "subject": "Cr-products-f903c49da362",
+      "layer": "Model and grid sources",
+      "reference_ids": [
+        "gerber2023"
+      ],
+      "claim": "Feed treatment: 1D-LTE synthesis (Turbospectrum); no NLTE/3D correction claimed.",
+      "evidence": [
+        "pipeline/band_products.py"
+      ]
+    },
+    {
       "subject": "Cr-quarantine-af030ee885a9",
       "layer": "Atomic data and gf authorities",
       "reference_ids": [
@@ -12525,6 +12560,31 @@
         "magic2013"
       ],
       "model_note": "Feed treatment: synth-mean3D-NLTE-gerber-stagger; Turbospectrum on the registered Gerber deck with the horizontally averaged 3D (<3D>) Stagger solar model; not a full 3D calculation."
+    },
+    {
+      "publication_id": "Cr-products-f903c49da362",
+      "source_bucket": "products",
+      "source_index": 227,
+      "identity": {
+        "element": "Cr",
+        "ion": "I",
+        "band": "VIS",
+        "instrument": "kpno_solar_atlas",
+        "holding": "solar_kpno_molecfit_corrected",
+        "tier": "ALL",
+        "selector": "SET-CRI_RYA1397_4829",
+        "route": "SYNTH",
+        "treatment": "1D-LTE",
+        "line_set": null,
+        "indicator": null
+      },
+      "reference_ids": [
+        "asplund2021",
+        "lodders2025",
+        "sobeck2007",
+        "gerber2023"
+      ],
+      "model_note": "Feed treatment: 1D-LTE synthesis (Turbospectrum); no NLTE/3D correction claimed."
     },
     {
       "publication_id": "Cr-quarantine-af030ee885a9",
