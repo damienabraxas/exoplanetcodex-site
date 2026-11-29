@@ -361,10 +361,12 @@ def asplund_headline(products, element):
 # each band x ion's best analysis (rank_key -- most complete treatment first), and combine
 # them by 1/sigma^2. The spectrum is the one that covers the most of the set, then the
 # tightest. Splitting the set across spectra would average holdings as if independent.
-LINE_SET_SELECTORS = {'Si': 'SET-SI_AGSS21', 'Al': 'SET-AL_AGSS21', 'Na': 'SET-NA_AGSS21'}
+LINE_SET_SELECTORS = {'Si': 'SET-SI_AGSS21', 'Al': 'SET-AL_AGSS21', 'Na': 'SET-NA_AGSS21',
+                      'P': 'SET-P_AGSS21'}
 LINE_SET_SOURCE = {'Si': 'Amarsi & Asplund 2017: nine Si I and one Si II line',
                    'Al': 'Nordlander & Lind 2017: the Al I lines of their Table A.1',
-                   'Na': 'the five Na I lines of their Table A.1'}
+                   'Na': 'the five Na I lines of their Table A.1',
+                   'P': 'Scott et al. 2015: eight P I lines'}
 
 
 def asplund_line_set(products, element):
