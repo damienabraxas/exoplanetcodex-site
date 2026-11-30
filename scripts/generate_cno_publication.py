@@ -34,12 +34,15 @@ LABELS = {'harps': 'HARPS', 'kpno_solar_atlas': 'Kitt Peak',
           'iag_fts_solar_atlas': 'IAG FTS', 'crires_plus': 'CRIRES+'}
 CONTEXT = {
     'P': ('Phosphorus is measured from a handful of weak neutral P I lines in the near-infrared, '
-          'between 0.95 and 1.08 microns. There is no usable phosphorus line in the visible, and the '
+          'between 0.95 and 1.65 microns. There is no usable phosphorus line in the visible, and the '
           'strong ultraviolet lines can only be observed from space. The infrared lines are 1 to 6 percent '
           'deep. The reference lines are the eight Asplund et al. 2021 used (from Scott et al. 2015); the '
           'fourteen lines Andrievsky & Korotin 2026 used are shown as a second set. All of these oscillator '
           'strengths come from one laboratory paper (Berzinsh et al. 1997) that gives no uncertainty per '
-          'line. No model atom for phosphorus is wired into our own non-LTE engines yet, so the non-LTE '
+          'line. Three more lines, at 1.008, 1.118 and 1.648 microns, have only calculated oscillator '
+          'strengths; they are measured on CRIRES+ and Kitt Peak and shown as a Theoretical Codex set. '
+          'They read lower than the reference lines and do not change the headline value. '
+          'No model atom for phosphorus is wired into our own non-LTE engines yet, so the non-LTE '
           'values add the corrections Andrievsky & Korotin published for each line. Our LTE values are '
           'about 0.1 dex above the non-LTE ones, and the non-LTE values sit close to Asplund. Two very '
           'weak lines (9790 and 10769 \u00c5) read high on every spectrum, and the two products they '
@@ -213,6 +216,7 @@ INDICATOR_NAMES = {
     'SET-SI_ELGUETA2026': '{el} · Elgueta et al. 2026 lines',
     'SET-P_AGSS21': '{el} · Asplund et al. 2021 lines',
     'SET-P_AK26': '{el} · Andrievsky & Korotin 2026 lines',
+    'SET-P_BERZINSH1997': '{el} · Berzinsh et al. 1997 lines (calculated gf)',
 }
 HOLDING_NAMES = {
     'solar_harps_molecfit_corrected': 'HARPS',

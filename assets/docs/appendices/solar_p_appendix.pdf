@@ -2,7 +2,7 @@
 %ìåãû ReportLab Generated PDF document (opensource)
 1 0 obj
 <<
-/F1 2 0 R /F2+0 154 0 R /F3+0 158 0 R
+/F1 2 0 R /F2+0 188 0 R /F3+0 192 0 R
 >>
 endobj
 2 0 obj
@@ -20,7 +20,7 @@ Gb"0W4cUL^'F!E*A0GnR5U)WC!?rXU_@lDdLff008-mW0K2j$+GQToK(jQKk@Mr]1;Tl2>X6S763VW!m
 endobj
 4 0 obj
 <<
-/Contents 162 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 161 0 R /Resources <<
+/Contents 196 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 195 0 R /Resources <<
 /Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ] /XObject <<
 /FormXob.5c23ca76b370cf469f5b748186eae4ef 3 0 R
 >>
@@ -32,7 +32,7 @@ endobj
 endobj
 5 0 obj
 <<
-/Contents 163 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 161 0 R /Resources <<
+/Contents 197 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 195 0 R /Resources <<
 /Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ] /XObject <<
 /FormXob.5c23ca76b370cf469f5b748186eae4ef 3 0 R
 >>
@@ -44,7 +44,7 @@ endobj
 endobj
 6 0 obj
 <<
-/Contents 164 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 161 0 R /Resources <<
+/Contents 198 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 195 0 R /Resources <<
 /Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ] /XObject <<
 /FormXob.5c23ca76b370cf469f5b748186eae4ef 3 0 R
 >>
@@ -56,70 +56,82 @@ endobj
 endobj
 7 0 obj
 <<
-/A <<
-/S /URI /Type /Action /URI (https://github.com/damienabraxas/exoplanetcodex/blob/04301d025e76e6b34574a0f046e1ad4b6502f782/data/reference/line_sets/REGISTRY.csv)
->> /Border [ 0 0 0 ] /Rect [ 46 290.0898 129.896 300.8898 ] /Subtype /Link /Type /Annot
+/Contents 199 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 195 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ] /XObject <<
+/FormXob.5c23ca76b370cf469f5b748186eae4ef 3 0 R
+>>
+>> /Rotate 0 /Trans <<
+
+>> 
+  /Type /Page
 >>
 endobj
 8 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://github.com/damienabraxas/exoplanetcodex/blob/04301d025e76e6b34574a0f046e1ad4b6502f782/data/reference/gf_error_model.csv)
->> /Border [ 0 0 0 ] /Rect [ 138.4785 290.0898 232.8027 300.8898 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://github.com/damienabraxas/exoplanetcodex/blob/ada53fc0dd67b1f7162cf8836d2a88c5b7464490/data/reference/line_sets/REGISTRY.csv)
+>> /Border [ 0 0 0 ] /Rect [ 46 264.0898 129.896 274.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 9 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://exoplanetcodex.org/method/)
->> /Border [ 0 0 0 ] /Rect [ 241.3853 290.0898 299.6919 300.8898 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://github.com/damienabraxas/exoplanetcodex/blob/ada53fc0dd67b1f7162cf8836d2a88c5b7464490/data/reference/gf_error_model.csv)
+>> /Border [ 0 0 0 ] /Rect [ 138.4785 264.0898 232.8027 274.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 10 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://exoplanetcodex.org/assets/docs/appendices/solar_p_appendix.pdf)
->> /Border [ 0 0 0 ] /Rect [ 46 240.7648 201.6587 253.7648 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/method/)
+>> /Border [ 0 0 0 ] /Rect [ 241.3853 264.0898 299.6919 274.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 11 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://exoplanetcodex.org/assets/data/cno-publication/P/P.json)
->> /Border [ 0 0 0 ] /Rect [ 46 220.7648 377.084 233.7648 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/assets/docs/appendices/solar_p_appendix.pdf)
+>> /Border [ 0 0 0 ] /Rect [ 46 214.7648 201.6587 227.7648 ] /Subtype /Link /Type /Annot
 >>
 endobj
 12 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://exoplanetcodex.org/assets/data/cno-publication/P/visibility.json)
->> /Border [ 0 0 0 ] /Rect [ 46 200.7648 192.8169 213.7648 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/assets/data/cno-publication/P/P.json)
+>> /Border [ 0 0 0 ] /Rect [ 46 194.7648 377.084 207.7648 ] /Subtype /Link /Type /Annot
 >>
 endobj
 13 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://exoplanetcodex.org/assets/data/cno-publication/P/report.json)
->> /Border [ 0 0 0 ] /Rect [ 46 180.7648 166.7222 193.7648 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/assets/data/cno-publication/P/visibility.json)
+>> /Border [ 0 0 0 ] /Rect [ 46 174.7648 192.8169 187.7648 ] /Subtype /Link /Type /Annot
 >>
 endobj
 14 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://exoplanetcodex.org/assets/data/cno-publication/P/manifest.json)
->> /Border [ 0 0 0 ] /Rect [ 46 160.7648 155.916 173.7648 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/assets/data/cno-publication/P/report.json)
+>> /Border [ 0 0 0 ] /Rect [ 46 154.7648 166.7222 167.7648 ] /Subtype /Link /Type /Annot
 >>
 endobj
 15 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://exoplanetcodex.org/assets/data/cno-publication/P/references.json)
->> /Border [ 0 0 0 ] /Rect [ 46 140.7648 284.4736 153.7648 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/assets/data/cno-publication/P/manifest.json)
+>> /Border [ 0 0 0 ] /Rect [ 46 134.7648 155.916 147.7648 ] /Subtype /Link /Type /Annot
 >>
 endobj
 16 0 obj
 <<
-/Annots [ 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R 12 0 R 13 0 R 14 0 R 15 0 R ] /Contents 165 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 161 0 R /Resources <<
+/A <<
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/assets/data/cno-publication/P/references.json)
+>> /Border [ 0 0 0 ] /Rect [ 46 114.7648 284.4736 127.7648 ] /Subtype /Link /Type /Annot
+>>
+endobj
+17 0 obj
+<<
+/Annots [ 8 0 R 9 0 R 10 0 R 11 0 R 12 0 R 13 0 R 14 0 R 15 0 R 16 0 R ] /Contents 200 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 195 0 R /Resources <<
 /Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ] /XObject <<
 /FormXob.5c23ca76b370cf469f5b748186eae4ef 3 0 R
 >>
@@ -129,470 +141,342 @@ endobj
 >> /Type /Page
 >>
 endobj
-17 0 obj
+18 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://github.com/damienabraxas/exoplanetcodex/blob/04301d025e76e6b34574a0f046e1ad4b6502f782/data/products/solar/P.json)
+/S /URI /Type /Action /URI (https://github.com/damienabraxas/exoplanetcodex/blob/ada53fc0dd67b1f7162cf8836d2a88c5b7464490/data/products/solar/P.json)
 >> /Border [ 0 0 0 ] /Rect [ 46 647.7648 152.418 660.7648 ] /Subtype /Link /Type /Annot
 >>
 endobj
-18 0 obj
+19 0 obj
 <<
 /A <<
 /S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-asplund2021)
 >> /Border [ 0 0 0 ] /Rect [ 87.69092 498.0898 100.4395 508.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
-19 0 obj
+20 0 obj
 <<
 /A <<
 /S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-lodders2025)
 >> /Border [ 0 0 0 ] /Rect [ 106.1611 498.0898 118.9097 508.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
-20 0 obj
-<<
-/A <<
-/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-scott2015_light)
->> /Border [ 0 0 0 ] /Rect [ 517.8496 478.0898 530.5981 488.8898 ] /Subtype /Link /Type /Annot
->>
-endobj
 21 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-scott2015_light)
->> /Border [ 0 0 0 ] /Rect [ 242.2817 445.0898 255.0303 455.8898 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-berzinsh1997_p)
+>> /Border [ 0 0 0 ] /Rect [ 46 465.0898 58.74854 475.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 22 0 obj
 <<
 /A <<
 /S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-berzinsh1997_p)
->> /Border [ 0 0 0 ] /Rect [ 260.752 445.0898 273.5005 455.8898 ] /Subtype /Link /Type /Annot
+>> /Border [ 0 0 0 ] /Rect [ 242.2817 432.0898 255.0303 442.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 23 0 obj
 <<
 /A <<
 /S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-gerber2023)
->> /Border [ 0 0 0 ] /Rect [ 128.894 412.0898 141.6426 422.8898 ] /Subtype /Link /Type /Annot
+>> /Border [ 0 0 0 ] /Rect [ 128.894 399.0898 141.6426 409.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 24 0 obj
 <<
 /A <<
 /S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-andrievsky_korotin2026_zenodo)
->> /Border [ 0 0 0 ] /Rect [ 512.7563 379.0898 525.5049 389.8898 ] /Subtype /Link /Type /Annot
+>> /Border [ 0 0 0 ] /Rect [ 512.7563 366.0898 525.5049 376.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 25 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-andrievsky_korotin2026_p)
->> /Border [ 0 0 0 ] /Rect [ 505.3516 359.0898 518.1001 369.8898 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-scott2015_light)
+>> /Border [ 0 0 0 ] /Rect [ 517.8496 346.0898 530.5981 356.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 26 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-asplund2021)
->> /Border [ 0 0 0 ] /Rect [ 307.356 319.0898 320.1045 329.8898 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-andrievsky_korotin2026_p)
+>> /Border [ 0 0 0 ] /Rect [ 505.3516 326.0898 518.1001 336.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 27 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-lodders2025)
->> /Border [ 0 0 0 ] /Rect [ 325.8262 319.0898 338.5747 329.8898 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-asplund2021)
+>> /Border [ 0 0 0 ] /Rect [ 497.9512 286.0898 509.5764 296.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 28 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-scott2015_light)
->> /Border [ 0 0 0 ] /Rect [ 344.2964 319.0898 357.0449 329.8898 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-lodders2025)
+>> /Border [ 0 0 0 ] /Rect [ 516.4214 286.0898 527.9956 296.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 29 0 obj
 <<
 /A <<
 /S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-berzinsh1997_p)
->> /Border [ 0 0 0 ] /Rect [ 362.7666 319.0898 375.5151 329.8898 ] /Subtype /Link /Type /Annot
+>> /Border [ 0 0 0 ] /Rect [ 534.8916 286.0898 546.4148 296.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 30 0 obj
 <<
 /A <<
 /S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-gerber2023)
->> /Border [ 0 0 0 ] /Rect [ 381.2368 319.0898 393.9854 329.8898 ] /Subtype /Link /Type /Annot
+>> /Border [ 0 0 0 ] /Rect [ 46 273.0898 58.74854 283.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 31 0 obj
 <<
 /A <<
 /S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-asplund2021)
->> /Border [ 0 0 0 ] /Rect [ 314.0884 299.0898 326.8369 309.8898 ] /Subtype /Link /Type /Annot
+>> /Border [ 0 0 0 ] /Rect [ 504.6836 253.0898 517.4321 263.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 32 0 obj
 <<
 /A <<
 /S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-lodders2025)
->> /Border [ 0 0 0 ] /Rect [ 332.5586 299.0898 345.3071 309.8898 ] /Subtype /Link /Type /Annot
+>> /Border [ 0 0 0 ] /Rect [ 523.1538 253.0898 535.9023 263.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 33 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-scott2015_light)
->> /Border [ 0 0 0 ] /Rect [ 351.0288 299.0898 363.7773 309.8898 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-berzinsh1997_p)
+>> /Border [ 0 0 0 ] /Rect [ 46 240.0898 58.74854 250.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 34 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-berzinsh1997_p)
->> /Border [ 0 0 0 ] /Rect [ 369.499 299.0898 382.2476 309.8898 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-andrievsky_korotin2026_zenodo)
+>> /Border [ 0 0 0 ] /Rect [ 64.47021 240.0898 77.21875 250.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 35 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-andrievsky_korotin2026_zenodo)
->> /Border [ 0 0 0 ] /Rect [ 387.9692 299.0898 400.7178 309.8898 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-asplund2021)
+>> /Border [ 0 0 0 ] /Rect [ 375.1021 220.0898 387.8506 230.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 36 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-asplund2021)
->> /Border [ 0 0 0 ] /Rect [ 340.4644 279.0898 353.2129 289.8898 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-lodders2025)
+>> /Border [ 0 0 0 ] /Rect [ 393.5723 220.0898 406.3208 230.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 37 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-lodders2025)
->> /Border [ 0 0 0 ] /Rect [ 358.9346 279.0898 371.6831 289.8898 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-berzinsh1997_p)
+>> /Border [ 0 0 0 ] /Rect [ 412.0425 220.0898 424.791 230.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 38 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-andrievsky_korotin2026_p)
->> /Border [ 0 0 0 ] /Rect [ 377.4048 279.0898 390.1533 289.8898 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-gerber2023)
+>> /Border [ 0 0 0 ] /Rect [ 430.5127 220.0898 443.2612 230.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 39 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-scott2015_light)
->> /Border [ 0 0 0 ] /Rect [ 395.875 279.0898 408.6235 289.8898 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-asplund2021)
+>> /Border [ 0 0 0 ] /Rect [ 381.8345 187.0898 394.583 197.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 40 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-berzinsh1997_p)
->> /Border [ 0 0 0 ] /Rect [ 414.3452 279.0898 427.0938 289.8898 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-lodders2025)
+>> /Border [ 0 0 0 ] /Rect [ 400.3047 187.0898 413.0532 197.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 41 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-gerber2023)
->> /Border [ 0 0 0 ] /Rect [ 432.8154 279.0898 445.564 289.8898 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-berzinsh1997_p)
+>> /Border [ 0 0 0 ] /Rect [ 418.7749 187.0898 431.5234 197.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 42 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-asplund2021)
->> /Border [ 0 0 0 ] /Rect [ 347.1968 246.0898 359.9453 256.8898 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-andrievsky_korotin2026_zenodo)
+>> /Border [ 0 0 0 ] /Rect [ 437.2451 187.0898 449.9937 197.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 43 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-lodders2025)
->> /Border [ 0 0 0 ] /Rect [ 365.667 246.0898 378.4155 256.8898 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-asplund2021)
+>> /Border [ 0 0 0 ] /Rect [ 307.356 154.0898 320.1045 164.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 44 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-andrievsky_korotin2026_p)
->> /Border [ 0 0 0 ] /Rect [ 384.1372 246.0898 396.8857 256.8898 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-lodders2025)
+>> /Border [ 0 0 0 ] /Rect [ 325.8262 154.0898 338.5747 164.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 45 0 obj
 <<
 /A <<
 /S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-scott2015_light)
->> /Border [ 0 0 0 ] /Rect [ 402.6074 246.0898 415.356 256.8898 ] /Subtype /Link /Type /Annot
+>> /Border [ 0 0 0 ] /Rect [ 344.2964 154.0898 357.0449 164.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 46 0 obj
 <<
 /A <<
 /S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-berzinsh1997_p)
->> /Border [ 0 0 0 ] /Rect [ 421.0776 246.0898 433.8262 256.8898 ] /Subtype /Link /Type /Annot
+>> /Border [ 0 0 0 ] /Rect [ 362.7666 154.0898 375.5151 164.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 47 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-andrievsky_korotin2026_zenodo)
->> /Border [ 0 0 0 ] /Rect [ 439.5479 246.0898 452.2964 256.8898 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-gerber2023)
+>> /Border [ 0 0 0 ] /Rect [ 381.2368 154.0898 393.9854 164.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 48 0 obj
 <<
 /A <<
 /S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-asplund2021)
->> /Border [ 0 0 0 ] /Rect [ 351.9561 213.0898 364.7046 223.8898 ] /Subtype /Link /Type /Annot
+>> /Border [ 0 0 0 ] /Rect [ 314.0884 134.0898 326.8369 144.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 49 0 obj
 <<
 /A <<
 /S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-lodders2025)
->> /Border [ 0 0 0 ] /Rect [ 370.4263 213.0898 383.1748 223.8898 ] /Subtype /Link /Type /Annot
+>> /Border [ 0 0 0 ] /Rect [ 332.5586 134.0898 345.3071 144.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 50 0 obj
 <<
 /A <<
 /S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-scott2015_light)
->> /Border [ 0 0 0 ] /Rect [ 388.8965 213.0898 401.645 223.8898 ] /Subtype /Link /Type /Annot
+>> /Border [ 0 0 0 ] /Rect [ 351.0288 134.0898 363.7773 144.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 51 0 obj
 <<
 /A <<
 /S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-berzinsh1997_p)
->> /Border [ 0 0 0 ] /Rect [ 407.3667 213.0898 420.1152 223.8898 ] /Subtype /Link /Type /Annot
+>> /Border [ 0 0 0 ] /Rect [ 369.499 134.0898 382.2476 144.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 52 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-gerber2023)
->> /Border [ 0 0 0 ] /Rect [ 425.8369 213.0898 438.5854 223.8898 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-andrievsky_korotin2026_zenodo)
+>> /Border [ 0 0 0 ] /Rect [ 387.9692 134.0898 400.7178 144.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 53 0 obj
 <<
 /A <<
 /S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-asplund2021)
->> /Border [ 0 0 0 ] /Rect [ 358.6885 180.0898 371.437 190.8898 ] /Subtype /Link /Type /Annot
+>> /Border [ 0 0 0 ] /Rect [ 340.4644 114.0898 353.2129 124.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 54 0 obj
 <<
 /A <<
 /S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-lodders2025)
->> /Border [ 0 0 0 ] /Rect [ 377.1587 180.0898 389.9072 190.8898 ] /Subtype /Link /Type /Annot
+>> /Border [ 0 0 0 ] /Rect [ 358.9346 114.0898 371.6831 124.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 55 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-scott2015_light)
->> /Border [ 0 0 0 ] /Rect [ 395.6289 180.0898 408.3774 190.8898 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-andrievsky_korotin2026_p)
+>> /Border [ 0 0 0 ] /Rect [ 377.4048 114.0898 390.1533 124.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 56 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-berzinsh1997_p)
->> /Border [ 0 0 0 ] /Rect [ 414.0991 180.0898 426.8477 190.8898 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-scott2015_light)
+>> /Border [ 0 0 0 ] /Rect [ 395.875 114.0898 408.6235 124.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 57 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-andrievsky_korotin2026_zenodo)
->> /Border [ 0 0 0 ] /Rect [ 432.5693 180.0898 445.3179 190.8898 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-berzinsh1997_p)
+>> /Border [ 0 0 0 ] /Rect [ 414.3452 114.0898 427.0938 124.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 58 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-asplund2021)
->> /Border [ 0 0 0 ] /Rect [ 385.0645 147.0898 397.813 157.8898 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-gerber2023)
+>> /Border [ 0 0 0 ] /Rect [ 432.8154 114.0898 445.564 124.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 59 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-lodders2025)
->> /Border [ 0 0 0 ] /Rect [ 403.5347 147.0898 416.2832 157.8898 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-asplund2021)
+>> /Border [ 0 0 0 ] /Rect [ 347.1968 81.08976 359.9453 91.88976 ] /Subtype /Link /Type /Annot
 >>
 endobj
 60 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-andrievsky_korotin2026_p)
->> /Border [ 0 0 0 ] /Rect [ 422.0049 147.0898 434.7534 157.8898 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-lodders2025)
+>> /Border [ 0 0 0 ] /Rect [ 365.667 81.08976 378.4155 91.88976 ] /Subtype /Link /Type /Annot
 >>
 endobj
 61 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-scott2015_light)
->> /Border [ 0 0 0 ] /Rect [ 440.4751 147.0898 453.2236 157.8898 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-andrievsky_korotin2026_p)
+>> /Border [ 0 0 0 ] /Rect [ 384.1372 81.08976 396.8857 91.88976 ] /Subtype /Link /Type /Annot
 >>
 endobj
 62 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-berzinsh1997_p)
->> /Border [ 0 0 0 ] /Rect [ 458.9453 147.0898 471.6938 157.8898 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-scott2015_light)
+>> /Border [ 0 0 0 ] /Rect [ 402.6074 81.08976 415.356 91.88976 ] /Subtype /Link /Type /Annot
 >>
 endobj
 63 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-gerber2023)
->> /Border [ 0 0 0 ] /Rect [ 477.4155 147.0898 490.1641 157.8898 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-berzinsh1997_p)
+>> /Border [ 0 0 0 ] /Rect [ 421.0776 81.08976 433.8262 91.88976 ] /Subtype /Link /Type /Annot
 >>
 endobj
 64 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-asplund2021)
->> /Border [ 0 0 0 ] /Rect [ 293.645 114.0898 306.3936 124.8898 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-andrievsky_korotin2026_zenodo)
+>> /Border [ 0 0 0 ] /Rect [ 439.5479 81.08976 452.2964 91.88976 ] /Subtype /Link /Type /Annot
 >>
 endobj
 65 0 obj
 <<
-/A <<
-/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-lodders2025)
->> /Border [ 0 0 0 ] /Rect [ 312.1152 114.0898 324.8638 124.8898 ] /Subtype /Link /Type /Annot
->>
-endobj
-66 0 obj
-<<
-/A <<
-/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-scott2015_light)
->> /Border [ 0 0 0 ] /Rect [ 330.5854 114.0898 343.334 124.8898 ] /Subtype /Link /Type /Annot
->>
-endobj
-67 0 obj
-<<
-/A <<
-/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-gerber2023)
->> /Border [ 0 0 0 ] /Rect [ 349.0557 114.0898 361.8042 124.8898 ] /Subtype /Link /Type /Annot
->>
-endobj
-68 0 obj
-<<
-/A <<
-/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-asplund2021)
->> /Border [ 0 0 0 ] /Rect [ 300.3774 94.08976 313.126 104.8898 ] /Subtype /Link /Type /Annot
->>
-endobj
-69 0 obj
-<<
-/A <<
-/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-lodders2025)
->> /Border [ 0 0 0 ] /Rect [ 318.8477 94.08976 331.5962 104.8898 ] /Subtype /Link /Type /Annot
->>
-endobj
-70 0 obj
-<<
-/A <<
-/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-scott2015_light)
->> /Border [ 0 0 0 ] /Rect [ 337.3179 94.08976 350.0664 104.8898 ] /Subtype /Link /Type /Annot
->>
-endobj
-71 0 obj
-<<
-/A <<
-/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-andrievsky_korotin2026_zenodo)
->> /Border [ 0 0 0 ] /Rect [ 355.7881 94.08976 368.5366 104.8898 ] /Subtype /Link /Type /Annot
->>
-endobj
-72 0 obj
-<<
-/A <<
-/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-asplund2021)
->> /Border [ 0 0 0 ] /Rect [ 326.7534 74.08976 339.502 84.88976 ] /Subtype /Link /Type /Annot
->>
-endobj
-73 0 obj
-<<
-/A <<
-/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-lodders2025)
->> /Border [ 0 0 0 ] /Rect [ 345.2236 74.08976 357.9722 84.88976 ] /Subtype /Link /Type /Annot
->>
-endobj
-74 0 obj
-<<
-/A <<
-/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-andrievsky_korotin2026_p)
->> /Border [ 0 0 0 ] /Rect [ 363.6938 74.08976 376.4424 84.88976 ] /Subtype /Link /Type /Annot
->>
-endobj
-75 0 obj
-<<
-/A <<
-/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-scott2015_light)
->> /Border [ 0 0 0 ] /Rect [ 382.1641 74.08976 394.9126 84.88976 ] /Subtype /Link /Type /Annot
->>
-endobj
-76 0 obj
-<<
-/A <<
-/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-gerber2023)
->> /Border [ 0 0 0 ] /Rect [ 400.6343 74.08976 413.3828 84.88976 ] /Subtype /Link /Type /Annot
->>
-endobj
-77 0 obj
-<<
-/A <<
-/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-asplund2021)
->> /Border [ 0 0 0 ] /Rect [ 333.4858 54.08976 346.2344 64.88976 ] /Subtype /Link /Type /Annot
->>
-endobj
-78 0 obj
-<<
-/A <<
-/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-lodders2025)
->> /Border [ 0 0 0 ] /Rect [ 351.9561 54.08976 364.7046 64.88976 ] /Subtype /Link /Type /Annot
->>
-endobj
-79 0 obj
-<<
-/A <<
-/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-andrievsky_korotin2026_p)
->> /Border [ 0 0 0 ] /Rect [ 370.4263 54.08976 383.1748 64.88976 ] /Subtype /Link /Type /Annot
->>
-endobj
-80 0 obj
-<<
-/A <<
-/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-scott2015_light)
->> /Border [ 0 0 0 ] /Rect [ 388.8965 54.08976 401.645 64.88976 ] /Subtype /Link /Type /Annot
->>
-endobj
-81 0 obj
-<<
-/A <<
-/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-andrievsky_korotin2026_zenodo)
->> /Border [ 0 0 0 ] /Rect [ 407.3667 54.08976 420.1152 64.88976 ] /Subtype /Link /Type /Annot
->>
-endobj
-82 0 obj
-<<
-/Annots [ 17 0 R 18 0 R 19 0 R 20 0 R 21 0 R 22 0 R 23 0 R 24 0 R 25 0 R 26 0 R 
-  27 0 R 28 0 R 29 0 R 30 0 R 31 0 R 32 0 R 33 0 R 34 0 R 35 0 R 36 0 R 
-  37 0 R 38 0 R 39 0 R 40 0 R 41 0 R 42 0 R 43 0 R 44 0 R 45 0 R 46 0 R 
-  47 0 R 48 0 R 49 0 R 50 0 R 51 0 R 52 0 R 53 0 R 54 0 R 55 0 R 56 0 R 
-  57 0 R 58 0 R 59 0 R 60 0 R 61 0 R 62 0 R 63 0 R 64 0 R 65 0 R 66 0 R 
-  67 0 R 68 0 R 69 0 R 70 0 R 71 0 R 72 0 R 73 0 R 74 0 R 75 0 R 76 0 R 
-  77 0 R 78 0 R 79 0 R 80 0 R 81 0 R ] /Contents 166 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 161 0 R /Resources <<
+/Annots [ 18 0 R 19 0 R 20 0 R 21 0 R 22 0 R 23 0 R 24 0 R 25 0 R 26 0 R 27 0 R 
+  28 0 R 29 0 R 30 0 R 31 0 R 32 0 R 33 0 R 34 0 R 35 0 R 36 0 R 37 0 R 
+  38 0 R 39 0 R 40 0 R 41 0 R 42 0 R 43 0 R 44 0 R 45 0 R 46 0 R 47 0 R 
+  48 0 R 49 0 R 50 0 R 51 0 R 52 0 R 53 0 R 54 0 R 55 0 R 56 0 R 57 0 R 
+  58 0 R 59 0 R 60 0 R 61 0 R 62 0 R 63 0 R 64 0 R ] /Contents 201 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 195 0 R /Resources <<
 /Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ] /XObject <<
 /FormXob.5c23ca76b370cf469f5b748186eae4ef 3 0 R
 >>
@@ -602,484 +486,733 @@ endobj
 >> /Type /Page
 >>
 endobj
-83 0 obj
+66 0 obj
 <<
 /A <<
 /S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-asplund2021)
->> /Border [ 0 0 0 ] /Rect [ 364.9551 743.0898 375.1448 753.8898 ] /Subtype /Link /Type /Annot
+>> /Border [ 0 0 0 ] /Rect [ 351.9561 743.0898 364.7046 753.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+67 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-lodders2025)
+>> /Border [ 0 0 0 ] /Rect [ 370.4263 743.0898 383.1748 753.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+68 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-scott2015_light)
+>> /Border [ 0 0 0 ] /Rect [ 388.8965 743.0898 401.645 753.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+69 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-berzinsh1997_p)
+>> /Border [ 0 0 0 ] /Rect [ 407.3667 743.0898 420.1152 753.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+70 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-gerber2023)
+>> /Border [ 0 0 0 ] /Rect [ 425.8369 743.0898 438.5854 753.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+71 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-asplund2021)
+>> /Border [ 0 0 0 ] /Rect [ 358.6885 710.0898 371.437 720.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+72 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-lodders2025)
+>> /Border [ 0 0 0 ] /Rect [ 377.1587 710.0898 389.9072 720.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+73 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-scott2015_light)
+>> /Border [ 0 0 0 ] /Rect [ 395.6289 710.0898 408.3774 720.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+74 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-berzinsh1997_p)
+>> /Border [ 0 0 0 ] /Rect [ 414.0991 710.0898 426.8477 720.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+75 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-andrievsky_korotin2026_zenodo)
+>> /Border [ 0 0 0 ] /Rect [ 432.5693 710.0898 445.3179 720.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+76 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-asplund2021)
+>> /Border [ 0 0 0 ] /Rect [ 385.0645 677.0898 397.813 687.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+77 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-lodders2025)
+>> /Border [ 0 0 0 ] /Rect [ 403.5347 677.0898 416.2832 687.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+78 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-andrievsky_korotin2026_p)
+>> /Border [ 0 0 0 ] /Rect [ 422.0049 677.0898 434.7534 687.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+79 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-scott2015_light)
+>> /Border [ 0 0 0 ] /Rect [ 440.4751 677.0898 453.2236 687.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+80 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-berzinsh1997_p)
+>> /Border [ 0 0 0 ] /Rect [ 458.9453 677.0898 471.6938 687.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+81 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-gerber2023)
+>> /Border [ 0 0 0 ] /Rect [ 477.4155 677.0898 490.1641 687.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+82 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-asplund2021)
+>> /Border [ 0 0 0 ] /Rect [ 422.5454 644.0898 435.2939 654.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+83 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-lodders2025)
+>> /Border [ 0 0 0 ] /Rect [ 441.0156 644.0898 453.7642 654.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 84 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-lodders2025)
->> /Border [ 0 0 0 ] /Rect [ 383.4253 743.0898 393.4804 753.8898 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-berzinsh1997_p)
+>> /Border [ 0 0 0 ] /Rect [ 459.4858 644.0898 472.2344 654.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 85 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-scott2015_light)
->> /Border [ 0 0 0 ] /Rect [ 401.8955 743.0898 411.8159 753.8898 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-gerber2023)
+>> /Border [ 0 0 0 ] /Rect [ 477.9561 644.0898 490.7046 654.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 86 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-gerber2023)
->> /Border [ 0 0 0 ] /Rect [ 420.3657 743.0898 430.1515 753.8898 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-asplund2021)
+>> /Border [ 0 0 0 ] /Rect [ 429.2778 611.0898 442.0264 621.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 87 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-asplund2021)
->> /Border [ 0 0 0 ] /Rect [ 371.6875 723.0898 384.436 733.8898 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-lodders2025)
+>> /Border [ 0 0 0 ] /Rect [ 447.748 611.0898 460.4966 621.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 88 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-lodders2025)
->> /Border [ 0 0 0 ] /Rect [ 390.1577 723.0898 402.9063 733.8898 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-berzinsh1997_p)
+>> /Border [ 0 0 0 ] /Rect [ 466.2183 611.0898 478.9668 621.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 89 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-scott2015_light)
->> /Border [ 0 0 0 ] /Rect [ 408.6279 723.0898 421.3765 733.8898 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-andrievsky_korotin2026_zenodo)
+>> /Border [ 0 0 0 ] /Rect [ 484.6885 611.0898 497.437 621.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 90 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-andrievsky_korotin2026_zenodo)
->> /Border [ 0 0 0 ] /Rect [ 427.0981 723.0898 439.8467 733.8898 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-asplund2021)
+>> /Border [ 0 0 0 ] /Rect [ 293.645 578.0898 306.3936 588.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 91 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-asplund2021)
->> /Border [ 0 0 0 ] /Rect [ 398.0635 690.0898 410.812 700.8898 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-lodders2025)
+>> /Border [ 0 0 0 ] /Rect [ 312.1152 578.0898 324.8638 588.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 92 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-lodders2025)
->> /Border [ 0 0 0 ] /Rect [ 416.5337 690.0898 429.2822 700.8898 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-scott2015_light)
+>> /Border [ 0 0 0 ] /Rect [ 330.5854 578.0898 343.334 588.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 93 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-andrievsky_korotin2026_p)
->> /Border [ 0 0 0 ] /Rect [ 435.0039 690.0898 447.7524 700.8898 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-gerber2023)
+>> /Border [ 0 0 0 ] /Rect [ 349.0557 578.0898 361.8042 588.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 94 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-scott2015_light)
->> /Border [ 0 0 0 ] /Rect [ 453.4741 690.0898 466.2227 700.8898 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-asplund2021)
+>> /Border [ 0 0 0 ] /Rect [ 300.3774 558.0898 313.126 568.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 95 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-gerber2023)
->> /Border [ 0 0 0 ] /Rect [ 471.9443 690.0898 484.6929 700.8898 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-lodders2025)
+>> /Border [ 0 0 0 ] /Rect [ 318.8477 558.0898 331.5962 568.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 96 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-asplund2021)
->> /Border [ 0 0 0 ] /Rect [ 373.5903 657.0898 386.3389 667.8898 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-scott2015_light)
+>> /Border [ 0 0 0 ] /Rect [ 337.3179 558.0898 350.0664 568.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 97 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-lodders2025)
->> /Border [ 0 0 0 ] /Rect [ 392.0605 657.0898 404.8091 667.8898 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-andrievsky_korotin2026_zenodo)
+>> /Border [ 0 0 0 ] /Rect [ 355.7881 558.0898 368.5366 568.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 98 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-scott2015_light)
->> /Border [ 0 0 0 ] /Rect [ 410.5308 657.0898 423.2793 667.8898 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-asplund2021)
+>> /Border [ 0 0 0 ] /Rect [ 326.7534 538.0898 339.502 548.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 99 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-berzinsh1997_p)
->> /Border [ 0 0 0 ] /Rect [ 429.001 657.0898 441.7495 667.8898 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-lodders2025)
+>> /Border [ 0 0 0 ] /Rect [ 345.2236 538.0898 357.9722 548.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 100 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-gerber2023)
->> /Border [ 0 0 0 ] /Rect [ 447.4712 657.0898 460.2197 667.8898 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-andrievsky_korotin2026_p)
+>> /Border [ 0 0 0 ] /Rect [ 363.6938 538.0898 376.4424 548.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 101 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-asplund2021)
->> /Border [ 0 0 0 ] /Rect [ 380.3228 624.0898 393.0713 634.8898 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-scott2015_light)
+>> /Border [ 0 0 0 ] /Rect [ 382.1641 538.0898 394.9126 548.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 102 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-lodders2025)
->> /Border [ 0 0 0 ] /Rect [ 398.793 624.0898 411.5415 634.8898 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-gerber2023)
+>> /Border [ 0 0 0 ] /Rect [ 400.6343 538.0898 413.3828 548.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 103 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-scott2015_light)
->> /Border [ 0 0 0 ] /Rect [ 417.2632 624.0898 430.0117 634.8898 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-asplund2021)
+>> /Border [ 0 0 0 ] /Rect [ 333.4858 518.0898 346.2344 528.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 104 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-berzinsh1997_p)
->> /Border [ 0 0 0 ] /Rect [ 435.7334 624.0898 448.4819 634.8898 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-lodders2025)
+>> /Border [ 0 0 0 ] /Rect [ 351.9561 518.0898 364.7046 528.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 105 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-andrievsky_korotin2026_zenodo)
->> /Border [ 0 0 0 ] /Rect [ 454.2036 624.0898 466.9521 634.8898 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-andrievsky_korotin2026_p)
+>> /Border [ 0 0 0 ] /Rect [ 370.4263 518.0898 383.1748 528.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 106 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-asplund2021)
->> /Border [ 0 0 0 ] /Rect [ 406.6987 591.0898 419.4473 601.8898 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-scott2015_light)
+>> /Border [ 0 0 0 ] /Rect [ 388.8965 518.0898 401.645 528.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 107 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-lodders2025)
->> /Border [ 0 0 0 ] /Rect [ 425.1689 591.0898 437.9175 601.8898 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-andrievsky_korotin2026_zenodo)
+>> /Border [ 0 0 0 ] /Rect [ 407.3667 518.0898 420.1152 528.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 108 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-andrievsky_korotin2026_p)
->> /Border [ 0 0 0 ] /Rect [ 443.6392 591.0898 456.3877 601.8898 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-asplund2021)
+>> /Border [ 0 0 0 ] /Rect [ 364.9551 498.0898 376.9455 508.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 109 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-scott2015_light)
->> /Border [ 0 0 0 ] /Rect [ 462.1094 591.0898 474.8579 601.8898 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-lodders2025)
+>> /Border [ 0 0 0 ] /Rect [ 383.4253 498.0898 395.3758 508.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 110 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-berzinsh1997_p)
->> /Border [ 0 0 0 ] /Rect [ 480.5796 591.0898 493.3281 601.8898 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-scott2015_light)
+>> /Border [ 0 0 0 ] /Rect [ 401.8955 498.0898 413.8061 508.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 111 0 obj
 <<
 /A <<
 /S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-gerber2023)
->> /Border [ 0 0 0 ] /Rect [ 499.0498 591.0898 511.7983 601.8898 ] /Subtype /Link /Type /Annot
+>> /Border [ 0 0 0 ] /Rect [ 420.3657 498.0898 432.2364 508.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 112 0 obj
 <<
 /A <<
 /S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-asplund2021)
->> /Border [ 0 0 0 ] /Rect [ 413.4312 558.0898 426.1797 568.8898 ] /Subtype /Link /Type /Annot
+>> /Border [ 0 0 0 ] /Rect [ 371.6875 478.0898 384.436 488.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 113 0 obj
 <<
 /A <<
 /S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-lodders2025)
->> /Border [ 0 0 0 ] /Rect [ 431.9014 558.0898 444.6499 568.8898 ] /Subtype /Link /Type /Annot
+>> /Border [ 0 0 0 ] /Rect [ 390.1577 478.0898 402.9063 488.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 114 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-andrievsky_korotin2026_p)
->> /Border [ 0 0 0 ] /Rect [ 450.3716 558.0898 463.1201 568.8898 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-scott2015_light)
+>> /Border [ 0 0 0 ] /Rect [ 408.6279 478.0898 421.3765 488.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 115 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-scott2015_light)
->> /Border [ 0 0 0 ] /Rect [ 468.8418 558.0898 481.5903 568.8898 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-andrievsky_korotin2026_zenodo)
+>> /Border [ 0 0 0 ] /Rect [ 427.0981 478.0898 439.8467 488.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 116 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-berzinsh1997_p)
->> /Border [ 0 0 0 ] /Rect [ 487.312 558.0898 500.0605 568.8898 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-asplund2021)
+>> /Border [ 0 0 0 ] /Rect [ 398.0635 445.0898 410.812 455.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 117 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-andrievsky_korotin2026_zenodo)
->> /Border [ 0 0 0 ] /Rect [ 505.7822 558.0898 518.5308 568.8898 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-lodders2025)
+>> /Border [ 0 0 0 ] /Rect [ 416.5337 445.0898 429.2822 455.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 118 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-asplund2021)
->> /Border [ 0 0 0 ] /Rect [ 404.7959 525.0898 417.5444 535.8898 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-andrievsky_korotin2026_p)
+>> /Border [ 0 0 0 ] /Rect [ 435.0039 445.0898 447.7524 455.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 119 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-lodders2025)
->> /Border [ 0 0 0 ] /Rect [ 423.2661 525.0898 436.0146 535.8898 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-scott2015_light)
+>> /Border [ 0 0 0 ] /Rect [ 453.4741 445.0898 466.2227 455.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 120 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-andrievsky_korotin2026_p)
->> /Border [ 0 0 0 ] /Rect [ 441.7363 525.0898 454.4849 535.8898 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-gerber2023)
+>> /Border [ 0 0 0 ] /Rect [ 471.9443 445.0898 484.6929 455.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 121 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-scott2015_light)
->> /Border [ 0 0 0 ] /Rect [ 460.2065 525.0898 472.9551 535.8898 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-asplund2021)
+>> /Border [ 0 0 0 ] /Rect [ 373.5903 412.0898 386.3389 422.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 122 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-andrievsky_korotin2026_zenodo)
->> /Border [ 0 0 0 ] /Rect [ 478.6768 525.0898 491.4253 535.8898 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-lodders2025)
+>> /Border [ 0 0 0 ] /Rect [ 392.0605 412.0898 404.8091 422.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 123 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-asplund2021)
->> /Border [ 0 0 0 ] /Rect [ 391.7969 492.0898 404.5454 502.8898 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-scott2015_light)
+>> /Border [ 0 0 0 ] /Rect [ 410.5308 412.0898 423.2793 422.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 124 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-lodders2025)
->> /Border [ 0 0 0 ] /Rect [ 410.2671 492.0898 423.0156 502.8898 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-berzinsh1997_p)
+>> /Border [ 0 0 0 ] /Rect [ 429.001 412.0898 441.7495 422.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 125 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-andrievsky_korotin2026_p)
->> /Border [ 0 0 0 ] /Rect [ 428.7373 492.0898 441.4858 502.8898 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-gerber2023)
+>> /Border [ 0 0 0 ] /Rect [ 447.4712 412.0898 460.2197 422.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 126 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-scott2015_light)
->> /Border [ 0 0 0 ] /Rect [ 447.2075 492.0898 459.9561 502.8898 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-asplund2021)
+>> /Border [ 0 0 0 ] /Rect [ 380.3228 379.0898 393.0713 389.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 127 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-berzinsh1997_p)
->> /Border [ 0 0 0 ] /Rect [ 465.6777 492.0898 478.4263 502.8898 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-lodders2025)
+>> /Border [ 0 0 0 ] /Rect [ 398.793 379.0898 411.5415 389.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 128 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-andrievsky_korotin2026_zenodo)
->> /Border [ 0 0 0 ] /Rect [ 484.1479 492.0898 496.8965 502.8898 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-scott2015_light)
+>> /Border [ 0 0 0 ] /Rect [ 417.2632 379.0898 430.0117 389.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 129 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://doi.org/10.1051/0004-6361/202140445)
->> /Border [ 0 0 0 ] /Rect [ 75.21045 417.0898 538.5742 427.8898 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-berzinsh1997_p)
+>> /Border [ 0 0 0 ] /Rect [ 435.7334 379.0898 448.4819 389.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 130 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://doi.org/10.1051/0004-6361/202140445)
->> /Border [ 0 0 0 ] /Rect [ 46 404.0898 92.23486 414.8898 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-andrievsky_korotin2026_zenodo)
+>> /Border [ 0 0 0 ] /Rect [ 454.2036 379.0898 466.9521 389.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 131 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://github.com/damienabraxas/exoplanetcodex/blob/04301d025e76e6b34574a0f046e1ad4b6502f782/data/refs/bibliography.csv)
->> /Border [ 0 0 0 ] /Rect [ 267.2515 404.0898 329.3022 414.8898 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-asplund2021)
+>> /Border [ 0 0 0 ] /Rect [ 406.6987 346.0898 419.4473 356.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 132 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://doi.org/10.1007/s11214-025-01146-w)
->> /Border [ 0 0 0 ] /Rect [ 75.21045 384.0898 520.8291 394.8898 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-lodders2025)
+>> /Border [ 0 0 0 ] /Rect [ 425.1689 346.0898 437.9175 356.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 133 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://doi.org/10.1007/s11214-025-01146-w)
->> /Border [ 0 0 0 ] /Rect [ 46 371.0898 317.2612 381.8898 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-andrievsky_korotin2026_p)
+>> /Border [ 0 0 0 ] /Rect [ 443.6392 346.0898 456.3877 356.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 134 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://github.com/damienabraxas/exoplanetcodex/blob/04301d025e76e6b34574a0f046e1ad4b6502f782/data/refs/bibliography.csv)
->> /Border [ 0 0 0 ] /Rect [ 484.8862 371.0898 546.937 381.8898 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-scott2015_light)
+>> /Border [ 0 0 0 ] /Rect [ 462.1094 346.0898 474.8579 356.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 135 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://doi.org/10.1051/0004-6361/201424109)
->> /Border [ 0 0 0 ] /Rect [ 75.21045 351.0898 546.6558 361.8898 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-berzinsh1997_p)
+>> /Border [ 0 0 0 ] /Rect [ 480.5796 346.0898 493.3281 356.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 136 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://doi.org/10.1051/0004-6361/201424109)
->> /Border [ 0 0 0 ] /Rect [ 46 338.0898 540.9121 348.8898 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-gerber2023)
+>> /Border [ 0 0 0 ] /Rect [ 499.0498 346.0898 511.7983 356.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 137 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://github.com/damienabraxas/exoplanetcodex/blob/04301d025e76e6b34574a0f046e1ad4b6502f782/data/refs/bibliography.csv)
->> /Border [ 0 0 0 ] /Rect [ 218.1558 325.0898 280.2065 335.8898 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-asplund2021)
+>> /Border [ 0 0 0 ] /Rect [ 413.4312 313.0898 426.1797 323.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 138 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://arxiv.org/abs/2603.14513)
->> /Border [ 0 0 0 ] /Rect [ 75.21045 305.0898 536.8735 315.8898 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-lodders2025)
+>> /Border [ 0 0 0 ] /Rect [ 431.9014 313.0898 444.6499 323.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 139 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://arxiv.org/abs/2603.14513)
->> /Border [ 0 0 0 ] /Rect [ 46 292.0898 308.9819 302.8898 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-andrievsky_korotin2026_p)
+>> /Border [ 0 0 0 ] /Rect [ 450.3716 313.0898 463.1201 323.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 140 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://github.com/damienabraxas/exoplanetcodex/blob/04301d025e76e6b34574a0f046e1ad4b6502f782/data/refs/bibliography.csv)
->> /Border [ 0 0 0 ] /Rect [ 483.9985 292.0898 546.0493 302.8898 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-scott2015_light)
+>> /Border [ 0 0 0 ] /Rect [ 468.8418 313.0898 481.5903 323.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 141 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://ui.adsabs.harvard.edu/abs/1997A%26A...326..412B)
->> /Border [ 0 0 0 ] /Rect [ 75.21045 250.0898 497.5952 260.8898 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-berzinsh1997_p)
+>> /Border [ 0 0 0 ] /Rect [ 487.312 313.0898 500.0605 323.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 142 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://ui.adsabs.harvard.edu/abs/1997A%26A...326..412B)
->> /Border [ 0 0 0 ] /Rect [ 46 237.0898 353.5557 247.8898 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-andrievsky_korotin2026_zenodo)
+>> /Border [ 0 0 0 ] /Rect [ 505.7822 313.0898 518.5308 323.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 143 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://github.com/damienabraxas/exoplanetcodex/blob/04301d025e76e6b34574a0f046e1ad4b6502f782/data/refs/bibliography.csv)
->> /Border [ 0 0 0 ] /Rect [ 356.4165 237.0898 418.4673 247.8898 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-asplund2021)
+>> /Border [ 0 0 0 ] /Rect [ 444.1797 280.0898 456.9282 290.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 144 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://doi.org/10.1051/0004-6361/202243673)
->> /Border [ 0 0 0 ] /Rect [ 75.21045 195.0898 519.6206 205.8898 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-lodders2025)
+>> /Border [ 0 0 0 ] /Rect [ 462.6499 280.0898 475.3984 290.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 145 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://doi.org/10.1051/0004-6361/202243673)
->> /Border [ 0 0 0 ] /Rect [ 46 182.0898 286.1875 192.8898 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-berzinsh1997_p)
+>> /Border [ 0 0 0 ] /Rect [ 481.1201 280.0898 493.8687 290.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 146 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://github.com/damienabraxas/exoplanetcodex/blob/04301d025e76e6b34574a0f046e1ad4b6502f782/data/refs/bibliography.csv)
->> /Border [ 0 0 0 ] /Rect [ 461.2041 182.0898 523.2549 192.8898 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-gerber2023)
+>> /Border [ 0 0 0 ] /Rect [ 499.5903 280.0898 512.3389 290.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 147 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://doi.org/10.5281/zenodo.18860904)
->> /Border [ 0 0 0 ] /Rect [ 75.21045 162.0898 530.1323 172.8898 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-asplund2021)
+>> /Border [ 0 0 0 ] /Rect [ 450.9121 247.0898 463.6606 257.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 148 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://doi.org/10.5281/zenodo.18860904)
->> /Border [ 0 0 0 ] /Rect [ 46 149.0898 385.5522 159.8898 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-lodders2025)
+>> /Border [ 0 0 0 ] /Rect [ 469.3823 247.0898 482.1309 257.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 149 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://github.com/damienabraxas/exoplanetcodex/blob/04301d025e76e6b34574a0f046e1ad4b6502f782/data/refs/bibliography.csv)
->> /Border [ 0 0 0 ] /Rect [ 46 136.0898 108.0508 146.8898 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-berzinsh1997_p)
+>> /Border [ 0 0 0 ] /Rect [ 487.8525 247.0898 500.6011 257.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 150 0 obj
 <<
-/Annots [ 83 0 R 84 0 R 85 0 R 86 0 R 87 0 R 88 0 R 89 0 R 90 0 R 91 0 R 92 0 R 
-  93 0 R 94 0 R 95 0 R 96 0 R 97 0 R 98 0 R 99 0 R 100 0 R 101 0 R 102 0 R 
-  103 0 R 104 0 R 105 0 R 106 0 R 107 0 R 108 0 R 109 0 R 110 0 R 111 0 R 112 0 R 
-  113 0 R 114 0 R 115 0 R 116 0 R 117 0 R 118 0 R 119 0 R 120 0 R 121 0 R 122 0 R 
-  123 0 R 124 0 R 125 0 R 126 0 R 127 0 R 128 0 R 129 0 R 130 0 R 131 0 R 132 0 R 
-  133 0 R 134 0 R 135 0 R 136 0 R 137 0 R 138 0 R 139 0 R 140 0 R 141 0 R 142 0 R 
-  143 0 R 144 0 R 145 0 R 146 0 R 147 0 R 148 0 R 149 0 R ] /Contents 167 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 161 0 R /Resources <<
+/A <<
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-andrievsky_korotin2026_zenodo)
+>> /Border [ 0 0 0 ] /Rect [ 506.3228 247.0898 519.0713 257.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+151 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-asplund2021)
+>> /Border [ 0 0 0 ] /Rect [ 404.7959 214.0898 417.5444 224.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+152 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-lodders2025)
+>> /Border [ 0 0 0 ] /Rect [ 423.2661 214.0898 436.0146 224.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+153 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-andrievsky_korotin2026_p)
+>> /Border [ 0 0 0 ] /Rect [ 441.7363 214.0898 454.4849 224.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+154 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-scott2015_light)
+>> /Border [ 0 0 0 ] /Rect [ 460.2065 214.0898 472.9551 224.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+155 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-andrievsky_korotin2026_zenodo)
+>> /Border [ 0 0 0 ] /Rect [ 478.6768 214.0898 491.4253 224.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+156 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-asplund2021)
+>> /Border [ 0 0 0 ] /Rect [ 391.7969 181.0898 404.5454 191.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+157 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-lodders2025)
+>> /Border [ 0 0 0 ] /Rect [ 410.2671 181.0898 423.0156 191.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+158 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-andrievsky_korotin2026_p)
+>> /Border [ 0 0 0 ] /Rect [ 428.7373 181.0898 441.4858 191.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+159 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-scott2015_light)
+>> /Border [ 0 0 0 ] /Rect [ 447.2075 181.0898 459.9561 191.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+160 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-berzinsh1997_p)
+>> /Border [ 0 0 0 ] /Rect [ 465.6777 181.0898 478.4263 191.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+161 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://exoplanetcodex.org/systems/sol/elements/p/#ref-andrievsky_korotin2026_zenodo)
+>> /Border [ 0 0 0 ] /Rect [ 484.1479 181.0898 496.8965 191.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+162 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://doi.org/10.1051/0004-6361/202140445)
+>> /Border [ 0 0 0 ] /Rect [ 75.21045 106.0898 538.5742 116.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+163 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://doi.org/10.1051/0004-6361/202140445)
+>> /Border [ 0 0 0 ] /Rect [ 46 93.08976 92.23486 103.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+164 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://github.com/damienabraxas/exoplanetcodex/blob/ada53fc0dd67b1f7162cf8836d2a88c5b7464490/data/refs/bibliography.csv)
+>> /Border [ 0 0 0 ] /Rect [ 267.2515 93.08976 329.3022 103.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+165 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://doi.org/10.1007/s11214-025-01146-w)
+>> /Border [ 0 0 0 ] /Rect [ 75.21045 73.08976 520.8291 83.88976 ] /Subtype /Link /Type /Annot
+>>
+endobj
+166 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://doi.org/10.1007/s11214-025-01146-w)
+>> /Border [ 0 0 0 ] /Rect [ 46 60.08976 317.2612 70.88976 ] /Subtype /Link /Type /Annot
+>>
+endobj
+167 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://github.com/damienabraxas/exoplanetcodex/blob/ada53fc0dd67b1f7162cf8836d2a88c5b7464490/data/refs/bibliography.csv)
+>> /Border [ 0 0 0 ] /Rect [ 484.8862 60.08976 546.937 70.88976 ] /Subtype /Link /Type /Annot
+>>
+endobj
+168 0 obj
+<<
+/Annots [ 66 0 R 67 0 R 68 0 R 69 0 R 70 0 R 71 0 R 72 0 R 73 0 R 74 0 R 75 0 R 
+  76 0 R 77 0 R 78 0 R 79 0 R 80 0 R 81 0 R 82 0 R 83 0 R 84 0 R 85 0 R 
+  86 0 R 87 0 R 88 0 R 89 0 R 90 0 R 91 0 R 92 0 R 93 0 R 94 0 R 95 0 R 
+  96 0 R 97 0 R 98 0 R 99 0 R 100 0 R 101 0 R 102 0 R 103 0 R 104 0 R 105 0 R 
+  106 0 R 107 0 R 108 0 R 109 0 R 110 0 R 111 0 R 112 0 R 113 0 R 114 0 R 115 0 R 
+  116 0 R 117 0 R 118 0 R 119 0 R 120 0 R 121 0 R 122 0 R 123 0 R 124 0 R 125 0 R 
+  126 0 R 127 0 R 128 0 R 129 0 R 130 0 R 131 0 R 132 0 R 133 0 R 134 0 R 135 0 R 
+  136 0 R 137 0 R 138 0 R 139 0 R 140 0 R 141 0 R 142 0 R 143 0 R 144 0 R 145 0 R 
+  146 0 R 147 0 R 148 0 R 149 0 R 150 0 R 151 0 R 152 0 R 153 0 R 154 0 R 155 0 R 
+  156 0 R 157 0 R 158 0 R 159 0 R 160 0 R 161 0 R 162 0 R 163 0 R 164 0 R 165 0 R 
+  166 0 R 167 0 R ] /Contents 202 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 195 0 R /Resources <<
 /Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ] /XObject <<
 /FormXob.5c23ca76b370cf469f5b748186eae4ef 3 0 R
 >>
@@ -1089,7 +1222,125 @@ endobj
 >> /Type /Page
 >>
 endobj
-151 0 obj
+169 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://ui.adsabs.harvard.edu/abs/1997A%26A...326..412B)
+>> /Border [ 0 0 0 ] /Rect [ 75.21045 743.0898 497.5952 753.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+170 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://ui.adsabs.harvard.edu/abs/1997A%26A...326..412B)
+>> /Border [ 0 0 0 ] /Rect [ 46 730.0898 353.5557 740.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+171 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://github.com/damienabraxas/exoplanetcodex/blob/ada53fc0dd67b1f7162cf8836d2a88c5b7464490/data/refs/bibliography.csv)
+>> /Border [ 0 0 0 ] /Rect [ 356.4165 730.0898 418.4673 740.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+172 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://doi.org/10.1051/0004-6361/201424109)
+>> /Border [ 0 0 0 ] /Rect [ 75.21045 710.0898 546.6558 720.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+173 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://doi.org/10.1051/0004-6361/201424109)
+>> /Border [ 0 0 0 ] /Rect [ 46 697.0898 540.9121 707.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+174 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://github.com/damienabraxas/exoplanetcodex/blob/ada53fc0dd67b1f7162cf8836d2a88c5b7464490/data/refs/bibliography.csv)
+>> /Border [ 0 0 0 ] /Rect [ 218.1558 684.0898 280.2065 694.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+175 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://arxiv.org/abs/2603.14513)
+>> /Border [ 0 0 0 ] /Rect [ 75.21045 664.0898 536.8735 674.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+176 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://arxiv.org/abs/2603.14513)
+>> /Border [ 0 0 0 ] /Rect [ 46 651.0898 308.9819 661.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+177 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://github.com/damienabraxas/exoplanetcodex/blob/ada53fc0dd67b1f7162cf8836d2a88c5b7464490/data/refs/bibliography.csv)
+>> /Border [ 0 0 0 ] /Rect [ 483.9985 651.0898 546.0493 661.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+178 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://doi.org/10.1051/0004-6361/202243673)
+>> /Border [ 0 0 0 ] /Rect [ 75.21045 609.0898 519.6206 619.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+179 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://doi.org/10.1051/0004-6361/202243673)
+>> /Border [ 0 0 0 ] /Rect [ 46 596.0898 286.1875 606.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+180 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://github.com/damienabraxas/exoplanetcodex/blob/ada53fc0dd67b1f7162cf8836d2a88c5b7464490/data/refs/bibliography.csv)
+>> /Border [ 0 0 0 ] /Rect [ 461.2041 596.0898 523.2549 606.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+181 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://doi.org/10.5281/zenodo.18860904)
+>> /Border [ 0 0 0 ] /Rect [ 75.21045 576.0898 530.1323 586.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+182 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://doi.org/10.5281/zenodo.18860904)
+>> /Border [ 0 0 0 ] /Rect [ 46 563.0898 385.5522 573.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+183 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://github.com/damienabraxas/exoplanetcodex/blob/ada53fc0dd67b1f7162cf8836d2a88c5b7464490/data/refs/bibliography.csv)
+>> /Border [ 0 0 0 ] /Rect [ 46 550.0898 108.0508 560.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+184 0 obj
+<<
+/Annots [ 169 0 R 170 0 R 171 0 R 172 0 R 173 0 R 174 0 R 175 0 R 176 0 R 177 0 R 178 0 R 
+  179 0 R 180 0 R 181 0 R 182 0 R 183 0 R ] /Contents 203 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 195 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ] /XObject <<
+/FormXob.5c23ca76b370cf469f5b748186eae4ef 3 0 R
+>>
+>> /Rotate 0 
+  /Trans <<
+
+>> /Type /Page
+>>
+endobj
+185 0 obj
 <<
 /Filter [ /FlateDecode ] /Length 689
 >>
@@ -1104,7 +1355,7 @@ xú}’Kã⁄P∆Ò}>Eñ-•Ë…{õÇsÈ¿,z°ñÓ=N-cQÛÌ{ôJi@ﬂHÇ?‚‚ù‹>‹=Ù€c;˘:ÓWã|l7€~=Ê√˛4
 ø“Ø+˝
 ø—o˝ø—o˝ø—o˝ø—o˝ø—o˝ø—o˝ø—o˝ø—o˝ø”Ô;˝ø”Ô;˝ø”Ô;˝ø”Ô;˝ø”Ô;˝ø”Ô;˝ø”Ô;˝ø”Ô;˝–˝–˝–˝–˝–˝–˝–˝–˝óqŸÿX{Øãhu«≤£ŒªÒºx∞r∂}~]ü√~¿S¯¸Ë£…endstream
 endobj
-152 0 obj
+186 0 obj
 <<
 /Filter [ /FlateDecode ] /Length 18292 /Length1 35352
 >>
@@ -1201,16 +1452,16 @@ oÄO••æÍZËN;4T t‡≤∑¶∏«Xó¿ ‘‚˙z_ie1Ãßî˘J´Ω5≈üÚ *R/
 £…ƒRpïK(h%W¡É´\$ÇK»o%ÚÏ¬…≥ìÒ—$w\àêÎ „∆⁄Öq!dléEk'92¶ïåŒF;Hv…j%£FZÑQV2“BFd∫Ö≠$`f∫âg∏Uhd¯ïa∏ï\i!√ÜöÖaN2‘LÜîë¡…!WhdP0ò.tìÙ!Bz8I?ƒPÃ¬Ä2`ﬂ?Õ$Ù!˝=|öâÙK›*Ù”H*¿O›JRL$9òÙM,Ùm%I∑ê4òÙ)#ΩÀH¢Fz9HB®]Hà&=U‚é&=‚Å}zDìx;âCf!ÆïƒZI¨áWCHåB¢£IT§KàrìHk∞È"ë{¡g‹√GòI∏kúæÑ∏`R◊8¶ëP;q¬lŒV‚Ä{7	)#¡v§;\€5b+#VãM∞Î!ﬁb#ñeºûò[â)çÅ4£ìóÒäô(^÷à§ÉFDADç
 <<ﬂJH·`ßÅ˜2ÿNêô‡Ω∏Ï¶Â∏œˇ?~–Å„O˙øÚÄFendstream
 endobj
-153 0 obj
+187 0 obj
 <<
-/Ascent 759.7656 /CapHeight 759.7656 /Descent -240.2344 /Flags 262148 /FontBBox [ -1069.336 -415.0391 1975.098 1174.316 ] /FontFile2 152 0 R 
+/Ascent 759.7656 /CapHeight 759.7656 /Descent -240.2344 /Flags 262148 /FontBBox [ -1069.336 -415.0391 1975.098 1174.316 ] /FontFile2 186 0 R 
   /FontName /AAAAAA+DejaVuSans-Bold /ItalicAngle 0 /MissingWidth 600.0977 /StemV 165 /Type /FontDescriptor
 >>
 endobj
-154 0 obj
+188 0 obj
 <<
-/BaseFont /AAAAAA+DejaVuSans-Bold /FirstChar 0 /FontDescriptor 153 0 R /LastChar 127 /Name /F2+0 /Subtype /TrueType 
-  /ToUnicode 151 0 R /Type /Font /Widths [ 600.0977 837.8906 1000 500 600.0977 600.0977 600.0977 600.0977 600.0977 600.0977 
+/BaseFont /AAAAAA+DejaVuSans-Bold /FirstChar 0 /FontDescriptor 187 0 R /LastChar 127 /Name /F2+0 /Subtype /TrueType 
+  /ToUnicode 185 0 R /Type /Font /Widths [ 600.0977 837.8906 1000 500 600.0977 600.0977 600.0977 600.0977 600.0977 600.0977 
   600.0977 600.0977 600.0977 600.0977 600.0977 600.0977 600.0977 600.0977 600.0977 600.0977 
   600.0977 600.0977 600.0977 600.0977 600.0977 600.0977 600.0977 600.0977 600.0977 600.0977 
   600.0977 600.0977 348.1445 456.0547 520.9961 837.8906 695.8008 1001.953 872.0703 306.1523 
@@ -1225,7 +1476,7 @@ endobj
   645.0195 651.8555 582.0312 711.9141 365.2344 711.9141 837.8906 600.0977 ]
 >>
 endobj
-155 0 obj
+189 0 obj
 <<
 /Filter [ /FlateDecode ] /Length 689
 >>
@@ -1233,7 +1484,7 @@ stream
 xúm’Ko⁄@Ü·=ø¬ÀV]¿ÃπµB •ë≤ËEM’ΩCJU2∞»øÔ||(µEÇÛÇmxdgzs{?lé›ÙÎ∏[>îc∑ﬁ´±vßqY∫«Ú¥&)w´ÕÚxyw~]n˚˝dZ/~x>Àˆ~XÔ&Ûy7˝Vé„s˜ÊÍ¸xw[~ı?N˝px;ô~We‹Oˇ?˙p⁄Ôómé›l≤Xt´≤Æ?Ò©ﬂÓ∑•õ˛s…Î	ﬂü˜•ÀÁ˜â ÂnU˚~Y∆~x*ì˘l∂ËÊq∑òîaı◊±îﬂÛö«ıÚg?^Œù’«¢v:˜u†3;°•vû%AÎ˘ÛC?W¥7ﬂMøo˙C”WM_7}”Ùm”õæ{Ì‘¯Sj:7-Mk”÷t„Oç?5˛‘¯S„Oç?5˛‘¯S„Oç?”üœM∆=œÙ◊Qõ˛å˚üÈœ∏Áô˛åˇ"”_Gm˙3˛«LµÈØ£6˝u‘¶øé⁄Ù◊Qõ˛:j”_Gm˙ÎòÃÖ~Å_Ë¯Ö~Å_Ë¯Ö~Å_Ë¯Ö~Å_Ë¯Ö~Å_Ë¯Ö~Å_Ë¯Ö~Å_Ë¯Ö~Å_Ë¯ï~Ö_ÈW¯ï~Ö_ÈW¯ï~Ö_ÈW¯ï~Ö_ÈW¯ï~Ö_ÈW¯ï~Ö_ÈW¯ï~Ö_ÈW¯ï~Ö_ÈW¯ç~ÉﬂË7¯ç~ÉﬂË7¯ç~ÉﬂË7¯ç~ÉﬂË7¯ç~ÉﬂË7¯ç~ÉﬂË7¯ç~ÉﬂË7¯ç~ÉﬂË7¯ù~áﬂÈw¯ù~áﬂÈw¯ù~áﬂÈw¯ù~áﬂÈw¯ù~áﬂÈw¯ù~áﬂÈw¯ù~áﬂÈw¯ù~áﬂÈw¯É˛Ä?Ë¯É˛Ä?Ë¯É˛Ä?Ë¯É˛Ä?Ë¯É˛Ä?Ë¯É˛Ä?Ë¯É˛Ä?Ë¯É˛Ä?ËølàÀ&¿Æ¿û{ŸAÀ”8÷ıt^ÜÁ≈Éï≥ Àæ‹Ôˆ∏
 œ?Î;ûendstream
 endobj
-156 0 obj
+190 0 obj
 <<
 /Filter [ /FlateDecode ] /Length 18992 /Length1 36056
 >>
@@ -1309,16 +1560,16 @@ t-‚t)AuMà°^øÀ§R€≠˙3µæ≤dŒefπókÄXII/:k™A/Í‘π5uÂ◊%[mXP[^Q%ÈHı~:∑dX/´™®bäV
 á¯z(}Õü—Ë´}E£/kÙ%ç˛B£/jÙç÷ËÛ=‰†õb≈Émˇ˘ÛbªF~`Ü¯ÛÁÈœó~+ò·πJxÑü≈“˝}n=›ß—g5∫W£œhtO˝©ï>˝T¨¯t}j∑S|*ñÓv“]ÄÙÆÀtßFü‘Ëçnw“m}‚q´¯D*}‹J+£m–•m=›™—-èö≈-}‘L7?$n.£èl≤ãè—Mv∫Q°kt√zã∏A£Î-¥µÆßÎ÷Z≈u}ËZ+}Ë2]Û‡Û‚ç>ÿ2C|y˙‡°ÂÅX±emÒƒ“˚5∫zUí∏Z£´íË}@Ê}ÈtÂΩ&q•ãﬁk¢Õp£πå6ßöbÈ
 ΩG£Àó9ƒÂ]Ê†K5∫D£ã5Íπ˙ìEãƒüht—"zw]X‡∆“ª4∫@£wZÈ|3ùß–Fç6\¶ıói›ez«eZ´—çVktN$Ω]£≥‚Ï…¥J£ïãË,∏®–hπFÀ4Z™—ô-Fã/”[ÕtÜFo÷ËtçMSƒ¢ÀtöBß˙âSSi°Fß¿ÃS2hÅõN∆vqr Õw—õ∆˚â7i4œD'i4w¢]Ã’ËD;Õ—Ëx2A£„≥Ì‚x?öf≥ÌtúÖé’h÷zöπûé—Ëh“_}ôf<O”'PèFGit‰çNq§ãﬁ8¬&ﬁË§#Ü[ƒû´6:‹Báit®FávâC.”¡ÉÏ‚`4–$≤”Å&: ú¶YhÍ&1U£7òhJ≤IL±–dMÍoìÏ¥øë&¶“~}c≈~e¥oÇSÏKú¥O|¨ÿ'ù∆«“∏Xìg£±&£—hçFŸh$–È§jç∏L√ÅÑ2f°°¿¡PçÜ\¶¡4.Ç4XFÄSıáA˛A‘≠QóF˝4ÍÑNç:ÄVGµ/¢∂2j’®≈Ï/Z4jÜﬁfj“®bßFç –M÷®¡E•2*¿C4¿M·.’(Åk“üb;E≈Ì∏l≈˝∏ﬂˇ?Ë?ç¿˜˛Ñ˝tíÛWendstream
 endobj
-157 0 obj
+191 0 obj
 <<
-/Ascent 759.7656 /CapHeight 759.7656 /Descent -240.2344 /Flags 4 /FontBBox [ -1020.508 -462.8906 1793.457 1232.422 ] /FontFile2 156 0 R 
+/Ascent 759.7656 /CapHeight 759.7656 /Descent -240.2344 /Flags 4 /FontBBox [ -1020.508 -462.8906 1793.457 1232.422 ] /FontFile2 190 0 R 
   /FontName /AAAAAA+DejaVuSans /ItalicAngle 0 /MissingWidth 600.0977 /StemV 87 /Type /FontDescriptor
 >>
 endobj
-158 0 obj
+192 0 obj
 <<
-/BaseFont /AAAAAA+DejaVuSans /FirstChar 0 /FontDescriptor 157 0 R /LastChar 127 /Name /F3+0 /Subtype /TrueType 
-  /ToUnicode 155 0 R /Type /Font /Widths [ 600.0977 317.8711 837.8906 500 684.082 1000 600.0977 600.0977 600.0977 600.0977 
+/BaseFont /AAAAAA+DejaVuSans /FirstChar 0 /FontDescriptor 191 0 R /LastChar 127 /Name /F3+0 /Subtype /TrueType 
+  /ToUnicode 189 0 R /Type /Font /Widths [ 600.0977 317.8711 837.8906 500 684.082 1000 600.0977 600.0977 600.0977 600.0977 
   600.0977 600.0977 600.0977 600.0977 600.0977 600.0977 600.0977 600.0977 600.0977 600.0977 
   600.0977 600.0977 600.0977 600.0977 600.0977 600.0977 600.0977 600.0977 600.0977 600.0977 
   600.0977 600.0977 317.8711 400.8789 459.9609 837.8906 636.2305 950.1953 779.7852 274.9023 
@@ -1333,66 +1584,80 @@ endobj
   591.7969 591.7969 524.9023 636.2305 336.9141 636.2305 837.8906 600.0977 ]
 >>
 endobj
-159 0 obj
+193 0 obj
 <<
-/PageMode /UseNone /Pages 161 0 R /Type /Catalog
+/PageMode /UseNone /Pages 195 0 R /Type /Catalog
 >>
 endobj
-160 0 obj
+194 0 obj
 <<
 /Author (Ryan Schmitt) /CreationDate (D:20000101000000+00'00') /Creator (The Exoplanet Codex) /Keywords () /ModDate (D:20000101000000+00'00') /Producer (ReportLab PDF Library - \(opensource\)) 
   /Subject (Solar photospheric abundance appendix \267 P \267 The Exoplanet Codex) /Title (Solar P appendix) /Trapped /False
 >>
 endobj
-161 0 obj
+195 0 obj
 <<
-/Count 6 /Kids [ 4 0 R 5 0 R 6 0 R 16 0 R 82 0 R 150 0 R ] /Type /Pages
+/Count 8 /Kids [ 4 0 R 5 0 R 6 0 R 7 0 R 17 0 R 65 0 R 168 0 R 184 0 R ] /Type /Pages
 >>
 endobj
-162 0 obj
+196 0 obj
 <<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 2189
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 2529
 >>
 stream
-Gatm=>?fiA&:Mm.R$[5-$]a;[fdF5TbEcuojP0BZ(WB7->MDb%)p#eOOlSKV&19;P$;MegB?n`KbXbPQpnIV/S,rONK&Jcue:u?bW,&pt\q'D"i"s+D>Mk/OQTu+-<Z":Lc5I,KM'DgL`g.Fq:<Wchli\T*\pcL/`do)Wd-$A"HjXLqn9&+NO5NEa3pIeh2N<(s6?,(PFBTUt&-tj@+@[4eA\Z'"/5P"h/6geM0`#_ukMO$Z?CZI.+2Q\bBBS._@IsXkYEd@u@oL^7^iJr?!<Ti=(u"C=:_:$c*!?T_9PE'#S;I,*'l:`70G/;in[sMo67D=.0i(rtb?.I5K-cE02Yo$Wh8m#QEU>,Y[0_S'UeS?7.4a<hfR2!98b2@[QEES+l8ml^Y#c!s_f\)bP-QEK'AGaKo[o2Jk;g095hcKrNb:j7=J9X<Y(tWUG!$#4h@D.ZmK^:g9,JQ!$p;kBm(i3ohkb:oA?d'c'VMqOp^SsbT&=n4$;n_\+4DS2CX<'V_04=Armq,p)qZ5&V%FUe@"]PJj$0f8J@Er[N>.Dde_75%HAkOH#MEApeA0Qg^f>8=H"emp>2O.dnsulPQ5\3&&3XF*Fm^@jbAK)UarjZqpG*(j6K>df\btc)C"D959+`ap,G4B+l`@qj*&a'`HDGmnNIUGB#I\uPDIP]"M,MFjN#,%oCg?'8QH(MXe8":<K^\[!M:8JpM.4(Ap&JBB6p!,H&G;PW(!]FcS`UuTlSM\r^4W4SH6dc=NRL:i['hdH"*^=#BZB"Y=hs!uWo,s<or"ssK-"=g+"q.Ko'MIi"*NE3;iZj^*OT_3_%U%h*`JK*MKfA;mfC!p;oT,F8LkPoY$iI*&^^oi4WaB(]R-IQNK8;Ag`to`=jH-NE4E(7Tj5[%B6#Ch3oh_kF]8k6_e8?5#Ch3hd,^lX`)Z1FXkPr1;0@&m2RPD-l@s5jY6\3X`RCNrl`gIo(,[XWU8[,ZGh?itrYDt&fT=S-m`0+4ZArQ_2OjK#6)Sap@So:?du7]BJ3Vt?_=+mu>d`HggIIUm&I2"(Jo[/Ja>fA`Td'h]E7BjIKA9&6[Pnek_/D+(f2sanRlK30"a!SP;,rA-*%js@Ucd&rl8aCjR&-+G%V_)IOSI)F_0%;J;dortr:!S53rtr.c:Voq53i%,c/B90k3Wdl![>\bpoHK!;+6`j!GCp2[kgGZpNf$[1L?_/&h6Qh7EL_*>ZdPg,^+[;7-iHYBHmCHmD^b=qh\XP;<T&e-;km\P7kR-n+chNC>%'c1iG94;jq-@#+mP<k?[H0?k7F,]AmRNJYr/B?(BJ`^+@3uMG)WZY-r%kTppIdfkd@33l.=L_:jHV@RsK-C![/[8`.X#V1<qk,lCF:>i=oE,RRBq\_bUrUOuipG/^Alcunu/_'YXe3)Xh7I08,fc\9LD[gKH?23&XR#,k+?l`N@bj2D)^7]hcR-PJ5R`)Z<'Aa6VD0.a5rb]8m\lPg\<],^EM!EnuDcUmbMRV\9kfpESH3QEIqRpgtM)>Dicj@2OCeBs+:1XQrjEE?`G=:s^MID,N<*K)mhNP=,/DT,#n$A]>u]g@1;0oT>9ig+N6NC+p@$LN;98#eQ#XjomOeKsmu8)80)2QdNsMVS;Nj?>.`"q9YeVJZH5pKF[Kr_-U4jKB>W9X4f!W"Rsg[elkjkuB"5Mbd8PM?7=F<,]sJ<!00Kkd(;ki0$mEa#ij`l[`f6L=b#+qq)95>c%l8a2bDI(H7Xqs8B>mrU(5\+8)KWZQ\1&7o&]8+.[iXB[d`+Mp?CoQ)W[\PO?tFcO$<8ABYDQ[<s7;<_%o`9\EM^C@\*ee7tb>Ya`3F!K6!<@.=<XPXu1Za)@"=iKPX02QtFW%fS;O-7T8[5"Cg(C3+Vs#VG*l0CLn6nQtI+i0.6pU\";)JbBr->h,m?6`-<p.Rh1*GGQbCl-5;GAA5CSqTDYaDN\RJko;@Q"%AJq<RZro<,B'b%r9I"%TLYk6/rB9hf=q.V!=!JQ.U,FPfXr$;S[rso-D(V(B0T7:q\<^1,B07S&mV*mub6mrj5_pFd;!I8[gT=04Q?W9$f-sFubQ(r#nfcok,p)d<-b<#,Q'^$H'$C.anP!E-!/43_2&N50db!LE5Oak5<#P#Z\nd<hrm`o)u_U#7<;8FJ(n:k!1)sgEZK-3T0]"!W;Sq,7#3qO!%j"5KO?!D#~>endstream
+Gatm=>C5)6(4G@Im$B^[SH`U"m[g=M_mH!!FOIsKV@Rqa[K(MfMb8-uoBU$^^-E#B;I%X2`g52i/FC-H&hriCoY46-nB2M8^ChY)9]nY\_h%&B(f(Con7,Vt27tmqpn;I+5oAOY_<=rQZ7gT;\<1>meG!R`Danfg$g6s%G6/D%N&$15iKb!<%h-oEEM,U6o`kn`KUs'3=:>b3e->^q"D1Ir9J\NJHB$f!Y-uM1/7mG`o_fWH?iI_8Gk5W3KsuQgNk`5YkuX8OXDBe2Mn!(!L5kg%#jAca?oe*LI^fbr,ET*:K$*tk>JAB]:1G&,bbHq'Gl\GQ8Urto<D%=56p,'W"rE2'oQ.Ze6H^LK@t!O@2PK\!e0[k68d3uN?*.3M-VlDhd]lN!3-K8`fD?$%@1k/uUo9ik9Zn@f1:5<kIRP%]aK>Ppm961c7c7F`j5Mr#CtFF=G6>a8ocVk.$,R$-"4qZ)bBLYeG:?3"/^AD?$0WEb^*?631UsT%"A%OIe*K-iD9r?Z_,f3/rn@E/lWZ"<90tJj`sg_tMt`dU-Fd:ZP#1+>-a!?+TBF;XO!$Mg#;n3?/)W1d;L)>LigSbHQEmiuE>oC%CJ=]"_Uc-4e6#aU3OT,8gYJ4,TE_d^o:+iK0?\)^*jl^0HmeR--*[(am+H)OFeqTP-fs\FMpChc!n:`:Y*Q`YEj]F%M1Emo4JmD2j\!dpN_"D$O--q$M^91;"*"A*INWeA@u$h^h'^*S_+qUf!T^tagM5X)Ugs,^jBXc='8b4"mHFeaqjpQL%)u!DLUX:9T@)3(%u'->(lJ>L+VUH>%`AOLqgk+j'K2#jkY+!/_&c5e01BseZS)=7G>gs;;ai4r)6RD`G3@TNaGaWTn++(\\,TpD1OSW<j^h;jjI=P1T@"moOTiqh8Fgl@;Ps;h*3D[8m/%7lIQ^'ZTf&^Bj;k5]S[qhD0%Zug4>:Qe\$%<6XfhHuOmhulJ=<?i/WGZd^&]%hAuM"[DK/L7P>:f2m[CGB=+M>MnUNnaEg:*4]nW#8@L7Sb^cT@RR?UCeDkcVDNHqB1<M>"RR7PC9Q)2hFK\-"K#m$7Fl%!=cF+F$MkeS@+'f"F\?qiT,iR3AD1?@Co@lbmS)a1>F"'CUuC1u3B9l^FN^Nm>X6l\-3e\fBkS;OgpJ0g+bJYML`IU>:O\d#A7[/l,8kP0[NX\_HC1:m`[UEsej6ih'd*oEB&ckm'8((*pc,VM&FB-^3P5?=NOqa@M@rO^dCh(eab7Y-5DEt'!_=Yrn]N1td]dtdfidsn<F3>P:k4XRZ-l/Qm@jdkF=i18`mf\/Jq]D!@6SCV,_'0InB6?]*(D;%GBeNTe_Cgh]P_<_QGFq`QkOJj.^j6]89'=7.:Z=Q9BMhF79^Gi\!Icl;!8ZoPo#C(2?cgKJV$/J,/#oXoSiTQ^N"?e+$I4(8'+k1E-*$Yk`P<R004+Zc@BhMHkmE"'99`1+8EnN!M&r(k![&]"[;41=iNY_450@/)ApAVu.Gk)d0j4j/\9n<X&G6LXg&iXdIL^SbkON#IPPep\0,/K]%\uGpRVsEIK*I4hLHrO[+Td\Go'W`B+8]TgRIUlmiX/["&ZJR2-*9O2"CW"Y=eNISLB7o>Ha/`R?fZ\C&EWWQ-$)^Ae1i5qX17L#Gfhj5ej*S1d+_iW=JIsr:W@mID9V7,T]bQu?;)M=%1RS2ircnoE1uIarCj+E_0Jm`<A9"6'Ik<+HX\``TO42+WCa1WN[o_dmP$YP85)P:"7Rc4h$,i7.G8k;[V;NBX(#S2+B0]m*n(D34>"\7>ZidV/jhFtN1<C.KU(geCg=Aj#eB<[.-8!3b`WaEbI9dO[W?,kgcpp;Kcm4Oq8@V;&C#%Fcb-@/4om%BFd*rF0_]bQ<[B8[SJH%\uT68Q'l>L`GSTpYrV9h@:8GeQ8<d]dD&&rW9]2e\XPLf$26W@_d),Yt$QHtAs,MA35.@kIP#&i3]48YghPfo7>cmU@INA_?E<(aY<^:a`(;jONKW]lNUqJULjdrNFZ3LZc@0,&qQ.aM5%B'>'JPAU\uq%IY_f]im&p6a64[B+45k1Z/=R=Yn6.TLrMRj#9)qROgj?OGP=X"l&:[S*3#6QQeMb#D`OLo7Pr<.&A+gifO"L2.\tn9i'PW[<u6(94n+1+AAV"pKdLAud1aW)U6Y'm>?07Boj'eQM]fn([L/l+Kjl]I*-Db]-^coo1TL=H,-RZqs&fe(W'<U9mo"[7M[aY.t47LlJ`;e1P<p-5_Po/'54WGhe7V\(VjmEpPuNCE&6?h:f64edK<bPMP\@AQ";@D0IOUQ:/?t^aaF84/s;g]WAZQm=CWI$4"_>.OVelk592+]*92F<IK+S,Q!t(6driB6<k4RCRf$D+JrP-$!S?&=fNsk'e*6/5i!i]9"V+cg(:6Obg_h-)3$ME*befL6#ZXS.3KW[37<&4DjB#fmVS@Q:-#@R9d;KO3fGp_D7Ddk`(PO&ks%DpoXDl2`"&A%Z@hjJB^J""]B0.Nm6&1VQ^sOjrcZ3KGlWJH!P;AS2?~>endstream
 endobj
-163 0 obj
+197 0 obj
 <<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 2777
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 2945
 >>
 stream
-Gb"/*>B<_'&q3'[6;Lg:.5Yeq<V+-TYUgJ%&jJ'MGqmSNRi,RbP75\5qJ"cHmDQ8ri&If0JSFdkF\D$!::JpX_XIfI^Om+Ac[+[8QU$(bhC/Is-0`)hqn;,Jrbro"_[jkFEJdrc/4qca^RRtf+!r)/)K7Fp)uWVN2E6uUSZ7`?>-PU*\$A.C0.+s@L,-_EOFltO#j'u$ZXip361'aB15o=IUPdn6NT*1]#Z\\n7_-!DYP7L6ZN&n8K==Y6mJ"]n?XN/LGXQkmPMTef1DLmoG(^3mhk3<8XQ=J"O`=Yq!YlTV`l?Qt]pO0b%k%=>p4Sr0#$7RCHqB>9"4DXhS.GMWp2ViIBtr*<oM\ig.]\eo;dbd7XYlIWfBRqo8!@A28e+Dlr4F&BS:+[iPu9:C;V9aTHMCQk9TB>W*M$K57<6E@'7_Ic7Ja[sW?o2mJ/*r'8Z:1p8;3\%$RNmQX+kB[V&9M^YqE$s&Z$3'7d2rl,Y-]C<a,hjTXqu7-+hZp5q,8T3q83YF;O\^.>lM\To76HDX_0G=1DRUBXkkl(AJt7B.kL8qCdZ_^*]f3T2$c_-Qg`F%%m7QOrOlXQQ=WFnRk>)hme\mLRX<D8tC(JJ+u_G]/B9`7M5l=US$JT:Kql9\7&gSBOQ^<((B1Kb)8:hIY`kn('DBm+DfQP)j$C*B90\$me*8t+ASLM^-:=:qMG+cf'4'`p[i_!i:mo#+Spfa^Re^B1gK"W!Z*D+h@`fGY-X8>E3rsM/QR#r/O$jl5[HrFIsQ)u]GdE(p6,''e;"'diRt`SLhq<%hY-[/&e<[FG1qr]/U93BW/(t@-un8S3$K4?mKkT-(U><N_P(H2JEE(f>W7>?5sI%?A(9MuJ523WC)o[OnHVd6RS)]*i_$dAUQ@bBRL,EtD?9\2U8L,#*6a@?0:>'4gf5p_c7l7$LD8-]#,e;+RM:fO77O=c?'lQ?`s4<P$"`l7g(7jt5ZIeSJaXQcL08trIESM'bu.;>&I^5/Jq;/7\+5=g+Bulb#be&qhcgA[_LW%V<f<Oc_eGAR)T+#eP)#ChW'^k@*Gu!75T(sY;1.1<U)e,ni-T4cBM4a)9I;@nd&_=0iVr(.0rgV[[2+$X7@i3IK;N>UA2PorFq#NM@C]\,'c*?A!WO3<W6bZIK?N9Z_faTX=Fe#5Io,Y&%^Eg**>E<9'VI6bVPSe0?lFX#<l"Is>#9b<1G(WT97VUdj^?),OM[W1#^4&Sh&c>'$3]:W!%r9=JiW'Nio@FE3M)/A&,.i)KS#pYn;:XCZt&kd.(K-s<)a^>J-9TMH6g!aEOd#6(nXLJg-77ipl#'.]U;G@QY5??+b.8V5e%gSCaC(f14rdeK=d2_s!9D0G;QhQlp0sb?n9W4QQ4eP*8G%An/qT*H^!KC#.O>H&/9l".fB&SUBdQ1<%h$0l+Om=[-_n@/IWf7%&>Y2FiRX*Vo>,GC!+]G*(r&nqPB6`hg4P)Y!&RB]_!AfH`'r_+mDcma,dt5#3]Bo^>!(%mY\^`NpG+jghd_!7VF8*mbF76*b)7:4Q1U_8tP/VZ]n.nY0e155@o*Y(F3,"FmVt@<k=6C/?_krbKKH"bKH)>>VDO5Q<+JF=^K/<9c&6+f`bd8qOWSY]=@iC)$tKZhNf@:V#k#.kVk]C;q)'&Re<6`e/=%>&i70ePoPc^A!l4(LBDpd#C]&Bm\mt+9[t8p<6\%e&Ke0@b2HUd6Pc"9:DmKi*-fH,P2UNlhfQOZZroWq]BoCWrp.8PdD5+k]n[%$k_3&NS/6UliE9k"CR0>$U5:!+(f[NJfF>f*d0U4<!`%gS[(r#=N9@5b62@$m)$t"CTh8LMj[345-VnGBef8qRYg0qEY#B8GglmcE@fbe3/GHk[9dcICWM\_RLM5b`Ienr7llH'"D1''5j$.Xu7T7]EN([`PZtgFs+=m]rD5;^5Q-+=Z32n_03Y'NsA`-(c#+n.@i0fMVesph'iSj#pA]QIo*g+Y,&ZpuRaNK<<d;&HrS+oH*?I(4*ijQOW^G6GgmW5fN#ghJ2`)fj:ifk.Ekc>!m9OfB)(.BW"<!d06.'RfaKE%W+YS.X'>WKjV7,fuG8S3\J83hbnQ#P%>+klPK#mldSaNA*pa_LOHDfa8A(Mc#0cs-9[GGXoH_*Ht;<r,:VYMq)c`M2I0Jq:k*q^O1L6)JBZ$YmHk2"6Lr>gp[e2BilYcF;^hFRF><L_&02eW>gN1#UO1)%2VaaNJ0qa_LOH06B$X8.*/BXhN.b+Z!4<%!FQjgPH*tL5$Z+K-UR5j(@+:O/*DTm8B^W;!%"*!r\;*<$N7LfY_"7!oIil/Ct0A2)?ag7sJe)7&o"D$1adXP:'.5kK0.pY8C;.4,.\K7Rt9=(gMDhYh]b9%Q?<8:#Hle^`3&er%A0n[/E51n_Tb9l.+^1N#8Gk%sn#_RdZq;3soD2(VcFcI/R\d9k_"d-?9(A.hD$4.a[VPH:=k!N27`('=)Ba=+uPMd%#%mnaKb^!mb"5TQcti+a[,RWG5J"m$bWPRSSdZ^7BSk*W21B?ruc5.1U<NY?e$bh%*?;r\\+L3o<GKl0>0E3Kg58(oWN'3iW'A]5mWj'kN!MoEB-f@QPrC7XVRD.S"QBpVC/_O#Trm#@9-dLis3aFM0't6IUs_V>7p?f6b,Mmt\pbn/!3*o^%COXbSdGpB!q&d][OfW`3aRrEeW5?d8'C"$[u\Ek^J;#q(s+s.,:T,<f?_Q,C/RLCSa(4E^,!k.iL%Q0s(@n4e,q;q0-8n#sn?[\.uN?*2i;2l-6S#PS-L~>endstream
+Gb"/*>>lK]&q8H9R&:XAb*2)#:Z]\7lo8uF"SCVOnKNn1-:\k'jOcK-rq+uI&hHol=KWlI#'sp/\nAJKe(;88&;FO'^(88;4R83'?31.&qW@u,Q)+G7*;4`On;HmW)ubqX(oO=?cD"A.VjGlcptbR*<C8Bn"/F`]_hR>P]6!Z%8./HWK17c^jMeM#7uoFE:m$A!rs7`E1p^`dTnh2B3Fiu3bXN9E0fm:'`%+dj^DQ(hYClg-LZIs\mmh;f^-1hHkJ+bkI.rHhs!%E^hIe;t..%9T357b3;H_3)WZgEVL'/DMhMdGp5Bnp]1)WdkB?_;SRgqZDS&q1j1'XQM3kZLB-I$ot4_qd[l0LdlqDt[AN`0>K0<I+A&D-3!$RaEN?q-0ti:=1AS6^NuGa2/\$<#O2ep@8??p[VC+3,2hZq/KPIKK",YUEig4u@r%*O%kM-OI2L)l`>)j['8or2N7Eq9kacE3V$a*>>7`j[SK\D+%-H=KJtC$p\rfo,YHmRR&Al/I(a)e$KqcWE0M'_a9]Ws4"q6CUh7SJj[Qf5%0#WkTt]rOYqSRK^^k8bi*@rSNV7Z*b5%'=*&C=Ra,-7s1kfAo,=9=hVk>ASl-pVo0</ML#&2B"gCB\g?9pZgh.'VJ)"OB[ch/@Eu#bT--M3,@TBeAYSILa"(@g>?@Q9uS31]SgXjJ0IQ2V%r;-3Xj@AcV=K5`o_:-kcUXM^9F6I6lpj-pK,VBFB('lYcjrGW93YsfSiPBj+[lE&5ZZu5\&U>Clr)kiQn&=AQ,AH:N0VS]?1LtS^Bs,PA_/M(HINAs\#RDNtdIEk10=%J\Du,63EW(q-52Q)=.Zrm8-dqBj[Mp%'&`Wk1]4?0A*B=n,2Pq4&:75Y<c]%[Q!FdbYW5[KlUEaW.FUW927f_Xb.[AJC/*Z&P`_l,^ejOba2;/o7+$IWjZcBo,3-WCO<`*H04V[*`&NHRkcSIO4%F_,kZ3;pc"o#mhkW.LM3'\n044&a:]44fT-,KI+WDLTQkc0-';])M\`^4XK#V-B?^Z!=F;#kYX+%&RS+Y^DO!YiWapV1M&0IUG*XYW=?)CcVkdO3t_,mc%AD?T)aL98h\(PrcRMrS+^p8#LM']:<timV8_/m#Qt]1@l1B!!1Ehbd5upB'3B/VgUj=A`oq54"!b[Y%X`$snWtMHtu\G=bV"_5`r/*`3bc\dKg-'I;OQ'.*>pZ(iG8W3??$`R#2^\agj")drjnMa7\a,">N\B=X(6-<3A9%[=s&L_8Qahi[4-&M+ZTb4UY<j!s.QcfuPTb1%"HMVTsegrc(&\%<1QmK"Ju&h=5rbr&)b/,oRLQd^VBW:t!;$jQ]g5JDg36/"?%KF0"I!L)G]lT.[iYtEi>.+E*J8921'X#'=,X:?p+mZlB%H$<EsLeh4bM?;I,Y:`>;-YF=%Z+,@DfFaat!\>EPkKU)r$lebPL':tt8OSQm;&PbSj77*IZGRq#_Ks/kE+kd2D2h8?)9[2NYY7JnY#<):9R4l+5r")rL9)Im^s!Y@k!YH)UKF2Lp)!+B`T(Tr$8Q7B&&2]H#gL>/*6X@Be`qB<1iGMd'tUWlhLt7r"*8;sqES0PG)Ka9`#];0'+;2<eI771aD$MR\/7UQ@=\T>+0:Vq/>uIlApb!m0Zq@N2jVTG*jNLol4i7b)iUM'8\86t$!X6rcpcjTH^R!*6*]dql<%)(45PYpgWr23`b(L5V+WbSH`j1tgOXsug$GI/qs$EGO<;P^e(Jhl0aXDsq]c?_mI=RCnR0ZPDWM)W:W7fN%DFhBCm,s>4WNf8*:2q+mI]<UZ@`UT3'PSjh&7s/2NG65&T,^AOR3(52J`4]%Q?7o3*ZE**p;mmN?<N76eZ#0LR]EUIiaTj?oC2s["U,oqNdE(mD(@+mK0A9jgV#3DB/n8:mYMI.:FsI2e765Ahp_pWA6V3L!K(2cciJid#Qlj9mZ\fkue?Qf]%b\8mls6b4o66,F_>iB;V"Ha0Fu5AU;nsc7[K;dh"`>SR$Z!Vn9`phdc&_NAf/[BE7q@Db&1TpKK\p,11I&UGf:PCj6budgQ+('rklF<Q_0TqSlopL@I\(n.X1TRArRuWF""*<s$c";B^?h57kLjGp7RfEZf\IYsS(dNd%56p@AipSi3Y<lae!#f2J(XCBU&J&]*lc^E!I\_l.2B'RZ,n9*Gt"NTl#7'N5o9=fV)o.(<6D<f_5iQFHV`JM3D9I3=0C$\O-RPUh;*'WJ<hV!_0q9V'9kZC>&ddB-"NWnUfuYl-u^gjh&Q!U.h;n;\RZfq/?DJ%u?*FL5FCmEKX)Qt9_oN'OP^P]7!SMGu9])m#90+q;>q?`GX$@P0AT[*>@tl6YhF,olG(;G$P_+-7U@SkpV8NapbIW`gEmkYm"8ZISX[gReQ&K>]BoKEJ<`R0lH<"\'tB)&p=f_Ai[\R7Lkf&d_5$Im3,;1t?"s^JRlC8qYf`rbb:h?fC5i;3WOP8G\H$UrbEX8=&:<G-%]E`uk.#TG":JEGa$AP9.#7kS/@uGD#u4HGs476[#/-D!UW-4.[r*GN65#'h0krf/Zn\n(_5]pXEMurU^hMfg!#o5P^ci,eCZojSO!dh`Ju5&<u]Q"oW4[lS^=2,t=9_3h^q`$;O7TB0p.7-]tuonV$I2i6ieCRO+l9Un+[lPV5pclDu(h4AVPF5$O%Wfs.P\*Im9o6q4>n.I:jthrd"oD=j"CL4]@9U7Hu>A3EgnSm'7aEO"K[IJ?^aZ2D(><N:0^(-t^[>k^h4=oI)/^s^5QaE3Mrs'q#lm<g3\KitFP?.+e!?^a)YKunA<(u:?iFo7qo&0^,;&jG/@$GM-^ZJ(onqTdIgb<Ob^)p1AsnP1V7"WB'qb.f.NI)\9mV>N^S+]tfCo7p/8P^hJt[267BQ&#WIW[XM2A&bFg1E%O^)%G5]C3BH*:Cq6S_@+/h]2a>b4=3IBrrY)Q(s`~>endstream
 endobj
-164 0 obj
+198 0 obj
 <<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 3416
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 3404
 >>
 stream
-Gb"/)>BAOW(4Ol=3);V..kq1q9V9bcC"$U5EAZ/4N*d\7ZIi!L6@uJU^OEp"O;.*9MVV.=SXnDC>9n`?rQ]UPd"5MM$hHI7')f>5V_82[NtuLDJJ6Di%@o*uTCM;oAfCXO0#_Pg,Y=G4e`>u<Wo!_U/Y+Ter(P,XdZ<4#*CT-Q>fK&RP"8.ZW&:,FP7J>I%:(N,K[4#dGTr.&K^+I%[#<5&fVQM\XGXt47X<nONY<>C>fU?dVMh'Bl1DH/n)$6WHb,jdmnQW-HU<YJC%34um.d.XUQc`?nma'V_BeZ'5:VQ>Yp(9I@TJ[pn#%P`AQ_uQV,jt'Z?E9@:$8Z086o6-6C(5VeOj+-<IHUQrX^`8e8p9^Gdi&X-<OVRA&?9dO>X^!\_F*(Q!Z].bJ8<B&bsK"Hp,*--%3uqgK\qtHEJ(/Kp[4d^#$j=7K1qi`"0O<+=E#Y3!f%5nbgb3Z_&R>7$j+c^a2RSg+A"ek]h(amI(e^O^[c67f^?o*odc!Bd=i1>pfZ/mhIX%mdjsc*)RQN"6MgDS.o;):n0@5?2h`B)fnYY&-io,cI4cT?Ro<02fXg6l]N\Rf)XMDb%sn0l4[4GaEIKKbR%c.YSDL.+tccH/dB=CI#&oZX-ZSmFmJFq1X;X`Y;s)\Q2F&5;irECN4)`[Z?<=rT,?25pZ_;@l21'""CV6png\P`^4]VWU[Eb3KKe>kL=pHjQe@s?_T`jE`UFK7mHj(aH=aAU]\+$:\K[kA((N]1:m%*EZ,>RShCMFr/tAoKW`>H9qPcs[g.@E4EN]TgfL6(!8[pK:EWFrCcTnjn4N@oh[kLV_1h,D"8MFEM(S.a$l@K'spQ!j^$@B^<@?=ZLIUEkO&#i=b,slRn!M1CJ1M0h<#6Y/nU)Nh>,]*2kT'32UQ]O[&lp`g^(lI<$1tEPt0H:a&J`O>.!?7!i:cP-l/0B;U&[@gMGM.12"G.Ac@H&4.LPnA6k]4='AcY8oOj/KWY1Rk^WMj1^,DZp-<5_%nXg!ROR&!h!Ej`dWmHD]:+:H%aA,u^""2nj0na.`3AWp'n$;hL]UTP9d>!(O0GkQ+<3h`%Ydp[[ipj:tIJ_=)-)&\AO(64@!-H=RjE;]pT%>FOX<+(M5M1&eeNOXeJIt.b8q7hsphB%da@fIAVr$,pk9=S)uK^jUV71pdaO/%7[KkXta=rQ%#oq`WT#]U8@RSjY@-ar'$#^@GT"RNZ:%35,nlJW6)li*ofk@$N?q]OZ,_4]J?%>G<b7tr+[K&[YULcD9@R6\:A!#+/$O#[[`PcHiH?^adBoIkMreWnEQZX\FU[K)I4a9R1jN=Z#NHk?*K$Ins-&,7S$$m*Lqs4?"Wj-S_q])pq\LNWiN3u'kcC[c9q#es6Q5EZAd^u;>];]0TF7..Od_6'iUs(5mdi]F1((]=1pl0H8BYie&$$I-C!r`n1B6/o?MP8(`A'_"q`N(9UQ)"<1J!3Z/!GC8<8i,jmOpm=P[a#phd+u)7^\i2l5_qIQPY+Y<Y%%j[b1WM#3ILo&ZrtGt;U9sq'Wo"oDgs<A?"lB$el;jd98[SMjF/7;fD!"KBXtE:I-mcDJ]u_3s=1)eM@goUpNi1@*bViF1&Z/U*U:a_[5+^e5e6Q@^g.]i^5rG\AP*ZuLl\:_2>g6q\'eA(-OX`"La0XXQ.7E6be5]51B;h7;V&_TSo,;[o5A)RWH'.]8P^f[H-nN7hH(e9![;IF/[SC`T[:f`OQ?fI58Ic2;HIihnkI/fX7mAdFb]PePQ9_KOour6`:ZgDHV$b)1Xg*fQEXT0scDOQ=Tk'o)cdP'*o_aP50<9Cq/a_e->GtbA@<&DmL!8&(QIdI$I:UaNWmXSEn>dm9-pG&1%2S^d<^p,,&X[]HD0p\PfTF/Sb&MDme'83nL<d?Pf6suQ^6Ni)h[%9*>o%^l@5o)=NSH"I8;Ef&C7Al-Q.45a:b=]\;Wh%/D.lU`H4sPY\u[`OBLF".0YQGg/eL>;rG-/T]^@/LgS,fjf204u<u5\Af#TJ<"1[n1JC(Q<Sg2crFhT[e*CASh],cuB+Z8.W<P\t>U.P`aB>bQg-mJDkaS#3:UqXpEQ!0T[U(B.H=3ul7n#1!,]I40i)i^e%kY2;u8e2hU<QM!d$ET#4pfu@^iYliYP=LBl['GuD2DY[dZ'MqgM]`)#<=-d17qg03hZ27>:ND:'Z-@qYI<#O/VcPr[kDTOHoX2^^g-Q"C/,5^t]!sYYb#Pju>Tn$+,Y729QIl(IWA/CDK`FrKeJ40W$VRrT.X"XeAW9)7c68AAe+?F4C9W1:`'a^=M>-ATXE9;DDGaN?HZ`/u#l]L'ORYU"A%"Hf&?]`VW>b]aD*n_mXr(T3H$?Qt3R4(*c>0RU^^&McAu@EF["k`b']c_XY;Y`\]:Bgm%Uhj")sUkq1Gj&f)>#]9)^B!+d2j:U;VnucQiN4b'f,1'JrA4teDskU=j_9/N!i(CK'kPJ4f<BY"Z*3M"HZ;g.MIn:Y]4eGK,:mGR%XN=AQ.,@V>qqu6^!CE+H6\#De(lVVGX@qhH.#QG,[HCI?(Gc%*-"s>JlIA2\m-#&u_+=ALQ>9A0kK%1>k2$)Z)H;W-o*K0k$PK37VS3S,<?^d)ki/<A^"L08uY$;Dt&T/tlPG)EtSeQnYT+)RoI^SB@q9)AD2E[T&!U^JG.c#Jg6Nd)DmQDWl*ggiq"j?U!M9NB"e%`H,radWge$<7RM:7PURo0.7HLZ8%>ehbO(J9:agig4h>P1Td(sXGoT^!Y0`1G:X/jmajn2K21$BQijtG@ph;aMJfBZW1D[6Qb/7Yq(:7@*.hgJ4Id?"m#0bNY1;G?[uc=`[&nCRgmP6ZZb8&<)\e<V'"/rHj*I>?qj"lAbQsJeLXih>U;`Tc1Os_i$\mZG)[WLQ>fm>pCr"MuSM^-LX_H\VS"862/X=%LWpJ+mZPa_qN'[NRG@]2(*ZGd)?/)cUZ43SV(>5?t"3JP#9P%M@g@a4!Y"d4qbX6Lhk[t1K5$RuoD:XgSMMR1q!!s6h"$b%j"bYorg,(T[M@UIm*-5u8d=^<+qKPiSL4%8g*r2BCO!Go4g>fu0aP4C7$#s3]GkSXK(I)X08(7)\UZk&bg%]e[c!Ps5F<C]XHo*oKNlY*>o_sY=?_"ej48nq;rHh#O8$JOu0='H+5FKp"k<IA;`Q-ZJIgW\GqRWf`lp$<!)g;67E-Lq`EAU0$4WiIO/IpSK2;[U(#M]a*UFCV4&<H2:&X@Y>^DutieOJAANhbf!;b^K[maU6hKAKu)lIq;.qgU,YQ]04fVHn'MK(tI%,S"CP+,8.S`Z#$OloVS_o;R$75>7*Xj$qm14MC@UJe')hRGD^CjfR-JbCuY%;"L&!4d\5nd_fXG5UTh2k%UGL$mdhBooe8!a+3-.PJ_?hE9Q-)mmW:"+,nYHf&FT#-N=5a;@_:~>endstream
+Gb"/*96V&['&NLeBQ]AE&rkb/\LSeR@Gih5n:F(eST[*bN85N.D'&<7Db4]cD9"C)N<(,]ah_sg.TNIZl;NttTnpJpoq2$oTr/"blZ7q36\>uF!Xgi0NQqdB&+IK(*sTI_6/"qIN&AE$qt557:Z#5T=QYS*R9!BoPC+X?*Q]f`$oP'+$;lc/=k3DMLP[:lLadQJ&8'EA@ShL/"6m0m8/#Ni#pKRP:l>2Q/Qd>4#\Hi8ro!NlFT29c\$)F:3?Oo,J"E4GItS#UUVUH<1ZjWgAJ+&Y^BT6U)T0L!6/$JcE=eq:(_]s-5H?u5P:@Le6Stn8q6VOhF@ca,`TQN0P*JJ"=2X#RY3P>UoPIVX/Am\X[^&r;6<L;]._Mf/=cM:4m.Rk9LZ?]BY>T=kWSloSCVBM+Q0;M&1EAFA+rOhSPgWK*!e$PD(Pm8M0O-@`&2oD[+lTn=>]OrVU5'K[e185E(`UCgOd$J7/_-S4K&/MsfPVkjJFXcC2d!%8K9QKXE8l5Bkq;Bk0*tZM)4GsP6P!C'2$=8p_@lUdC$jG&JO)(;BtM_jY^9ZKdGl;<PD'bI3$[:P=c0L1%<3?*F>SdQrjbn0-[:qh''r=E(f#^=EVQ89p,6+.ahsk0]Y&40O.hn9?D-J6GCGNhOo6YorO8,S&:!\o;>,8t6NU9k6TG:Zka:?_pus9,fBL>[\#L,?'b*5g*_,n]U6i^8Ss7-=>^W(?o*,'t]rL@t)401jd:?JtZS73,Tf9.[kDOIf'VhBTb.KtmC'`BE8d:T.Qb`Yp-j?qJ\!dc/>l*E`1;tpZ_ueoQ(>M0-O(/:0.JQ0??t0Lr]6hnl[8Y32h+S.pB%.SHX-H$,6(1hX/,+_5<LuDJ>)'RHb[;\CL4Y."<(d@hD+MV`X:gsMPW[MnWg35Aq7/e4(]`NL0S'h/K:gs4/<gjukpJ0Og6qoBIN,33=:'6;?GT%b;33bi9,I.?1KAZ.5*Rn?P#L=L74CopKnp@Y4DclANtMUS<6W>7ZpSga//SF8#/a"ag`dcXZ1S!Tb$dCpE1"3'"RK6!N\/HcNYH/$N,]@dYZo<f;`hi*DWQVeW7HQATm#;aMsYgC2rM4ZqXttc&kg@`ETL"!7'4F[5N)S!]bi*KHbBdh0@9.fnEZ8K*\JH+7n<d*GsLUOm^/2/0il'oYZLFL]dmBOo;uGh_Z''Z>c)&6_&j02YM>H@[`JG6Qi1"WHCk-EQq-6!UHLlMr,u1*]:I0h+Y"Cp9s@!!\q8@;#ALUu88EZBl,,o'?nqqPmeh]@%/-F-U9k"d%@M6%ksR+R(1:$s"N2G0pICHKQl@D;oL_eY\75n^OZ-*BYk@npMqc>u::HC7?W&G[FqihidsDTl!,AZ<JXT-;!=?P9IN/u:OfrU2"X-#m6G_VH!Gp8OBP*ff0SL7kHZh=rJ@a*JkoQ7FJcumAfbgg,`[V,'dGU_45<o6O<I:Q0YCI`uk"[K\?5HS"kJZi+4\Zuj+A)9T8[64f;1'#kloth'(6%(#!e&_ogTc/'q9]172Q`hKBHSmmn3lJXBOEEZ:d_\Xd9o8ZGd[hM4N#pUh^U%ZI"+B`.p_rSF,"#"'NV_BM[S2A'gk%P]807H#;eu7I:#l'Z$$i]c39_O,JRHuWHEL&%L&@Xh*Oi(<5:Z$ZBIu==4o=ArIGnUeH7<``n&#tIOdKpNAs5QC/X,fEO1_cNgd@'Ka1Q4WGOA[)LY$D_aJKgM?QTXT@6q>*A"X/Gm=o!5]Bra,q9XC:c/k7iuoBGL\1O^Gt/UbE5Zu.T4Wd=[eTDG;2Z?pjUWYB4*b&e7EN7s.@+'tMJkiOD\.Y"hcY7QWAAo8(s!eEe?_Sp[lkYNj'g8bU4J%+$,TFu&)djN$W);mS.6/\/_^s77&6>H@]gEsMk&%9[g=(mg^)=0Kr(.ho>V!,c:&qRA<GPXD!f/X1)GYa6uSK5U$tM_fRNZ^1+2I[A<,#2+L"%l3O%3IB&4:1kjbn?5bS0M+CP]e:gh)<(^/GF0j);GrC>o%`.4"F#J]EA+89T6*GgcCk'5m,TTGfa(tSs_&/8=VmW?Y_*"qU&#1k4-<,]>K>*kqe]`>mtUAf@Ac>I*F5crQK"8[:$alekh.>I&4FSR>Z6I`BW":g'RU8j,`$r#lQHb"%7gEC!ck\upQTNhXN-2/4p0S'7'mtM=@Jr7"M*(iVXE"._9mMu`I!6R8GV5kc9Z/A*\fn31i/b,\B(WM;f6(XGa"N6-!3[CDZ9I`KNNl%:46'D2A"/KFNc4>TaJ.;ek%WD&u%S(It:iP=o1PdaHNu95JS=hs@%`2[JKl(md"VjC0(_"uPQc2:$(A\+s#`1G!nRXp.Y[$-^/M<8(</gIfmr0CD*\\d0p3fN;`7e(9@l<cc:]`uRmaX%=fPM3XXF'j)aET:)`R7JD,?#Ca\k@'SlnV5C8VX#NZ.'r<Nn7'#h>:Y)P=mPEhJ:[W\A[s`>PtV&h2RN.gA0"NmBfsM)!5MHE>uZD=kdjaTZ,1&rQ#Gfg>t1_LtRPhQC5,c?2sY)g$dmsm+KA$Mt;/-+<^QVq.,)_H?t13@PXA'j8:a;lFP&FQh\_:R:bF79Zita&Io'7#FYlrAhf\1Dfq0<.)No_>9/EW^i66\geO#gI;O++&C:cS*qTOV&^'3I]5;\@=ca'WYSSZrQ`Z:aU6mjQ9")TRk.>MR)R^`!"Dnh27&<SE__uCDqrWOC8Itc.X+QY%CX(R"=]os+hrS1Opgc?].B/=)D9<eEDq!Yng%Qf3&o1#-n!t#B4]f*R-J!$V5=7cM/P7!Ki]od2G(38#GcTObU*(<RqG&.VPrfe*)79R'"Vnp[K%[5kD++m/NX5Ra,UA*!:=;%)QGd@=9AHMc7Il%fOe2=g&>[DM80l<k0.E2h4,SOFHs!m'bI\n%/sY'4++@U`9(.7$MGh"B/G8b%UM:Qp"AH[1[`VOWRPJ!,[p>"Dr#_Otl$N/m_<Thij'1W*euQuH]%&1X<"Kbs&2cD.s,@!dB+=Q\K_9JCU[p%O5rC@4d&JYD\/Z:PmmZ')p"n9ME1T!9n>2KeouD&tNQ03O?"N-e"Pm%@+gdc4U:^\<4\9;q;ZQML<K1CV#@0/:)N;u?\=%8@N#?3UnRV!T+csn,@f^E8O^/bj*43?#C8Y?Y;kSE((Nkq$bN92Tdb.*>h7FLGk#DN,Bn#XlS2So3cig.&7=F0nj(G8gfH;N&;qFsOQYU`U8SG[$B+::DfrRJ9"EO6!0-=Wp]W.1Z/A/YST+ifgTQ+8m:9kitXfF,3DUGb8!N,S./,6&?0e(nM;4f*CpfWt/YGP]p;-cnk]Mm1pC&r<3pk8M2)IRFS$k:7PG_bp%Ranb7Ou[FC=-G@TYM]ms`%7Anr]t#cUoC4f:(4HUo,:S0mU9bQ\14gm)ZOcN$H.d=h&5nb#NbrD"9~>endstream
 endobj
-165 0 obj
+199 0 obj
 <<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 2604
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 2489
 >>
 stream
-Gatm=?$"aY(4Ff<\50_/CG>t,fmRmMV+m.#Y-"+(B0=Xo-qIl9&IM'$<e(&hJ.a.g(2[tmO$h;;mlC+EpE$8lD#?!YDmCX71SNFh(bpdmF(1a&dGuO3-\H@4E?+Qe/tPdGls!=$7sJh=qOLU/061h'M;opF%&RoU-Z^qskPd=1+r1?6$W#"28e-:l=LN/.7>n_Q5I)7E#BiLM0`X8h&INB4m&5K&/4%GS&V%'5_ooJ.c"f<7APD,;T<CIcIMu#GmH:P?QWH$>M^CZ%cBdcM5D[F%@6Xmfk=:ZpI1I%3a$;8-64FSch@HgNVT:'UM&FQK;D1I9d@G,1')-F3o0QE5S;DScWl6^hF1h-Sa'uL?4RgltBRGdKKj0sd7G#IZ.oFNrq\OVD\[KI>2gWWuRk6;W2G'6<[<'d$SRBCgaGHD`'jh7;NX8+Vn&-8M;;d,!O)*gd^.UCL&$1:>K>NjG'K<6hnpTD969dI-/Z2fY(=.%)"mDR%h[u\0$bgO`&W6@bR:GEo%9h\?!f+0@s(u/_n/<7bMS7Zn(X:[\/bBFR6]B\TdN=^Hq%!S^=DHVGS'3e0m'Ku5%i+$IGR)+@d.%]I(*bj`b/hPWi'C0N'?gEYFL6J+o7e'f,EI;ocN/p.I_e4]^H%2U,hq\ql&V'1[,E;_"YXX;T($`\r0[<"id":[ia:13Aj]f=1R3f>q/o@1U(:/D.P&`GTfahnfb'5mln',Ml'Eo_</PlhU.<S>2t(\)[m/;j0<"h?GJe]skJYpAmaVKS^\jMV9l;WJK5N*hJq(`A/<7@N>0:(qo;pB$*Nspj<Ls&I#ho:6X,cCtX>`Wr9(5IIp%-kbU$E;Q?&_$C`YX<o-[b,s'0(DkIdF.+m9u&`/iJL.ljh@srn>YW.-nO?bIc_U8'P]XSbS=2_#?nMn1?RUcMEjQ>Q_.VLNgXAE]^>sKaj/eV3e6:-nD<U7&YuU7CAsaW+DH=:kDGf,!`6E(6-R5Y>#fQ<H=n=<$o6Z-\<8A01\S<:UjJj8>X\F15X[uftemAJ&Uk`K>"e!@N0WNiG*$EZ%:)qRD#7"S\]J16f2X8@?ta,A-oaB--YeP(#80mK'7G&LtW$i3F9MWI_e%\G7O*ii:]q@SE<*&%-FuZj2$m#\]5?DR5sgJ&fU#b#msCY`qN&2CL,[XWALan9eGdI8VYsq88$G)N2=Y9J37<``J09)[,=oJU>^[VJPT`]Of\(7V^`F'>8N%OnDDKeSbp!8>D1V;<*"B>(r#il;f-e\<om,q;-k(tMPS,=JT7r\q&4/2"oO'mpR^-.r,?:NRp"0/jLI]tEX9g9S.*/!<m^lYn;TmAZPgONP0.Wmq_A7FS.+u:XA6/4Mk%eCeJ2rik]$3Zd.F&"7?)D2?`H!>rd+Pq!g%Pa(u'[MOkV8G++,XOfgV/m4.m$M=n#+-1ca0-X>#6Fl]X_o_Q*qKhq(8_$LVj#6%hEBllPZug\!,P4$V9Mi:[F;jg./foDW@c5E0<*E.RDe(3?&ZcMfND7e6cceiamumU>TJ(q_LBHsRMY)gn5!p,Mi9j3fEB-%8j"@R(Wm\?EK4Z>55.8"aXJrf==.I@uZBNj:KCEf%&diolEOPb*FFI5i]ENT4;>qWumoU><1,"BVA"Qn+,mf`b)=[1P_uWRrTN+D0;(WreVjU1@,iTo!Iagd4nEEX\o,OI-?cZbOf.%*KI,Ql1#]9IpID>OcijiEGUS-+k@'jBHRG3A#qg+*unm\5f\V+q-Hu)'@+'7[:oX?3un\n(D;>XI<deR"HudmErh?M9$G]P^g6dCN'@dNd6WE2qt)oRGaJ#?t/E[?C-2SCREm('$&;k'o)>BIuMX_XAu)!fKbuli>ZR$8X[^q5od81'IY;A$NXCNRHLL%U/<^C3jMGb4QdG)$"@W2Q`e3%BQ>c6HJqf%oFkG4E<HEOh[&n!<g;j?1lLD`mM/FdMAFlK1oWV$s#0HEFmY,VT4B0=#aUhHoOJo6(,hRU#[WgY?][s#X,r$!XV+a)G\ffk6)ABIDn!1;H*+D.4(MPK+*@IL0Ws[i<*H;;*`N8<dN-Z[!'`B#+<qp=KFjS#MgKl]2C6]Om^XHbje5Wq0J"rVP?]:8n8MGeW3D8W[6UP45&8Sq2iPZ,DYB,3#3PeY&(+F0cR;68[D4c0#kRar!?TT<(g\XOX-:]I^b*eR8o$:Q(3!='DP\PLd?H"c/K,QYmC$[3V5Z8a>?f/_[5QP]\r6&1J:(Nm[5-pDl.-C_F&f%IUbf3?3p!Si+PQV'd2aB%7IjFpp&[YcP),L.a6E<=@F6N3S`jmn4RSHB))>`JbRYn&rQ%I34OYb66>6pm@eXG.8%Td"?dLZkS];X$jsOeRZT\/jrL9``3Kq!YCc_aMlZh1a+,d!^Y-XPaS"9':$2dqU*ef*2W>>I/lCEru:E<fdIntdk8ECU=$km,'FOSi8ZGO]SP.oIOnH'_%Dk,#k2-4pS[\44THmVp@8+A$s"%V]=cc.O(OmuYd>[a(YIFDk!DjG#a9O?&N:5Qj)5%BqJ*jcMXZqU!n-W>ke<8@u\*Z<ah-4"tuQb:E%U?j5RB-k%/BZ3JUqW0=gqHL)-WN^)k\h4a/l\#KB"7T/JDu~>endstream
+Gb"/(>BA7a'7KVYkbkPelNl<"]2(ZnbE@I=\8(i>nhQNO[MDFZ7T(5pYQ%@YCfpdT0'*n8i,W@BUqWGg4rPEHnSue1ZljZUTuYJ"Ea5'WamgsT-5Ubf)1B<@Fj4b_pbkQ4@)[*uj/LGdk=QQZeC4h'f1SOH:;+_DkC/fBK5'De:)lkLI6"2]20q?im(gVnQK.L"Z<Sa`m?mNT"RXLSTZF"_N]Ru>!_0`8iJJ?e]55Z%]1s]&T%!MI2jY=V?Ct$Wfpf>>GE6G.%o%LaRk;s/JhS@kKDYu^r?.,+s&2?`10!=#;8d5/cMNe][465DAo^?sQ*uAt)nN:kLZG#+E`'t+<ASo5.D6R5ru*Qh`3gT>G<bZKR*bYt(_a&P/i6jsW%(rqZFb&Kde@S$n\+]j^0[p18_<44aI8*PY3gtANcXL=h0C:^P5M!SYnsp,:KAIHOWWKu]3aFCeVfP)dV;`"\AUt:[\+`K/2mpQh6icU)&?TB#QP_.1&aG&"qlO'[UOc3YF)#)+%Es'OMX!F1&kZ1dO)I+@?/A0ORgI%&-sY77hJYfiC=/D2VJcG@WV!0W>`oOC6k$[6B=^fI/9YAo!Y(e_:R:<2e'J6C#7u48Ze8TBffP?L.'LHF9unEb1r]@b+][jGc_;0<+f.O$X9f0lF*_`$kME%.8MIjEiQLXQ),m-3@;1*Q4'eALK<J=Zi5U<XiO_oY`bh^=uKM5EdIHU%B2D5nm"#UVf">_CR-ga/QkcN;9N3<AY.q-pkRa!o+Po\c"7Sl/UH.Y/]n9$B4IBgbhQFJW%CqJ6F,MaRV,>h96&/78PB^?[[@Jrhcme&o=IW[N6>0;cXq$OVmIut"#UJDe#^[C`_eHh(#6+Y,&8H_C14Z=F/dimg;F.1&o;7B?%_(V>H+T9bH1&grM1#DM5[NWDVjAo+$7:M48U1A+'/BDpG$!)R`M/a:UNM9ZC4gMB-B\Q]4ZoK#Eea$l;<OhM$u[sNZbF&>,iKJh:BO6OJL%E.+9A<<?Qg5XU<>l'"af_>lm4*%b6h<Ojbmme[1Y=(AY(,"a@"a0fB=)_`V4oF(4>h1iUa\0s.`nC#f[Rg49><152JLD?.`bM+h,1_6qR]3ocZ%o9Ln===Csu!Fo8HD8=55$C/fAAM[=4!$kL2dKF*GPr#fd_[DpqkWfR8BruL-A-`XO'UTQ2$@oK0j(KmaJ[PcZg,?Q82Vq1TLMiUAc>JAH<jlk]68='i/nTg#"KI/Vn9e_C-Xk9AJEnb"k[,-L@BAd)\;L[JN5EF'ULgmL[>(^J:?M6%"CkjSSPDVuM;';?/&-XrXj5AD<,%?84(Oq=<3+^U3R_7a6d[RJ_92;Ci&dSN]6g3/?AXWcd(m/(A\7NlX-*\m)@,7-mj6k<+-OWb/M!YX:UO^u_-aQ?FH\!U33.8[+pTM"TV-A<='IJ81N$u_:"0sW%6+?fjIPhhl\ikFD5+Lj:=W,2XQDE*=1Um,;NWj2<,Pl$O-*0)2B@ls:7SXh#TaY>7K`PID1=qOef>eTp!"_>\iT;;3u(q3>R)To]gD@(W>fq['LFa?Icl%G8p<3,`e6t4$N5,$k0hJA*lMQ;TJ%?b,8b/!QSO.JmdW+N-Zq>bBH$V6=]\c6F9L9uUb&ug*-W:e'9#7CDr3CH%H'[-9M6Y+C)]d3N5i$AH>Q;G2U:5]f%$^V'>csmA,:;`drl\oh[uSg[^n.`"JffS-mC:`*)25#*;Bg?R)SW&D43O\M@UJXkCph583k,/h6"UkCd'P81(:2D#<\=ma/2f7JTT4f*SEn[=$)02gSRs*T(R#%Km5BK[L.,Yi"J#lnkk'9Ogi#13R2W0]mb77<u3^HhU+1Yc"QsRM/7Q%U?5*pfs1,X,)LSRDD?E\3YWS?5o^oiNpB!;'F2<9U=*[U0<`[)J#!%'WW.fmB?#kV`Qb/4]mTC&SklN0oSVOA/u<g=m4aCqEAu4k'_o,qlDmspl+`%I*S`b<&A?.FRNn#55M2S[%c%^SIP_WH\-Y==;L3<oO6kg;Q+8:N00J0[GJ$[l-0mI-kfM)kjT3H,K5U7JG=Z?k\s)j,\&eHX"3V&sp,0'@2`Ah'*&1BaF*eJ:hq3dU6eURf+j@)40`^/bFr]W+A1$cZ&0U.\]ogFUj6g3^;5`54"q-&XA6X4>mb$*#VHsAIKr*+hjtD,^)/ZiBXMf:Fd)"+sBsp-C=EWX>Ael(?S)"Q<jc'bVAD?jEE4T>l\/qa0CqC7u_hBf4(BSfjJ@"WpHV_Dg;h%TR^"Il1PZkT/2qF%Ui:I-;pq^+RkJVjOkLjj9EeZN+g\Ul;I\BgMC`dT8]RBRj5TUc`cc\R9T$!)l;c&RslR5<^GRkML.k-9a5>[G)'Z>k&;NS[JO=5LL+?qI^3Te?%;lTfAb'LVSq/DKBg?dVPS>7@l/UQ?[?-Eh&U&PH5q.i2.3CH+R=N6EE1)q@Jma"-RlsNIA4Ss\?%,1YD%ak7Tb5Nt(s5t^HI_9/'DauY\5C"Ld%K~>endstream
 endobj
-166 0 obj
+200 0 obj
 <<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 2279
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 2702
 >>
 stream
-Gb"/(?$G$]&q/B8R&@+87Pk)X"R/+\Z'4<,S%=n,ZE<lrJ,h"(V$NNcioo:gJ<Xp(NYje!-?<nf*)iRtbf@D<B-:+qpnI.o2$<Vf!dcRL:^3*tB]'%JGlpR#_$.OiCR=!++<Y.]78Y&`;hMcM[[On9M8pA&Pn[Zd$_l&lN)Q=(+JM_HU^9^%LN`1A^a#B-K-'^A%sX&Q+c2k\%a[7B3[=u!,jJ&sB'9s+!Uk9Goo"(=q)+]?Hiut.IQ`.$nFgMs07H&HHM7gpJ&:8nkHj>-b/5&Y+86Rb0]5gHK):9j]P>MX6c,7J]'+p)p9McAe4,)!C-FFB"/gfK0HY,!bJH*YC@f9JeTB@<-;at%o-aptSQK)4\le"DKsAm6"ihb/dM+b>nDG\sT6N3^UJJjTZB,6KebLb3Q9d:C_@`Uh(3cBD3AnTR*Jf*giW-V>A0TrVNL8%?3-dCN6F\!L/R>*\1HP]a\]4g`Dsl^@G-omQ&0rB*j*XXg<d*DkGS-*`m5D#]>n!kFUVhP*c2!7u+tFMNG\N+s$UiXf2rPd,#m<3bV1)'EdA>Q]Q.9r@-!?fsM\W#%iTlfg0FUtjhqB+BLtfP$hnXQ!Q=7e8q0)/pPpoBQ)^KQ0fblX0#0O"qn8k]e;^_`j+j9`;2BIhE]YYW1cB&i-OA&Ue`f165ep>,#+A#1Wcqp]o,ijWT,%>CW/u7H!KA.GoJ(D&YpXE]KUXHg)XTLKrS'Yi@q>3#HrT<&X7p"<iIE)#,3$Mh(i-*$7QA\Hq1NapTjls*5?As@t(bnNE*Cjg7Gp"A.&k)jQ$pQJd:[ogpBkfJ]'iTcVR3no!.S;C&.<qXVWfh`.fa8BoAS"g/9pZonWPY6lo-DYHCbf4>jhc^I4OOU\YR7g/@Y2aReUYUNiKZn9;-h5J]-nc)5h]a_VP$R]Y6/kugKH*JIs]<2&[J=3Eic9L%h<.qiB-fnWb0!+<o)pMO6C6+S[87!PUm8qXH;G=PT@5rKe%_UK$*5qK+g&cl3:PF0Wd)>Gubb0I'V+<0umo\RkCs,PLID"9r;ZA%T(d^Z<<SKE8aeb6`Fqe9ZUaNB^$uS\UlSp16lKs?eMG7W[12S(4tbVZS4_kM9pH`rUOGI0r>\9AJ&>bR%G)+F>l'(+tHjs+>M-;0a1NXE8F3G>MW7J2JnA:WgV$M;h;d<b&u%3!$g%i<KP-Z1JD(SiqdE;+$KLkkgreQGc>Z-Bb]P#VJ'C@%DU5U?tK&BpfP*dOCNHpQ*,>e:rKo1@1uSAZH,ApMqZZdMXC]P=03#+%iLouTuEng<+oU++'W&4`\!VR_TaSi`i]u)<?(h^hH@$F0`6S&[p-1&aPl_"[UGfbVO&*M=GoW;D4ik3JmY.>:,GdV)E9oBGVpNuMLEXtaRXf:(&dC'Ws615hYh:)(9i8Y3ir[587P_mT96j?`m1g7BIE@'Fjh&c]K*H$ems2CK@aM9:ZZlR92S6;BldU59i5#u)G4f:k90).<,"k#VVQ(`YO7!80+4-lA5sk\U00`:f2L/ResfEog0J<Ha(<hl09q#9AR?L>:$NkR(02&tED>^:FGljYJXnp+8$JPfY4[8dki(aMj9Y$>JbcD[_:.@R?7!$4OndISG5BDh'>2:QHiDtr)n_I]PtN+XoRlYk>:.c7iO;SCMp.$"I7K$6Q<qm62^A4-fZ[M<b3&:u;*Vf6/lm]<NV3&&?pAN[TEF,V8[G:#FpBG>--G#A_:b\T6f9)L\XM^;lj>sKPUr_;LbE4^NkXkt_&:d9H".nI:q/)DHn@ZH-2G<[n4O&$fJ[$iS6GBP-T^'(20Q?sQ7u%q6a(pL2-b@=Gl.?54$gS?H$s]irW3#II<7WJI</5O3FW:#KZlT'E25&kFn]NpfWr8?^Isd9-JNp]I^@-S)lP>.O-\V5*cVpl;960)]_;iYia(WhgF(EsO_m!i!3;nm1eLXY#Yed^9:F5b\oU*+22/1go=k3>!T1^H[^(-YDSN.H]BIKDmH=!onC+\n%S\H!PVVB`$%aQ?IP2"UZF_B0]E7f9ADsG/n1G*:&=gbSejcr/(=H<4'c%;.H&`-!$I<`g'A-fW1-^e_JAaM.WU(qYqYrVD%#H%/U?r_S*\Kmu-\=r7=N\Nf(A[T,Zfl*kH\@?*\?6!4@[(K(cZS]47d4)GDLK$BIIISM:<$)SnGiAK67?tc\Bfl+BckiEMmNb6$0m"fbBi+:?RSKFkbf"eH]S3dlXTnC=E[dk\CT/rg__J?+)gr"o&fHl`GQ:NJV"R,,Y:!,KT:[H`.>c)!5P6h5l~>endstream
+Gatm=?$"a[&q&<7R&<#Wf4##7oBn&a]pIR"-!jeURg3##5nkSa6P0Y39%!V6CB,%p3>NXe0eS0S5u.._"u?^UOc(;nrm0.`Dl<7((IlWDl%3$q">p'B2q-/Ur-4fY%%"c+3";E(8JA`oHMrc'et;'J#rBoRGT>!+fZb0tPV0gU*$d(l";cVkd'Xkl0ll'r`JY5tofmIZQ:>aYeT(e7ee3jG9&.?O9\1EKrJ]VnU#G)oT&qo%^;$A2c_#)>]_Qe.V0AQ7Da(q1l!H:G8TT'&O+gG'NXu"A!.uss]\n.03'@H9!>K=:`-OY^QFjGaHnOP<QW^X1V4n4HAL,"39u0Jr1-$0.**Fjhd=9*X+S?`:#2US3%0c'5C+.l\Jld%eI'XFH4TG+a0*C*S=PtRQq0KO5-/E47Ffnmq4kGT=N(n]OhJ`0e:j>STnO"r=a@RR/%ROD6cOYH8qq&oGBK%D8\g48/>uMSpNYdJunTP/mla6FA8!&8["nFfR3jB6NY*0ub0:FnDmd$eRN[XI#Qh+QS:("20:n0@5?%(,%%Gapsi-WD09,%9#'"%FJj;L\B*OEglPK[@B`"#TUhFq,bk/UeaTX#9ZM317k^-n$6Js\OVGH%A)_k"9LS=b&u#C_\0N"$0grZVto>^nGt5?D+;Nn:WR]P]4hN/%KZhpS]O+hSQ?J+KsPO\it(LKL"b<90mSl!^+P,&7Og:c"DqLK?W98`IRbg&/$4,#]6F%EO'mn*YY<]=Is0hS\YJ;\[0NobAoQ'MXj*P>#!lpkX36&7RO7T4oU]dP\W(NPL(#m!A52H?2NbI`.Qo2h<b!kQdYl]cIXh`d3%'LFXEiU2C<,D]Zp-4kZQXo30KsbH*R<X^1)\,^/+AWHD-lNZZ:.D"aan$`aX#Rnm?B7BNL;1JoTmQYMRM<3<bm"so(aBB$d_X)j2(d;)\,-;%&*Q0O;YE$EB,i/2Vun:Z9cm2F:s)BWM9'+BB.kHE9!)*"T'0uS#g1lYDKAS2r0BL3uK<[?m5XUiX;l^eREp+V0>HSU2b_a'HV%R`lI&:15V\2t+DBDC<qrX@S!<Qk1XBT^+.:*_q?$5<G=5Q'FZ"\8NLl.$F]RgH\%Q5,ApV+#;Od(!9LFL^K_)/JOO=0#/2:n$e\a:Bhoe55[Pc!?00[(VMflkEp&82g5o8?E$N2l5Ilrk#jcD-PV+L[b/3C;oq3Qf`RWD+.d3qB*Y<?EuiIabnX^`l1so>I]Y/n/K)+Gj]>;j4:FmZ_ebSO@*poW51ik%)5[iM"`fTPDR,_D6mAD]e=A4k9((6?dr\0VJS<R=X-[K["FR5d;pcl8<+QFdF!BA;"TMno(NDThUb]]!.H6nOI1OgX[$E`C'F81<J@`qo;\_0q4?cf$.RRg,Z[Gu7@<R3:@sCqiS#<:jR^2/&2/)&^i9JNq;;_g3ofi3//Q4sd/Q%r_necZi&f0[JT)*SGqka@BX%J=j7A=kmnr+nC#]Sapep,[_K`l9B=BmjQ)sMTRMlX0<8sD4/';280"/R:26-3.D=@0h+[>B_Bi2u0g=?W.DJY,N&)7KjKhBa#>?6jB5h]8gG.UZAC6FpA$E\#k75LW\6>.g5L'/I6S>an9j)pqnZE-dL7(3/6.B0:,)UrIl9F#G%Dt?$1n<G_?>+L8%,sc<JI%-nAWg6K$99Nkk#7$Eu>#a6d/K>_=l4)'m!N-%[PJ5118M'+cW%rcl2A]h4T<6$5Ca!Xk*nF"Q^0Etnf:/K8[rs"`\R)c(J24rIgI'$2c+U(WpL'EEB2Y_h.kH'mohT(=+e)*g!*Z<[jh/aT[f3S1^X;MUOpYXFLK\5iBdWLFmRlK37C>B96!FW9OuGgLXt?`DJ^T['Q5A306]rRXVLRh]>RNXf;QCTtPEgT+:E,=EJG)nH"qRnFOt0_u>@FH#W;jKNldrO#3gQ$B<X'H10W,9RiOT?(T+5AQ+^lKEg.]%D,&W+*ers$hVd(qG42U:0F@cpYJ(X"$Lu7n$i2oaiI<Q;hbVn+Q*)Q9&+,eiT)Ms6?3O2*Ai!u88ak;5nQQ`1hD)Fp;_m<"*0.U-YWP.C^K6Vd.<hplIM#0N1Pm+7K?*:^_QkFER&oq&sJ>Fgi[[l?f!Se'*7CBKQZ5k_Li%he-k.&aJOB.i_#1^<52#pSYcW55G3m^YFEG?=&7\2jn6\(@1(@JWjN.\Ldgb.DQb\H@-XH5tEGh=Vn"FDLX`2u9/Reh(bRS)Vi[;"X?;6%sJ!bA!mRh_6aSnVWi3[iu4]%Ta0<-$i+b/iR*botN)C5,m,hA,I#\1:G#Bu[J4%c%t;?+K0P[TS*WMQMt$1VI>2dioGj5-&8&1&K,Hh@R3UQ!-?)8oV2h;[tlja4+r4>G$*X,?p#kMdGmG/2!#QjRbKe@<jUq:\Kh4@daRt3eqL>/i`q?UBK1&ER?j#FH.tNm)E59Vc>nIB5C?am:2Kf`ll?S)1l!46eVIJ:b+PmKj=%m"6Qojg\p*W0=G;*o=;":^$t@srh;VQ_EXWk%fQ+t(EK?6HN)(V*>OkM8ECm=%/"T`F;*.to$V>UCAQZRMO18,HK!pslb.!Hb(_O@HnI@(7I_7Q"%V^(cO*c:+QIZd]n*a+LSA4R87(@J9]""b?HL4(+_.u:[:^k!.%0)&T$0fCAC]#A+-==0YX(8D^ZK+A&9U3g+Z$ZuN3:^b0&+[2538h^L<Xc"Fh)mi-T(ZAUqMHo~>endstream
 endobj
-167 0 obj
+201 0 obj
 <<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 2229
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 2304
 >>
 stream
-Gb"/h?!#cM&;KZP/*<kPBl1,I=t..*^eJJJ+kSqPg[nr,X_]kXejqQLr;+]2i&Yj4&A'N.K$Qa?]<a<>]X'+c+S__Vs!S+s15<Ia-r:-."K:emN/q@+m[W6sZ0!t"#QcK??4_bj51S?`_3Xn447Qk"GbgThiJL$[nA@XhPR(s\)f:7"i4sMBFZ^iS53Pl3rkN##oLT&E["H'@.t\OeJ-9^*iuF%fhr,GK2Kf[n3P2l_B1!NMIX,rj3$+)gs5h)dock=R!TS*hboULsqB:)'gK3%$O?p\#H:KGim>,7Bb&nB)U[K8VM^#Jg2DN-.>3)QZi=-qEbW@o4FCFIU`o`h)bNWd1G8[4_R7E*A+-!Z_TcIq$QnYh60&Zs*Hu=g$I<Y-W$;N]5G];D>:G6hkUM,skp!k0&@=Fis4q$-*\Xj`/<t,GFA>&uVn<jn%[fPNP_s,X1kJK`dBQ+9p[bDdtPTEcOs6Eno,DX7o#(cit)iW\4V3Mgl,[Q!4hq60<i6FC,NmV6#QHYu'2G$0D[ef2t/pr@l?3')i0g).s7&SBC8#Hn#N]TE7lDj$O!P5hNH[L(lqY7Vmre]$@iD'(BU0L+T0apIaH.6.aJ\uYD:sH=8&VI&KB:]JGKe+fLeR#*XE&8WEqotKj&e`+o?&P9aE%;$Bp,Hj!^X:rnHZ$:%gUfg/CcBW.h)$?pD[&u5o?tX:W35t?%:YVO6R!1N;a=SE&VX<]q[a",DSgrSa2>e[i:orX^q[8p(Zt,m#)Wt_&<atO*3P+6)?IPb%tK0S/lQgt]tK);i41FVSJI3"s'MQe4Xcb:=-Sb[nsS!t.Qn),]TFO,ruIPA(l06o2D\3nemGK#]pfW6)+k5X2j*)V1)j*%Sk_IoPeQqXZm1n)?fV8'o#X;c7%.d&92`le_:$prpDJ#I#o]]dC'6Ct/%1R5_*0A%5@:8a?\3QQ_5)nn2><),Z/,a5#sY%^_,i,dAXq$]]$pmQ_t51rAK:K.-csA>VGR7V#Lrb;iTY=R*W1LS-&X;V?05L.qSG(,"\PXK#m2'#0i'\o.9E4U\Vn4J:V'<]^<Pi/WJu7IS#)7=A-OCF,YRO3eFVAT7RO]\F@4hb"\RL0*@pT?o`S>J\qn]U>eQq%N&K3%cPJXSXA$%L*jY`"Spf[llXX/mSBEg93so$sYo^RI^5#"Wb:;nq^hXFPQKHt%Q0H,iLEbXlBl>&<0V0/<AgYQlB9;GgVSALN9q]MtUIF\i##51)S>TA%$P*H$&`%BZc/@;E?.:h"M@+\,S(N@[LQC9C*D.U5,D:lec[ECf/.t>Vl.nPMat?9p>A59cDLC3UrU#rmCLL[VL?Ze!Ypl^p4NFro1$-pG\gZ:2S`hWF(d5KgO`W<mBcUJ[[E2jE)>@tTUG]R$[t:E_GoJM_lS9k91L&UK4u6c.q#4]OIqG7of;?E.k8KmNMGiJTi7+9pk+VpsmM/*`p*rZhFFCO):FHs,s'hlLA2gXk3;M&8nh!3gMJQSmi8gZOqAqgk_3&&ol`<[o+7\hKFVe<0a-^PFm_LQd^MbnB`?(P\o;0aqGU8fda3XCSH.uQCoB2DH.^(Y[/7F?2>A]YVR%u7slbR"V@p7BZbY=UBPi#_Ieb,[P*,DK)m-D(7#,tj&1O5nhEar-K_$%a!nd^di_=hs=2'g\[ik(^DojH9amaW;W3?DF:[-qIZM2>q\b=.,I_:[ELWZ(!QL$i34WPo7U_73sB`0d"YE>-=.(B)IO;D3mB31%180+3aH%d%SiB'H*b(HFBW<%5tKY5_8+6'8t%2Y=K+CL79sUcXR;YBF%1#IS\lM05p>rL5.,(H)'&n``M)q"ETmed)pn&r*7BI9KUK%6ljm3S24QMhe&8b=HAg>G-o`^#ilqW#THJg1>YXDK#fPQo`JtXhYg7P6WfIo+("?Z"":P!lDG-CAo$Bc>i9$>=E7l2%udc/kn(&B+;%E;k9?l_E);!q)o:Rh+lW5)5:r&%)&mMa]a#5'OB6kZ&p',rW./)>I*kMPR'nmlVO?M0D'AO=MY;6B&<:?ane]lR6`aRQF3%s3kubph$#m4)crY86/rH^@oOd['e];2Qf-E(jJW\i_F7YS@([m88=#+tEfmQciqjn!P2P)N&ej&%I$^Qq3T'cD`.-G$VS4N=X$Q]WUd2]P^'I!mTaR>g9np/WEN^)I2K;QFd1RhCQ)U</^RE$Zp?iNY/>.@YRtj*E"?uZMGh4j%C4)`H-cpQf*<~>endstream
+Gb"/(?!$&G&q/*0W2J=Q6]<;FZHYS\%K/$1b:k1P]sI(a.$C*Ff!0h/1nFU<>I"nJTjn/gh$nFkS3mo6X)?b)\lB%N#X2r#>>>1T%,g=i"j157!Y)dB#+sgid(-stA+_U)$4'$kkf%NSj'A4NGG^mX2FB-^ba0O56U)bM%="%j_^L=TbdGfK:>s]EIdMA*,^?(SIJ3gbUBr;&PbS^XV[Ga%JXFAMLqs3[YoiLn(Y6*P`uM8Mi56G&IK&?fe&hF=!8d]qHM7.7#/A(6cOR;E1E,fe4<O<Y0OPI30af$-MNZLT4pHmLR(18PHYRGVg^'_k-mN@<?!+T\KS'2<VR\+^Pt(#ASgd11dC74Q8=2n=^t*P.+Z-_V22&]c70sbQVGgd!m-D!a%".'^^lP,1ol;Ylkf`KAZ\p(H@D#*EcR7!7W>K@-WrQTnA4Zc-bZPX5p`)(So\o@ha5_-n.;HE38J?7K@2O;A$MjY.*;WDGgEhFQ$o`]T@;0;.0I0t`,2TiSC2u8(]>+^)kBEB0l!S'I(1P!76/W>UfZ+eU%53:j?GG!njVp'VlY1(_9P20ncg6$*kcac+&=E&s-1HQCO[n3`D>X\u,?gn2eD]`$h=nM-V6DB5ZnrH#@h$ng..DX21L3N\<?\6ifN8[\AldmpBdTbd&5%V).Z%%c)U^I:SB3UJIBJrnA*K"9%t]Ja)7c!Cmkep/iVd)N!kqKL.Ab]seH#"`2B]hU8<-(6g\oCk5ZcQ+a$Fb47m25cE4^#\!2@^b]!>d#]fK7_dJn16@n<%^@M-RoQmdhq<'mn/(RjPe`KX:AV'P.n@PCbI87eHBNh."9:.7jA9%YA9VF9FdChg#Gd/rjG/Bmd/2U!s+Ch=#m3d9g%O0fZa==psO&q\D[VZ@;uN6bp+Yc=0l[U/'RQ'0iPbp5,6[0!!?eQ,1So\1k(DhpR,V,L@t7rTrZJ03^QkaM<6>?)W80W$K_G:rHq-s6ZU;52#%<&E;IcJ9)R8gmE:4h0":XKi+7_5PQljB81InVKTKbma&,2BB%P';NED2Nnk6#:PObCbj8u\8[j5="#kI+iJ>#.,do:C'AGiD(<m$\hmutAM'!E(4u>#/G)b[&bfR8^\noo>1Wt_3(0,;nrk7iG>TLq=]+43TshF6(Jla-q1'<kg6Ppp\jZs?B-Khq0KE(Cm[4f_KcDb0,S!L,Ff,l(Qh0q;fh8X.E%:\lLNB-9KYQ`F0$A#+D-2CTg#qL%FDkU.m#`c'n%+jAK9fpZPI7`Q6KI`1<t.TZ'7sf]6iTMBB?k1qWAk]_Q23/A/tLu;8poseQ2=s5`%THV1"98_HOk5u:B/_CfplUIE/SSce(_7p,2d:pC2r2P^DcFX2:,ha>[5$(]DV'VH2dt@OpKg-4"?0'k0;So3`u+/l?J_9.s(]mbd!t73G06mj>:l>oE@(C=>RdJUR^(#$:cP$R2qbPZWS5qn.?'eX?:Ei.QU0VZJu9cM@PhM0Jt1A"Aq$490GYqHF*%3RO;?d>JLY?='C_$Fq2EX)JT)qGT'edGF;i-DDO@\["*k.X]As?-1>"J*.,H4P+*4kPOH(b@rRp:Y:$,-#<rE=gA<]dK5+^80bmT9eK)lVTrFofflB!]3cNXOkIB`s5@%u6GD7;_JYSTY(6QG96ur<W:#t'Qfke(Y,:Z@TVP*g[qp$c?FUW!TfqbPVQfGp)(npHWI*pSDXT8P)Xu:!+X+e;UTl8>VH5<EB$3Pi0M9+d0Dl-<T,LC:tl!SqEL1A/B$n'Y+?0>6QVaB@F'acj".+fcj5'c&S1]!nODa>5tPq_nm#lC%[mm1$^.p^*nI`(/6dp[RRoG.NQd\OXd`Ffd.]![9WK^kA1FWJqdjob81bE&!&r>u'tG10TS#$"D._<O.TQ'ptjr)g##K4_f4Xn@T2])5W1<+E_LM;3`0.WHbU(;KJMpXpp"hF^RZ];]0+dr;hA2Ht:c_[!NaY3cNJHAf>0l4KYn6ptaJX'7IA7ltps]o^A3Id6!@c.(M+fqL^68qc^o9On^uKXZCb_oThNAmR$No8f4K7Inq-X^_$AT([tdUg)4HB9A.<&2NCJ9`m5HY=&J>l3%&L&NoF^lQSlQQB_7F:e.Y$Jqb45YjFFFU^$h,VLaqGRcCKZPQ2pf))!9)g(4,te+m<qa+NLd8.c7D8Ta=rXd\eS;)>E-,kakfc^Zthi@sbdN`&K52UOA]/<9LT[+d]@9qf^'J#WE-LEGGe;];,?p&G$j."8MAa4o4D^upb@,Z-=UA]TOBm<1VI@hHF]"8bHcnG+jVkAnY3PWg8VK/[oO%?/s<"o~>endstream
+endobj
+202 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 1850
+>>
+stream
+Gb"/j939k;'S,rW'mJ3g1g&!!OffZH#mX'.p*)YrMihV)e]<o9C^Bk0*EeIb+UD=hYZ%<L--O_bbl-\L6R*#\Dg;*r%09f0@J^K<9V<I0Ac[P`+mel+kC+XdHC<YF"B+hV.BWMRXmJ&m1&RDo!KRMGN"dG#.#OG>0b5R/=:&U[F#!%DXUhN6ETD$H0Wk<s+BT#ITK$_4mJ,BXM*N4aX6:)-;<4Q<'C_u,-m4d\mJa^\f_bICpoo+Pf8#pk]6bW,5lYcds'"(q:kH7)&5Y#eHA.;.7G)HG;U6he?BM>=W7q.BDLS"M\ZsG3c(iD-ARd\g#_W#EO&D1PEKj]%3QR,b=mZaiP%bP:`5m/::/.[8ePd--H"m[G"u@1.bU/tFp6&8e?q/[p^7JSt%!p</R#J5>,`%6d`Z9s%miuo95gC:@-mtHLTELC9qn42<;`K'W$3XVBZ7.Cuf4p)V3=gr,innf+oI;C5k(j8(hdLn".EtEA*!OJPI&E?7kK[:='mkRir6"s5X@W@E.q+fG!dr'8iP$G=p)ZdIHKl#oGN;qsSjGQQ[XGN4;O?^pao9Cgmj7l4VsS_lVI5;?l&5DIA([sq]&b?2A/<r;9H$m8_2p"3/*iht/faTZlJniW!Rf&1kKD9iXn$hAO>j$lV>Ve@X1m_6F5'n0&473X7P%";?&TVDYF#ZYp2O_EjE;/qb78PZBPShA"ePhZKAXCo88,I&&05U9>)4"Z2ata+<)TGXNG'P*!^AV4R4T%q;1?*.?f3%[no9ge)iL=7+j$@=aSGFr;6f%](bW_1O[u4<RE4!_pl]1Li$P^;XlU"NmDu*N,W0)hM*$W6DI$m;T+)&BYt-l@/YT$J#X1%2=<es>\*\ON7S?B#Yb[^bh+WL7P6gka+SNEciD%(rkq=^&rjQ=EQQ'W`M*W:pNP4+^OLJtu?Jh3bTNL)YZbM>SOd]Im,mdR]bKoF:a*Q5/>i?Z2I>RhB6A1_?D@Z09EjNKJ@^X">1Z?tW9BLog-F?M*Ye,7J;fFcGn2C%R2"WFC7F=CY$[V0`-f88nQkYbJMl-aKc*Z93;[=*m<Lh^_b4p\o<(6D63!ch&J]?[\=PoqFAD,nlgk4*;_NAb5>iTW;,C0M!fQ9_d/#.Jf'-RWc@3\2DDPDu&nME(2Xk4Bto@-3K1>]AflSAcXE(EEnW5<Q0Lm"EHK$s\5FaCLLZP_AW1@AU]UILOt=q-cUmG&V#3Id&&'R:7!)`a[^\0QBWX!3kFjn`T#T+]BD';c*g<Q\EtGiKc#&PHAC0aF)8kE8W(Y<l(s(:gcr=O8?HSQIccl^PPY/R<<7H>,h^gH=i?HAN"H(-RMY^)X4T,PGN8c6oJCR?**g7$r"q"K-7@)hAXJ]`;M/e'HhrRXpVmj1FX4C.fLY,VY^Anno1,GcYqT`gqK:9&8-"/$@>H11BGj9YrX.cO)HH>W!Edk^POeH5Q^XqAk9XV;EViACb:R2^l"oACfKlcMdR_UfXBCS*\POdBs[LWNG6no!t_N[nEm(D>\hsY30Z1i:l.gkRL<a-<nh+VI/3rm_Y6cgOc39-\6#-kO_1CrIKT7i.g+]'Sbb6lV'd0a"[5MH^!e2FK5h#i$'V64:@fD25:%B^$FMh;;:7mY6m(5s+?fsp\V.oQSL8SGT.gEr7Fm)mE-W-Qj<&.8'?9XpokJcb)=8PIp=TL9]V=E3m=^K7C`R,4taQVGNOW,bNc#HRrmk(o^4b0]S]Q\C[\8C]-6O;Y'Qq_8#puhD[CEG&*o<WQ[TCdnK8q:j_3S0)Y'BscH[Q9ZM`@??LGo06L7-tX6RKW]1C^g$&$M;6R9-6N.'nNhV&IVR#0,M,=;a=IfMV1iJm~>endstream
+endobj
+203 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 1435
+>>
+stream
+Gb!#Z_/e9g&A@B[p=)rC)$W?V"I##hX%=5MFt@g*[cmf>+UJSaa<9T_q>)^7a&2,!SAm`l*/Xkbm(UGc]1W>B&(^cI%DY71q`clE*/XnR5m.ll0IoU/G];NSL)3-!b9^"8=1E"Ps0E6\)h1UnacfV8l$8H>EZrkY+jVs<QqE>r_CXWlO'[kQPnY#IQGajVcLR2L#g3g+B@hYh$Atk"7F<5+rY%I=ZH#B?O1<3Ko,5d/S=CWpO(SVY4ZT%GGm)+D;#D.bPCt`[k!0QdT:nUqQ/^f3UFb;GPb=d&\ktiej$Wk'eQu=SK$'FL`jcN8;Tce&nEX7>e!7X&+,CHND=??pV8tZ*<:GCVg-Z]dc$K_;?g@]iT\!u>.f80h7k#'CQq5_4Z(>68#P2udf^:dk:3jFkfNpn"nQIRTW,2MaOZXFF<6@!?nZ$gX'0(=s+t:/H\R$m<+5AasV'J0el/u\:bbH`'/J&Vhg]@C)]<l-88kKeTGc-tsi%@JXNY*tkDDZjJD%b/G)Il>qJ<X\Oi^U-l,Kc,E"E.0HjBBQK0B2uenXmp1]t4<cp.X7Z$2l-C3CWc%QJ`6%]LkW?B!aN]0]AdLm:l^;Os_rueF)+FjTO^*3j>LOY+*4c^tUTeoBbih!b]*M]!I_-C:c0jD+k<F+.ugU&8P6fBfjgjgZ]2\r8Q1KN7TT;iYaX+BNOlqqmNkSXZKeEG/:\"[u*hOmA[%d1G+/lDdiR]E1'&0dg6<"LY-e=f(e[s>JCK@JRD(lW\*(6j7*:sWFEKL6Y1`pGNh9$S!UiVG#"1"B>IiA[P\^X`mM/!f,Idci)Si;D_?/qJLQ.WE-PpR`(R`noK-"9$2fhX:OQLfZum.V#MlJ$VHaSjkPE?6S(uBc>8.1;9L^`N8><(X/8DbNdPkt!g<P!\=c<d82ib\3iC3&n',hPGA"_4dqe9aP`u6uL:\AS5AX4H^0(38]a*)^uic2'gN(UNS.2@2DP-TL(/%AtD-P%X4TcQCgZ[5;RlDe7:Ac(mFVJsl]9-8Oo>sFnjh!m4AGPX<AX[DN(*KrDR$$`G%of1>9jL)F`dakddHPW/rHaPMLIA7)/3AeI]Ek8M%R#?s+m<Pq*#*$4F<[R#YM;-ft<(1]ro^5]8aXg5mc:dl(bjok6g"imH,[GfscsUtjroohtL#'H1/)E$`XG]6!p1sY=SijZk`''CYbQR8@'<E@jWa=rO1,ak7E*A`l'0(gH!]u0OZu\UnH#BhuKV>Z@i.k&B#=Y0PfO89,)8qn10cm*iNf)MLVSZ&ol%4*G_?>+%]+l$LE/q4]AJ[8LD+1:8Nf"IkI0@MXP%Mg'$;-2HScAT!L\uXgMXJ&TCm4]a3Ine+36#)X(N9cZ7t$-1<&oXKcjYc[q$)s\]$meG,+(TRo9K?!L*]o;s'rg"0Vq\&'1"fjqHeVZoFH-83m7~>endstream
 endobj
 xref
-0 168
+0 204
 0000000000 65535 f 
 0000000061 00000 n 
 0000000120 00000 n 
@@ -1401,176 +1666,212 @@ xref
 0000003427 00000 n 
 0000003697 00000 n 
 0000003967 00000 n 
-0000004243 00000 n 
-0000004522 00000 n 
-0000004708 00000 n 
-0000004925 00000 n 
-0000005134 00000 n 
-0000005353 00000 n 
-0000005568 00000 n 
-0000005784 00000 n 
-0000006003 00000 n 
-0000006346 00000 n 
-0000006612 00000 n 
-0000006831 00000 n 
-0000007050 00000 n 
-0000007273 00000 n 
-0000007496 00000 n 
-0000007717 00000 n 
-0000007934 00000 n 
-0000008171 00000 n 
-0000008403 00000 n 
-0000008621 00000 n 
-0000008840 00000 n 
-0000009063 00000 n 
-0000009285 00000 n 
-0000009503 00000 n 
-0000009722 00000 n 
-0000009941 00000 n 
-0000010164 00000 n 
-0000010385 00000 n 
-0000010622 00000 n 
-0000010841 00000 n 
-0000011060 00000 n 
-0000011292 00000 n 
-0000011514 00000 n 
-0000011736 00000 n 
-0000011953 00000 n 
-0000012172 00000 n 
-0000012390 00000 n 
-0000012622 00000 n 
-0000012844 00000 n 
-0000013066 00000 n 
-0000013303 00000 n 
-0000013522 00000 n 
-0000013741 00000 n 
-0000013963 00000 n 
-0000014185 00000 n 
-0000014403 00000 n 
-0000014621 00000 n 
-0000014840 00000 n 
-0000015063 00000 n 
-0000015285 00000 n 
-0000015522 00000 n 
-0000015740 00000 n 
-0000015959 00000 n 
-0000016191 00000 n 
-0000016414 00000 n 
-0000016636 00000 n 
-0000016854 00000 n 
-0000017072 00000 n 
-0000017291 00000 n 
-0000017513 00000 n 
-0000017731 00000 n 
-0000017949 00000 n 
-0000018168 00000 n 
-0000018391 00000 n 
-0000018628 00000 n 
-0000018846 00000 n 
-0000019065 00000 n 
-0000019297 00000 n 
-0000019520 00000 n 
-0000019738 00000 n 
-0000019957 00000 n 
-0000020176 00000 n 
-0000020408 00000 n 
-0000020630 00000 n 
-0000020867 00000 n 
-0000021623 00000 n 
-0000021842 00000 n 
-0000022061 00000 n 
-0000022284 00000 n 
-0000022502 00000 n 
-0000022720 00000 n 
-0000022939 00000 n 
-0000023162 00000 n 
-0000023399 00000 n 
-0000023617 00000 n 
-0000023836 00000 n 
-0000024068 00000 n 
-0000024291 00000 n 
-0000024509 00000 n 
-0000024728 00000 n 
-0000024947 00000 n 
-0000025170 00000 n 
-0000025391 00000 n 
-0000025610 00000 n 
-0000025830 00000 n 
-0000026049 00000 n 
-0000026273 00000 n 
-0000026496 00000 n 
-0000026734 00000 n 
-0000026954 00000 n 
-0000027174 00000 n 
-0000027407 00000 n 
-0000027631 00000 n 
-0000027854 00000 n 
-0000028073 00000 n 
-0000028293 00000 n 
-0000028513 00000 n 
-0000028746 00000 n 
-0000028970 00000 n 
-0000029192 00000 n 
-0000029430 00000 n 
-0000029650 00000 n 
-0000029870 00000 n 
-0000030103 00000 n 
-0000030327 00000 n 
-0000030565 00000 n 
-0000030785 00000 n 
-0000031005 00000 n 
-0000031238 00000 n 
-0000031462 00000 n 
-0000031685 00000 n 
-0000031923 00000 n 
-0000032120 00000 n 
-0000032311 00000 n 
-0000032585 00000 n 
-0000032781 00000 n 
-0000032971 00000 n 
-0000033244 00000 n 
-0000033441 00000 n 
-0000033632 00000 n 
-0000033906 00000 n 
-0000034092 00000 n 
-0000034272 00000 n 
-0000034546 00000 n 
-0000034755 00000 n 
-0000034958 00000 n 
-0000035232 00000 n 
-0000035429 00000 n 
-0000035620 00000 n 
-0000035894 00000 n 
-0000036087 00000 n 
-0000036274 00000 n 
-0000036542 00000 n 
-0000037363 00000 n 
-0000038129 00000 n 
-0000056515 00000 n 
-0000056787 00000 n 
-0000058135 00000 n 
-0000058901 00000 n 
-0000077987 00000 n 
-0000078248 00000 n 
-0000079580 00000 n 
-0000079652 00000 n 
-0000079994 00000 n 
-0000080089 00000 n 
-0000082371 00000 n 
-0000085241 00000 n 
-0000088750 00000 n 
-0000091447 00000 n 
-0000093819 00000 n 
+0000004237 00000 n 
+0000004513 00000 n 
+0000004792 00000 n 
+0000004979 00000 n 
+0000005196 00000 n 
+0000005405 00000 n 
+0000005624 00000 n 
+0000005839 00000 n 
+0000006055 00000 n 
+0000006274 00000 n 
+0000006618 00000 n 
+0000006884 00000 n 
+0000007103 00000 n 
+0000007322 00000 n 
+0000007538 00000 n 
+0000007760 00000 n 
+0000007977 00000 n 
+0000008214 00000 n 
+0000008437 00000 n 
+0000008669 00000 n 
+0000008888 00000 n 
+0000009107 00000 n 
+0000009329 00000 n 
+0000009541 00000 n 
+0000009760 00000 n 
+0000009979 00000 n 
+0000010195 00000 n 
+0000010432 00000 n 
+0000010651 00000 n 
+0000010870 00000 n 
+0000011091 00000 n 
+0000011309 00000 n 
+0000011527 00000 n 
+0000011746 00000 n 
+0000011968 00000 n 
+0000012205 00000 n 
+0000012423 00000 n 
+0000012642 00000 n 
+0000012865 00000 n 
+0000013087 00000 n 
+0000013305 00000 n 
+0000013524 00000 n 
+0000013743 00000 n 
+0000013966 00000 n 
+0000014187 00000 n 
+0000014424 00000 n 
+0000014643 00000 n 
+0000014862 00000 n 
+0000015094 00000 n 
+0000015316 00000 n 
+0000015538 00000 n 
+0000015755 00000 n 
+0000015974 00000 n 
+0000016192 00000 n 
+0000016424 00000 n 
+0000016646 00000 n 
+0000016868 00000 n 
+0000017105 00000 n 
+0000017729 00000 n 
+0000017948 00000 n 
+0000018167 00000 n 
+0000018389 00000 n 
+0000018611 00000 n 
+0000018829 00000 n 
+0000019047 00000 n 
+0000019266 00000 n 
+0000019489 00000 n 
+0000019711 00000 n 
+0000019948 00000 n 
+0000020166 00000 n 
+0000020385 00000 n 
+0000020617 00000 n 
+0000020840 00000 n 
+0000021062 00000 n 
+0000021280 00000 n 
+0000021499 00000 n 
+0000021718 00000 n 
+0000021940 00000 n 
+0000022158 00000 n 
+0000022377 00000 n 
+0000022595 00000 n 
+0000022817 00000 n 
+0000023053 00000 n 
+0000023271 00000 n 
+0000023490 00000 n 
+0000023712 00000 n 
+0000023930 00000 n 
+0000024148 00000 n 
+0000024367 00000 n 
+0000024590 00000 n 
+0000024827 00000 n 
+0000025045 00000 n 
+0000025264 00000 n 
+0000025497 00000 n 
+0000025721 00000 n 
+0000025940 00000 n 
+0000026160 00000 n 
+0000026380 00000 n 
+0000026613 00000 n 
+0000026836 00000 n 
+0000027074 00000 n 
+0000027294 00000 n 
+0000027514 00000 n 
+0000027738 00000 n 
+0000027957 00000 n 
+0000028176 00000 n 
+0000028396 00000 n 
+0000028620 00000 n 
+0000028858 00000 n 
+0000029077 00000 n 
+0000029297 00000 n 
+0000029530 00000 n 
+0000029754 00000 n 
+0000029973 00000 n 
+0000030193 00000 n 
+0000030413 00000 n 
+0000030637 00000 n 
+0000030859 00000 n 
+0000031078 00000 n 
+0000031298 00000 n 
+0000031517 00000 n 
+0000031741 00000 n 
+0000031964 00000 n 
+0000032202 00000 n 
+0000032422 00000 n 
+0000032642 00000 n 
+0000032875 00000 n 
+0000033099 00000 n 
+0000033322 00000 n 
+0000033541 00000 n 
+0000033761 00000 n 
+0000033981 00000 n 
+0000034214 00000 n 
+0000034438 00000 n 
+0000034660 00000 n 
+0000034898 00000 n 
+0000035118 00000 n 
+0000035338 00000 n 
+0000035561 00000 n 
+0000035780 00000 n 
+0000036000 00000 n 
+0000036220 00000 n 
+0000036443 00000 n 
+0000036681 00000 n 
+0000036901 00000 n 
+0000037121 00000 n 
+0000037354 00000 n 
+0000037578 00000 n 
+0000037816 00000 n 
+0000038036 00000 n 
+0000038256 00000 n 
+0000038489 00000 n 
+0000038713 00000 n 
+0000038936 00000 n 
+0000039174 00000 n 
+0000039371 00000 n 
+0000039562 00000 n 
+0000039836 00000 n 
+0000040032 00000 n 
+0000040222 00000 n 
+0000040495 00000 n 
+0000041591 00000 n 
+0000041800 00000 n 
+0000042003 00000 n 
+0000042277 00000 n 
+0000042474 00000 n 
+0000042665 00000 n 
+0000042939 00000 n 
+0000043125 00000 n 
+0000043305 00000 n 
+0000043579 00000 n 
+0000043776 00000 n 
+0000043967 00000 n 
+0000044241 00000 n 
+0000044434 00000 n 
+0000044621 00000 n 
+0000044889 00000 n 
+0000045296 00000 n 
+0000046062 00000 n 
+0000064448 00000 n 
+0000064720 00000 n 
+0000066068 00000 n 
+0000066834 00000 n 
+0000085920 00000 n 
+0000086181 00000 n 
+0000087513 00000 n 
+0000087585 00000 n 
+0000087927 00000 n 
+0000088036 00000 n 
+0000090658 00000 n 
+0000093696 00000 n 
+0000097193 00000 n 
+0000099775 00000 n 
+0000102570 00000 n 
+0000104967 00000 n 
+0000106910 00000 n 
 trailer
 <<
 /ID 
 [<972938f17083737205e31d977597f473><972938f17083737205e31d977597f473>]
 % ReportLab generated PDF document -- digest (opensource)
 
-/Info 160 0 R
-/Root 159 0 R
-/Size 168
+/Info 194 0 R
+/Root 193 0 R
+/Size 204
 >>
 startxref
-96141
+108438
 %%EOF
