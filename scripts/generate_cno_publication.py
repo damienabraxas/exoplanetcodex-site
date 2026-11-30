@@ -188,6 +188,7 @@ def landmark(element, products):
 #: Reader-facing names for what a product measured. An unknown selector falls through to
 #: its own token rather than raising.
 INDICATOR_NAMES = {
+    "SET-NI_RYA1397_8223": "N I 8223.128 Å (Caffau et al. 2009)",
     "SET-CRI_RYA1397_4829": "Cr I 4829 Å (Sobeck et al. laboratory components)",
     "SET-OI_RYA1397_6158": "O I 6158 Å (three NIST components)",
     "SET-NI_CAFFAU_RYA1397": "N I 7468.312 Å (Caffau et al. 2009)",
