@@ -26,13 +26,25 @@ ROOT = Path(__file__).resolve().parents[1]
 OUT = Path('assets/data/cno-publication')
 AUDIT = 'data/audit/rya1214_cno_products/'
 IDENTITY = ('element', 'ion', 'band', 'instrument', 'holding', 'tier', 'selector', 'route', 'treatment', 'line_set', 'indicator')
-NAMES = dict(C='Carbon', N='Nitrogen', O='Oxygen', Si='Silicon', Al='Aluminium', Mg='Magnesium', Na='Sodium', Ca='Calcium', Ti='Titanium', Cr='Chromium', V='Vanadium', Ni='Nickel')
+NAMES = dict(C='Carbon', N='Nitrogen', O='Oxygen', Si='Silicon', Al='Aluminium', Mg='Magnesium', Na='Sodium', Ca='Calcium', Ti='Titanium', Cr='Chromium', V='Vanadium', Ni='Nickel', P='Phosphorus')
 #: Elements measured on molecular indicators too; the rest are atomic-only (RYA-1233).
 CNO = ('C', 'N', 'O')
 #: Reader-facing instrument names. Unknown ids fall through unchanged rather than raising.
 LABELS = {'harps': 'HARPS', 'kpno_solar_atlas': 'Kitt Peak',
           'iag_fts_solar_atlas': 'IAG FTS', 'crires_plus': 'CRIRES+'}
 CONTEXT = {
+    'P': ('Phosphorus is measured from a handful of weak neutral P I lines in the near-infrared, '
+          'between 0.95 and 1.08 microns. There is no usable phosphorus line in the visible, and the '
+          'strong ultraviolet lines can only be observed from space. The infrared lines are 1 to 6 percent '
+          'deep. The reference lines are the eight Asplund et al. 2021 used (from Scott et al. 2015); the '
+          'fourteen lines Andrievsky & Korotin 2026 used are shown as a second set. All of these oscillator '
+          'strengths come from one laboratory paper (Berzinsh et al. 1997) that gives no uncertainty per '
+          'line. No model atom for phosphorus is wired into our own non-LTE engines yet, so the non-LTE '
+          'values add the corrections Andrievsky & Korotin published for each line. Our LTE values are '
+          'about 0.1 dex above the non-LTE ones, and the non-LTE values sit close to Asplund. Two very '
+          'weak lines (9790 and 10769 \u00c5) read high on every spectrum, and the two products they '
+          'disturb most are held back. Every infrared spectrum used here has been corrected for '
+          'absorption by the Earth\'s atmosphere, and the lines were checked against it one by one.'),
     'Ni': ('Solar nickel is measured from neutral Ni I lines and compared with ionized Ni II. '
            'The optical Ni I products include laboratory oscillator strengths. The infrared '
            'Ni I set uses the lines Elgueta et al. 2026 identified as reliable for Sun-like '
@@ -195,6 +207,8 @@ INDICATOR_NAMES = {
     'SET-TI_AGSS21': '{el} · Asplund et al. 2021 lines',
     'SET-SI_DESHMUKH2022': '{el} · Deshmukh et al. 2022 lines',
     'SET-SI_ELGUETA2026': '{el} · Elgueta et al. 2026 lines',
+    'SET-P_AGSS21': '{el} · Asplund et al. 2021 lines',
+    'SET-P_AK26': '{el} · Andrievsky & Korotin 2026 lines',
 }
 HOLDING_NAMES = {
     'solar_harps_molecfit_corrected': 'HARPS',

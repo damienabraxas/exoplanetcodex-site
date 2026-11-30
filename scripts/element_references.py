@@ -144,6 +144,12 @@ def reconcile_atomic(science, element, feed, audit):
             # Kurucz K03 (VALD3)"); the budget still names the replaced canonical tag 'VALD3'.
             if key is None and str(s).strip() == 'VALD3' and sel == 'SET-NI_CLEAR2026':
                 key = 'clear2026_ni2'
+            # RYA-717: P I 10581.577 entered canonical_gf as a VALD3 row (gf_167416, RYA-1233)
+            # before the P sets; both P sets cite Berzinsh, Svanberg & Biemont 1997 HFR(corr)
+            # for it at the same log gf (+0.45), so the gf is cited there.
+            if key is None and str(s).strip() == 'VALD3' and sel.removesuffix('-FREECONT') in (
+                    'SET-P_AGSS21', 'SET-P_AK26') and element == 'P':
+                key = 'berzinsh1997_p'
             # Huber & Sandeman 1980 (A&A 86, 95) has no DOI; the Ni I near-UV Reference Grade
             # budget names it by citation ('Huber & Sandeman 1980 (A&A 86, 95), table parsed ...').
             if key is None and str(s).strip().startswith('Huber & Sandeman 1980') and element == 'Ni':
