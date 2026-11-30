@@ -114,6 +114,27 @@
         "Feed treatment: synth-mean3D-LTE-gerber-stagger; Turbospectrum on the registered Gerber deck with the horizontally averaged 3D (<3D>) Stagger solar model; not a full 3D calculation.",
         "Feed treatment: synth-mean3D-NLTE-gerber-stagger; Turbospectrum on the registered Gerber deck with the horizontally averaged 3D (<3D>) Stagger solar model; not a full 3D calculation."
       ]
+    },
+    {
+      "id": "papoulia2019",
+      "citation": "Papoulia, A.; Ekman, J.; Jonsson, P. (2019). Extended transition rates and lifetimes in Al I and Al II from systematic multiconfiguration calculations. A&A 621, A16",
+      "doi": "10.1051/0004-6361/201833764",
+      "url": "https://doi.org/10.1051/0004-6361/201833764",
+      "evidence": [
+        {
+          "path": "data/refs/bibliography.csv",
+          "record": "papoulia2019"
+        }
+      ],
+      "layers": [
+        "Solar abundance and indicator analyses",
+        "Atomic data and gf authorities"
+      ],
+      "roles": [
+        "Published line set AL_PAPOULIA_8772 (the line selection).",
+        "Al I oscillator strengths of this pool, as the product's own uncertainty budget records them (with their lineage).",
+        "Published line set AL_PAPOULIA_8774 (the line selection)."
+      ]
     }
   ],
   "bindings": [
@@ -2556,6 +2577,138 @@
       ]
     },
     {
+      "subject": "Al-products-273576eb22cc",
+      "layer": "Solar abundance and indicator analyses",
+      "reference_ids": [
+        "papoulia2019"
+      ],
+      "claim": "Published line set AL_PAPOULIA_8772 (the line selection).",
+      "evidence": [
+        "data/reference/line_sets/REGISTRY.csv"
+      ]
+    },
+    {
+      "subject": "Al-products-273576eb22cc",
+      "layer": "Atomic data and gf authorities",
+      "reference_ids": [
+        "papoulia2019"
+      ],
+      "claim": "Al I oscillator strengths of this pool, as the product's own uncertainty budget records them (with their lineage).",
+      "evidence": [
+        "data/products/solar/Al.json"
+      ]
+    },
+    {
+      "subject": "Al-products-273576eb22cc",
+      "layer": "Model and grid sources",
+      "reference_ids": [
+        "gerber2023"
+      ],
+      "claim": "Feed treatment: 1D-LTE synthesis (Turbospectrum); no NLTE/3D correction claimed.",
+      "evidence": [
+        "pipeline/band_products.py"
+      ]
+    },
+    {
+      "subject": "Al-products-b74c2fcbf3d0",
+      "layer": "Solar abundance and indicator analyses",
+      "reference_ids": [
+        "papoulia2019"
+      ],
+      "claim": "Published line set AL_PAPOULIA_8772 (the line selection).",
+      "evidence": [
+        "data/reference/line_sets/REGISTRY.csv"
+      ]
+    },
+    {
+      "subject": "Al-products-b74c2fcbf3d0",
+      "layer": "Atomic data and gf authorities",
+      "reference_ids": [
+        "papoulia2019"
+      ],
+      "claim": "Al I oscillator strengths of this pool, as the product's own uncertainty budget records them (with their lineage).",
+      "evidence": [
+        "data/products/solar/Al.json"
+      ]
+    },
+    {
+      "subject": "Al-products-b74c2fcbf3d0",
+      "layer": "Model and grid sources",
+      "reference_ids": [
+        "amarsi2020_galah"
+      ],
+      "claim": "Feed treatment: 1D NLTE, per-line correction from the Amarsi 2020 GALAH departure grid via PySME (data/nlte_grids/Al_Amarsi2020_PySME.csv).",
+      "evidence": [
+        "data/nlte_grids/Al_Amarsi2020_PySME.prov.json"
+      ]
+    },
+    {
+      "subject": "Al-products-60bd084f54f4",
+      "layer": "Solar abundance and indicator analyses",
+      "reference_ids": [
+        "papoulia2019"
+      ],
+      "claim": "Published line set AL_PAPOULIA_8774 (the line selection).",
+      "evidence": [
+        "data/reference/line_sets/REGISTRY.csv"
+      ]
+    },
+    {
+      "subject": "Al-products-60bd084f54f4",
+      "layer": "Atomic data and gf authorities",
+      "reference_ids": [
+        "papoulia2019"
+      ],
+      "claim": "Al I oscillator strengths of this pool, as the product's own uncertainty budget records them (with their lineage).",
+      "evidence": [
+        "data/products/solar/Al.json"
+      ]
+    },
+    {
+      "subject": "Al-products-60bd084f54f4",
+      "layer": "Model and grid sources",
+      "reference_ids": [
+        "gerber2023"
+      ],
+      "claim": "Feed treatment: 1D-LTE synthesis (Turbospectrum); no NLTE/3D correction claimed.",
+      "evidence": [
+        "pipeline/band_products.py"
+      ]
+    },
+    {
+      "subject": "Al-products-4620fdf3c2c3",
+      "layer": "Solar abundance and indicator analyses",
+      "reference_ids": [
+        "papoulia2019"
+      ],
+      "claim": "Published line set AL_PAPOULIA_8774 (the line selection).",
+      "evidence": [
+        "data/reference/line_sets/REGISTRY.csv"
+      ]
+    },
+    {
+      "subject": "Al-products-4620fdf3c2c3",
+      "layer": "Atomic data and gf authorities",
+      "reference_ids": [
+        "papoulia2019"
+      ],
+      "claim": "Al I oscillator strengths of this pool, as the product's own uncertainty budget records them (with their lineage).",
+      "evidence": [
+        "data/products/solar/Al.json"
+      ]
+    },
+    {
+      "subject": "Al-products-4620fdf3c2c3",
+      "layer": "Model and grid sources",
+      "reference_ids": [
+        "amarsi2020_galah"
+      ],
+      "claim": "Feed treatment: 1D NLTE, per-line correction from the Amarsi 2020 GALAH departure grid via PySME (data/nlte_grids/Al_Amarsi2020_PySME.csv).",
+      "evidence": [
+        "data/nlte_grids/Al_Amarsi2020_PySME.prov.json"
+      ]
+    },
+    {
       "subject": "Al-quarantine-12e78a3c6133",
       "layer": "Atomic data and gf authorities",
       "reference_ids": [
@@ -4846,6 +4999,106 @@
         "magic2013"
       ],
       "model_note": "Feed treatment: synth-mean3D-NLTE-gerber-stagger; Turbospectrum on the registered Gerber deck with the horizontally averaged 3D (<3D>) Stagger solar model; not a full 3D calculation."
+    },
+    {
+      "publication_id": "Al-products-273576eb22cc",
+      "source_bucket": "products",
+      "source_index": 86,
+      "identity": {
+        "element": "Al",
+        "ion": "I",
+        "band": "red-optical",
+        "instrument": "iag_fts_solar_atlas",
+        "holding": "solar_iag",
+        "tier": "ALL",
+        "selector": "SET-AL_PAPOULIA_8772",
+        "route": "SYNTH",
+        "treatment": "1D-LTE",
+        "line_set": null,
+        "indicator": null
+      },
+      "reference_ids": [
+        "asplund2021",
+        "lodders2025",
+        "papoulia2019",
+        "gerber2023"
+      ],
+      "model_note": "Feed treatment: 1D-LTE synthesis (Turbospectrum); no NLTE/3D correction claimed."
+    },
+    {
+      "publication_id": "Al-products-b74c2fcbf3d0",
+      "source_bucket": "products",
+      "source_index": 87,
+      "identity": {
+        "element": "Al",
+        "ion": "I",
+        "band": "red-optical",
+        "instrument": "iag_fts_solar_atlas",
+        "holding": "solar_iag",
+        "tier": "ALL",
+        "selector": "SET-AL_PAPOULIA_8772",
+        "route": "SYNTH",
+        "treatment": "ENGINE-A",
+        "line_set": null,
+        "indicator": null
+      },
+      "reference_ids": [
+        "asplund2021",
+        "lodders2025",
+        "papoulia2019",
+        "amarsi2020_galah"
+      ],
+      "model_note": "Feed treatment: 1D NLTE, per-line correction from the Amarsi 2020 GALAH departure grid via PySME (data/nlte_grids/Al_Amarsi2020_PySME.csv)."
+    },
+    {
+      "publication_id": "Al-products-60bd084f54f4",
+      "source_bucket": "products",
+      "source_index": 88,
+      "identity": {
+        "element": "Al",
+        "ion": "I",
+        "band": "red-optical",
+        "instrument": "iag_fts_solar_atlas",
+        "holding": "solar_iag",
+        "tier": "ALL",
+        "selector": "SET-AL_PAPOULIA_8774",
+        "route": "SYNTH",
+        "treatment": "1D-LTE",
+        "line_set": null,
+        "indicator": null
+      },
+      "reference_ids": [
+        "asplund2021",
+        "lodders2025",
+        "papoulia2019",
+        "gerber2023"
+      ],
+      "model_note": "Feed treatment: 1D-LTE synthesis (Turbospectrum); no NLTE/3D correction claimed."
+    },
+    {
+      "publication_id": "Al-products-4620fdf3c2c3",
+      "source_bucket": "products",
+      "source_index": 89,
+      "identity": {
+        "element": "Al",
+        "ion": "I",
+        "band": "red-optical",
+        "instrument": "iag_fts_solar_atlas",
+        "holding": "solar_iag",
+        "tier": "ALL",
+        "selector": "SET-AL_PAPOULIA_8774",
+        "route": "SYNTH",
+        "treatment": "ENGINE-A",
+        "line_set": null,
+        "indicator": null
+      },
+      "reference_ids": [
+        "asplund2021",
+        "lodders2025",
+        "papoulia2019",
+        "amarsi2020_galah"
+      ],
+      "model_note": "Feed treatment: 1D NLTE, per-line correction from the Amarsi 2020 GALAH departure grid via PySME (data/nlte_grids/Al_Amarsi2020_PySME.csv)."
     },
     {
       "publication_id": "Al-quarantine-12e78a3c6133",
