@@ -1484,8 +1484,8 @@ window.SOLAR_REPORT = {
         "instrument": "NSO Kitt Peak solar flux atlas · 3800–6910 Å",
         "bandProductCommit": "74c1750a5856a19152b5e004f3eb7fc1614bcba1",
         "registryCommit": "d3c87da86d5e7497fb04b443dc40faba3a931050",
-        "scienceGit": "04301d025e76e6b34574a0f046e1ad4b6502f782",
-        "generatedAt": "2026-11-29T18:27:50+00:00"
+        "scienceGit": "f23a26c2babfdc2752a8fa08b961f2b54f261ef5",
+        "generatedAt": "2026-11-30T05:06:27+00:00"
       },
       "downloadPath": "/assets/data/solar/FeII_perline.csv",
       "statusDetail": "arbiter · generated"
@@ -1648,7 +1648,7 @@ window.SOLAR_REPORT = {
       "name": "Phosphorus",
       "status": "Published",
       "tier": "",
-      "method": "Asplund+2021 line set, 6 lines on kpno_solar_atlas: P I NIR 5.459 (P.json v1.20)",
+      "method": "Asplund+2021 line set, 6 lines on kpno_solar_atlas: P I NIR 5.459 (P.json v1.30)",
       "asplund": 5.41,
       "measurementNote": "",
       "appendixPath": "/systems/sol/elements/p/",
@@ -1778,7 +1778,7 @@ window.SOLAR_REPORT = {
       "name": "Chromium",
       "status": "Published",
       "tier": "",
-      "method": "harps VIS · REFERENCE · synth-mean3D-LTE-gerber-stagger (Reference Grade, Cr.json v1.232)",
+      "method": "harps VIS · REFERENCE · synth-mean3D-LTE-gerber-stagger (Reference Grade, Cr.json v1.233)",
       "asplund": 5.62,
       "measurementNote": "",
       "appendixPath": "/systems/sol/elements/cr/",
@@ -6274,7 +6274,7 @@ window.SOLAR_REPORT = {
     "version": "1.0.0",
     "sourceArtifact": "data/products/solar/Fe_perline.csv",
     "instrument": "Kitt Peak solar atlas + Solar gold v5",
-    "gitCommit": "04301d025e76e6b34574a0f046e1ad4b6502f782",
+    "gitCommit": "f23a26c2babfdc2752a8fa08b961f2b54f261ef5",
     "productCommit": "7fdb8035823da14662e6ca185160731183b40f05",
     "goldVersion": "Fe_I=v5",
     "generatedAt": "2026-11-17T01:42:35+00:00"

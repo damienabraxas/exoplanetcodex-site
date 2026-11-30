@@ -152,6 +152,12 @@ def reconcile_atomic(science, element, feed, audit):
             if key is None and str(s).strip() == 'VALD3' and sel.removesuffix('-FREECONT') in (
                     'SET-P_AGSS21', 'SET-P_AK26') and element == 'P':
                 key = 'berzinsh1997_p'
+            # RYA-717 all-band pass: the P_BERZINSH1997 Theoretical Codex set takes its gf from
+            # Berzinsh et al. 1997 through VALD3 (tag BSB; 16482.93 is the older VALD3 row); the
+            # set's SOURCES.yaml doi field holds the ADS bibcode, which the budget names.
+            if key is None and str(s).strip() in ('VALD3', 'BSB', '1997A&A...326..412B') and \
+                    sel.removesuffix('-FREECONT') == 'SET-P_BERZINSH1997' and element == 'P':
+                key = 'berzinsh1997_p'
             # Huber & Sandeman 1980 (A&A 86, 95) has no DOI; the Ni I near-UV Reference Grade
             # budget names it by citation ('Huber & Sandeman 1980 (A&A 86, 95), table parsed ...').
             if key is None and str(s).strip().startswith('Huber & Sandeman 1980') and element == 'Ni':
