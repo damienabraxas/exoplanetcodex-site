@@ -1892,6 +1892,94 @@
     "omission_reason": ""
   },
   {
+    "publication_id": "Al-products-273576eb22cc",
+    "source_bucket": "products",
+    "source_index": 86,
+    "identity": {
+      "element": "Al",
+      "ion": "I",
+      "band": "red-optical",
+      "instrument": "iag_fts_solar_atlas",
+      "holding": "solar_iag",
+      "tier": "ALL",
+      "selector": "SET-AL_PAPOULIA_8772",
+      "route": "SYNTH",
+      "treatment": "1D-LTE",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "products",
+    "quarantine_codes": [],
+    "visible": true,
+    "omission_reason": ""
+  },
+  {
+    "publication_id": "Al-products-b74c2fcbf3d0",
+    "source_bucket": "products",
+    "source_index": 87,
+    "identity": {
+      "element": "Al",
+      "ion": "I",
+      "band": "red-optical",
+      "instrument": "iag_fts_solar_atlas",
+      "holding": "solar_iag",
+      "tier": "ALL",
+      "selector": "SET-AL_PAPOULIA_8772",
+      "route": "SYNTH",
+      "treatment": "ENGINE-A",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "products",
+    "quarantine_codes": [],
+    "visible": true,
+    "omission_reason": ""
+  },
+  {
+    "publication_id": "Al-products-60bd084f54f4",
+    "source_bucket": "products",
+    "source_index": 88,
+    "identity": {
+      "element": "Al",
+      "ion": "I",
+      "band": "red-optical",
+      "instrument": "iag_fts_solar_atlas",
+      "holding": "solar_iag",
+      "tier": "ALL",
+      "selector": "SET-AL_PAPOULIA_8774",
+      "route": "SYNTH",
+      "treatment": "1D-LTE",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "products",
+    "quarantine_codes": [],
+    "visible": true,
+    "omission_reason": ""
+  },
+  {
+    "publication_id": "Al-products-4620fdf3c2c3",
+    "source_bucket": "products",
+    "source_index": 89,
+    "identity": {
+      "element": "Al",
+      "ion": "I",
+      "band": "red-optical",
+      "instrument": "iag_fts_solar_atlas",
+      "holding": "solar_iag",
+      "tier": "ALL",
+      "selector": "SET-AL_PAPOULIA_8774",
+      "route": "SYNTH",
+      "treatment": "ENGINE-A",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "products",
+    "quarantine_codes": [],
+    "visible": true,
+    "omission_reason": ""
+  },
+  {
     "publication_id": "Al-quarantine-12e78a3c6133",
     "source_bucket": "quarantine",
     "source_index": 0,
