@@ -1,15 +1,15 @@
 {
   "generator": "scripts/generate_cno_publication.py",
   "version": "1.0.0",
-  "source_commit": "7f0d08e3207a5a16fab4380b9131e3ab67756dfa",
-  "source_url": "https://github.com/damienabraxas/exoplanetcodex/blob/7f0d08e3207a5a16fab4380b9131e3ab67756dfa",
-  "generated_at": "2026-11-27T05:21:48-07:00",
+  "source_commit": "ae0c4b1ee6dd8f8f676431059f08b814da87d6f6",
+  "source_url": "https://github.com/damienabraxas/exoplanetcodex/blob/ae0c4b1ee6dd8f8f676431059f08b814da87d6f6",
+  "generated_at": "2026-11-29T17:19:58-07:00",
   "timestamp_basis": "source commit timestamp (deterministic build)",
-  "feed_version": "1.81",
-  "feed_updated_at": "2026-11-27T12:21:13Z",
-  "feed_sha256": "5638cb168d4f02f3ae47a6923d849b18aa23ad0e80b7e01a4bb686f0fbb76282",
+  "feed_version": "1.82",
+  "feed_updated_at": "2026-11-29T18:55:11Z",
+  "feed_sha256": "130ff80c534e253f7876fd608bdd8e851c14e74f680f4ca0073607c2c71e0a8d",
   "source_sha256": {
-    "data/products/solar/N.json": "5638cb168d4f02f3ae47a6923d849b18aa23ad0e80b7e01a4bb686f0fbb76282",
+    "data/products/solar/N.json": "130ff80c534e253f7876fd608bdd8e851c14e74f680f4ca0073607c2c71e0a8d",
     "data/refs/bibliography.csv": "2bd1012eabd6fc6cd257d5a6edcda026abc5d80e0055318450e4dd1d39fd1fa1",
     "data/catalog/holdings_manifest_registry.csv": "4498f11d539efa251eb50be8851ca45de2a96b4e0634f293df55d279c23be13d",
     "docs/co_indicator_strategy.md": "497ef9d59f404a386723d90ec826ee03863a13cf7d36780d0d1adf49eabf85e8",
@@ -29,8 +29,8 @@
     "data/results/rya1232/legs/unit01/nominal/NI_6910_9199_kpno_solar_atlas_solar_kpno_molecfit_corrected_SYNTH_SET-LBP25_ENGINE-A-3DNLTE_provenance.txt": "a765f0ace2da3e724c0fca953445e4b20a7b477909d619a8f4de9210dc0ab1ff",
     "pipeline/band_products.py": "ba458557a53a6bd14089b08700707409ce51654febe9b446a58ef46215b5eab8"
   },
-  "generator_sha256": "e02ca8c730343bcab8a33360330c967e7ca8aaccb78a64d171566cb731307747",
-  "reference_resolver_sha256": "3503bd3745ae317c3704c0baa579068ab619075ec79562bed3ffa7a12fbd570d",
+  "generator_sha256": "649ef9ecee4eb02fcec0bc8ed62ac8f5b531f7a35fedc3496fd0a545ab99a484",
+  "reference_resolver_sha256": "f07fabf56e81ca4948c03692ebb1feface68ac01c5724a96a80e8c658e80e371",
   "reference_supplement_sha256": "0001bf4e51cdfa30a8b457f437d83f5320b7c833756b322cefb2a3fb416a6d73",
   "reference_count": 11,
   "template_sha256": "a059d397bc5305c8dff7f340d7fcf2cfcd3eee1f2e88bae068d665620a1ffce3",
@@ -38,14 +38,14 @@
   "pdf_generator_sha256": "be948cb041d498234ccead8280b5bdbe2526b4f776540f4e50093b985d9c5a22",
   "pdf_brand_sha256": "b8b854fc4bde7855b967369d62ac71a06e7580aa581a58c22832e43fe3ebb7f6",
   "counts": {
-    "products": 14,
+    "products": 15,
     "quarantine": 5,
     "archive": 35,
     "superseded": 0
   },
-  "visible_products": 14,
+  "visible_products": 15,
   "dispositions": {
-    "products": 14,
+    "products": 15,
     "quarantine": 5,
     "archive": 35
   },
