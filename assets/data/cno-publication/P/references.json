@@ -1,0 +1,1369 @@
+{
+  "references": [
+    {
+      "id": "asplund2021",
+      "citation": "Asplund, M.; Amarsi, A. M.; Grevesse, N. (2021). The chemical make-up of the Sun: A 2020 vision. A&A 653, A141",
+      "doi": "10.1051/0004-6361/202140445",
+      "url": "https://doi.org/10.1051/0004-6361/202140445",
+      "evidence": [
+        {
+          "path": "data/refs/bibliography.csv",
+          "record": "asplund2021"
+        }
+      ],
+      "layers": [
+        "Solar abundance and indicator analyses"
+      ],
+      "roles": [
+        "Solar P comparison literature; not an adopted Codex abundance."
+      ]
+    },
+    {
+      "id": "lodders2025",
+      "citation": "Lodders, K.; Bergemann, M.; Palme, H. (2025). Solar System Elemental Abundances from the Solar Photosphere and CI-Chondrites. Space Science Reviews 221",
+      "doi": "10.1007/s11214-025-01146-w",
+      "url": "https://doi.org/10.1007/s11214-025-01146-w",
+      "evidence": [
+        {
+          "path": "data/refs/bibliography.csv",
+          "record": "lodders2025"
+        }
+      ],
+      "layers": [
+        "Solar abundance and indicator analyses"
+      ],
+      "roles": [
+        "Solar P comparison literature; not an adopted Codex abundance."
+      ]
+    },
+    {
+      "id": "scott2015_light",
+      "citation": "Scott, P.; Grevesse, N.; Asplund, M.; Sauval, A. J.; Lind, K.; Takeda, Y.; Collet, R.; Trampedach, R.; Hayek, W. (2015). The elemental composition of the Sun. I. The intermediate mass elements Na to Ca. A&A 573, A25",
+      "doi": "10.1051/0004-6361/201424109",
+      "url": "https://doi.org/10.1051/0004-6361/201424109",
+      "evidence": [
+        {
+          "path": "data/refs/bibliography.csv",
+          "record": "scott2015_light"
+        }
+      ],
+      "layers": [
+        "Solar abundance and indicator analyses",
+        "Atomic data and gf authorities"
+      ],
+      "roles": [
+        "Published line set P_AGSS21 (the line selection).",
+        "P I oscillator strengths of this pool, as the product's own uncertainty budget records them (with their lineage)."
+      ]
+    },
+    {
+      "id": "berzinsh1997_p",
+      "citation": "Berzinsh, U.; Svanberg, S.; Biemont, E. (1997). Radiative lifetimes for the 4p excited states of phosphorus and the oscillator strengths of solar lines. A&A 326, 412",
+      "doi": "",
+      "url": "https://ui.adsabs.harvard.edu/abs/1997A%26A...326..412B",
+      "evidence": [
+        {
+          "path": "data/refs/bibliography.csv",
+          "record": "berzinsh1997_p"
+        }
+      ],
+      "layers": [
+        "Atomic data and gf authorities"
+      ],
+      "roles": [
+        "P I oscillator strengths of this pool, as the product's own uncertainty budget records them (with their lineage)."
+      ]
+    },
+    {
+      "id": "gerber2023",
+      "citation": "Gerber, J. M.; Magg, E.; Plez, B.; Bergemann, M.; Heiter, U.; Olander, T.; Hoppe, R. (2023). Non-LTE radiative transfer with Turbospectrum. A&A 669, A43",
+      "doi": "10.1051/0004-6361/202243673",
+      "url": "https://doi.org/10.1051/0004-6361/202243673",
+      "evidence": [
+        {
+          "path": "data/refs/bibliography.csv",
+          "record": "gerber2023"
+        }
+      ],
+      "layers": [
+        "Model and grid sources"
+      ],
+      "roles": [
+        "Feed treatment: 1D-LTE synthesis (Turbospectrum); no NLTE/3D correction claimed."
+      ]
+    },
+    {
+      "id": "andrievsky_korotin2026_zenodo",
+      "citation": "Andrievsky, S. M.; Korotin, S. A. (2026). Phosphorus in cool stars of various metallicities: the non-LTE consideration -- NLTE correction grid and P I model atom (dataset). Zenodo",
+      "doi": "10.5281/zenodo.18860904",
+      "url": "https://doi.org/10.5281/zenodo.18860904",
+      "evidence": [
+        {
+          "path": "data/refs/bibliography.csv",
+          "record": "andrievsky_korotin2026_zenodo"
+        }
+      ],
+      "layers": [
+        "Model and grid sources"
+      ],
+      "roles": [
+        "Cited solar abundance differences from the published model columns, applied additively to our LTE fits; not a new in-transfer 3D calculation. Baseline atmosphere: A_1d_lte"
+      ]
+    },
+    {
+      "id": "andrievsky_korotin2026_p",
+      "citation": "Andrievsky, S. M.; Korotin, S. A. (2026). Phosphorus in cool stars of various metallicities: The non-local thermodynamic equilibrium consideration. A&A 708, A296",
+      "doi": "10.1051/0004-6361/202658851",
+      "url": "https://arxiv.org/abs/2603.14513",
+      "evidence": [
+        {
+          "path": "data/refs/bibliography.csv",
+          "record": "andrievsky_korotin2026_p"
+        }
+      ],
+      "layers": [
+        "Solar abundance and indicator analyses",
+        "Atomic data and gf authorities"
+      ],
+      "roles": [
+        "Published line set P_AK26 (the line selection).",
+        "P I oscillator strengths of this pool, as the product's own uncertainty budget records them (with their lineage)."
+      ]
+    }
+  ],
+  "bindings": [
+    {
+      "subject": "element-context",
+      "layer": "Solar abundance and indicator analyses",
+      "reference_ids": [
+        "asplund2021",
+        "lodders2025"
+      ],
+      "claim": "Solar P comparison literature; not an adopted Codex abundance.",
+      "evidence": [
+        "data/refs/bibliography.csv"
+      ]
+    },
+    {
+      "subject": "P-products-5c6f865dc550",
+      "layer": "Solar abundance and indicator analyses",
+      "reference_ids": [
+        "scott2015_light"
+      ],
+      "claim": "Published line set P_AGSS21 (the line selection).",
+      "evidence": [
+        "data/reference/line_sets/REGISTRY.csv"
+      ]
+    },
+    {
+      "subject": "P-products-5c6f865dc550",
+      "layer": "Atomic data and gf authorities",
+      "reference_ids": [
+        "scott2015_light",
+        "berzinsh1997_p"
+      ],
+      "claim": "P I oscillator strengths of this pool, as the product's own uncertainty budget records them (with their lineage).",
+      "evidence": [
+        "data/products/solar/P.json"
+      ]
+    },
+    {
+      "subject": "P-products-5c6f865dc550",
+      "layer": "Model and grid sources",
+      "reference_ids": [
+        "gerber2023"
+      ],
+      "claim": "Feed treatment: 1D-LTE synthesis (Turbospectrum); no NLTE/3D correction claimed.",
+      "evidence": [
+        "pipeline/band_products.py"
+      ]
+    },
+    {
+      "subject": "P-products-c18bf047d091",
+      "layer": "Solar abundance and indicator analyses",
+      "reference_ids": [
+        "scott2015_light"
+      ],
+      "claim": "Published line set P_AGSS21 (the line selection).",
+      "evidence": [
+        "data/reference/line_sets/REGISTRY.csv"
+      ]
+    },
+    {
+      "subject": "P-products-c18bf047d091",
+      "layer": "Atomic data and gf authorities",
+      "reference_ids": [
+        "scott2015_light",
+        "berzinsh1997_p"
+      ],
+      "claim": "P I oscillator strengths of this pool, as the product's own uncertainty budget records them (with their lineage).",
+      "evidence": [
+        "data/products/solar/P.json"
+      ]
+    },
+    {
+      "subject": "P-products-c18bf047d091",
+      "layer": "Model and grid sources",
+      "reference_ids": [
+        "andrievsky_korotin2026_zenodo"
+      ],
+      "claim": "Cited solar abundance differences from the published model columns, applied additively to our LTE fits; not a new in-transfer 3D calculation. Baseline atmosphere: A_1d_lte",
+      "evidence": [
+        "data/reference/solar_nlte_tables.yaml",
+        "data/reference/p_ak26/p_ak26_nlte_solar.csv"
+      ]
+    },
+    {
+      "subject": "P-products-aa958e448f73",
+      "layer": "Solar abundance and indicator analyses",
+      "reference_ids": [
+        "andrievsky_korotin2026_p"
+      ],
+      "claim": "Published line set P_AK26 (the line selection).",
+      "evidence": [
+        "data/reference/line_sets/REGISTRY.csv"
+      ]
+    },
+    {
+      "subject": "P-products-aa958e448f73",
+      "layer": "Atomic data and gf authorities",
+      "reference_ids": [
+        "scott2015_light",
+        "berzinsh1997_p"
+      ],
+      "claim": "P I oscillator strengths of this pool, as the product's own uncertainty budget records them (with their lineage).",
+      "evidence": [
+        "data/products/solar/P.json"
+      ]
+    },
+    {
+      "subject": "P-products-aa958e448f73",
+      "layer": "Model and grid sources",
+      "reference_ids": [
+        "gerber2023"
+      ],
+      "claim": "Feed treatment: 1D-LTE synthesis (Turbospectrum); no NLTE/3D correction claimed.",
+      "evidence": [
+        "pipeline/band_products.py"
+      ]
+    },
+    {
+      "subject": "P-products-2775193ddea2",
+      "layer": "Solar abundance and indicator analyses",
+      "reference_ids": [
+        "andrievsky_korotin2026_p"
+      ],
+      "claim": "Published line set P_AK26 (the line selection).",
+      "evidence": [
+        "data/reference/line_sets/REGISTRY.csv"
+      ]
+    },
+    {
+      "subject": "P-products-2775193ddea2",
+      "layer": "Atomic data and gf authorities",
+      "reference_ids": [
+        "scott2015_light",
+        "berzinsh1997_p"
+      ],
+      "claim": "P I oscillator strengths of this pool, as the product's own uncertainty budget records them (with their lineage).",
+      "evidence": [
+        "data/products/solar/P.json"
+      ]
+    },
+    {
+      "subject": "P-products-2775193ddea2",
+      "layer": "Model and grid sources",
+      "reference_ids": [
+        "andrievsky_korotin2026_zenodo"
+      ],
+      "claim": "Cited solar abundance differences from the published model columns, applied additively to our LTE fits; not a new in-transfer 3D calculation. Baseline atmosphere: A_1d_lte",
+      "evidence": [
+        "data/reference/solar_nlte_tables.yaml",
+        "data/reference/p_ak26/p_ak26_nlte_solar.csv"
+      ]
+    },
+    {
+      "subject": "P-products-399b409d85fa",
+      "layer": "Solar abundance and indicator analyses",
+      "reference_ids": [
+        "scott2015_light"
+      ],
+      "claim": "Published line set P_AGSS21 (the line selection).",
+      "evidence": [
+        "data/reference/line_sets/REGISTRY.csv"
+      ]
+    },
+    {
+      "subject": "P-products-399b409d85fa",
+      "layer": "Atomic data and gf authorities",
+      "reference_ids": [
+        "scott2015_light",
+        "berzinsh1997_p"
+      ],
+      "claim": "P I oscillator strengths of this pool, as the product's own uncertainty budget records them (with their lineage).",
+      "evidence": [
+        "data/products/solar/P.json"
+      ]
+    },
+    {
+      "subject": "P-products-399b409d85fa",
+      "layer": "Model and grid sources",
+      "reference_ids": [
+        "gerber2023"
+      ],
+      "claim": "Feed treatment: 1D-LTE synthesis (Turbospectrum); no NLTE/3D correction claimed.",
+      "evidence": [
+        "pipeline/band_products.py"
+      ]
+    },
+    {
+      "subject": "P-products-73071a072f56",
+      "layer": "Solar abundance and indicator analyses",
+      "reference_ids": [
+        "scott2015_light"
+      ],
+      "claim": "Published line set P_AGSS21 (the line selection).",
+      "evidence": [
+        "data/reference/line_sets/REGISTRY.csv"
+      ]
+    },
+    {
+      "subject": "P-products-73071a072f56",
+      "layer": "Atomic data and gf authorities",
+      "reference_ids": [
+        "scott2015_light",
+        "berzinsh1997_p"
+      ],
+      "claim": "P I oscillator strengths of this pool, as the product's own uncertainty budget records them (with their lineage).",
+      "evidence": [
+        "data/products/solar/P.json"
+      ]
+    },
+    {
+      "subject": "P-products-73071a072f56",
+      "layer": "Model and grid sources",
+      "reference_ids": [
+        "andrievsky_korotin2026_zenodo"
+      ],
+      "claim": "Cited solar abundance differences from the published model columns, applied additively to our LTE fits; not a new in-transfer 3D calculation. Baseline atmosphere: A_1d_lte",
+      "evidence": [
+        "data/reference/solar_nlte_tables.yaml",
+        "data/reference/p_ak26/p_ak26_nlte_solar.csv"
+      ]
+    },
+    {
+      "subject": "P-products-48becd2f35d3",
+      "layer": "Solar abundance and indicator analyses",
+      "reference_ids": [
+        "andrievsky_korotin2026_p"
+      ],
+      "claim": "Published line set P_AK26 (the line selection).",
+      "evidence": [
+        "data/reference/line_sets/REGISTRY.csv"
+      ]
+    },
+    {
+      "subject": "P-products-48becd2f35d3",
+      "layer": "Atomic data and gf authorities",
+      "reference_ids": [
+        "andrievsky_korotin2026_p",
+        "scott2015_light",
+        "berzinsh1997_p"
+      ],
+      "claim": "P I oscillator strengths of this pool, as the product's own uncertainty budget records them (with their lineage).",
+      "evidence": [
+        "data/products/solar/P.json"
+      ]
+    },
+    {
+      "subject": "P-products-48becd2f35d3",
+      "layer": "Model and grid sources",
+      "reference_ids": [
+        "gerber2023"
+      ],
+      "claim": "Feed treatment: 1D-LTE synthesis (Turbospectrum); no NLTE/3D correction claimed.",
+      "evidence": [
+        "pipeline/band_products.py"
+      ]
+    },
+    {
+      "subject": "P-products-6adbe5357d1f",
+      "layer": "Solar abundance and indicator analyses",
+      "reference_ids": [
+        "scott2015_light"
+      ],
+      "claim": "Published line set P_AGSS21 (the line selection).",
+      "evidence": [
+        "data/reference/line_sets/REGISTRY.csv"
+      ]
+    },
+    {
+      "subject": "P-products-6adbe5357d1f",
+      "layer": "Atomic data and gf authorities",
+      "reference_ids": [
+        "scott2015_light"
+      ],
+      "claim": "P I oscillator strengths of this pool, as the product's own uncertainty budget records them (with their lineage).",
+      "evidence": [
+        "data/products/solar/P.json"
+      ]
+    },
+    {
+      "subject": "P-products-6adbe5357d1f",
+      "layer": "Model and grid sources",
+      "reference_ids": [
+        "gerber2023"
+      ],
+      "claim": "Feed treatment: 1D-LTE synthesis (Turbospectrum); no NLTE/3D correction claimed.",
+      "evidence": [
+        "pipeline/band_products.py"
+      ]
+    },
+    {
+      "subject": "P-products-7ca0c63f81f1",
+      "layer": "Solar abundance and indicator analyses",
+      "reference_ids": [
+        "scott2015_light"
+      ],
+      "claim": "Published line set P_AGSS21 (the line selection).",
+      "evidence": [
+        "data/reference/line_sets/REGISTRY.csv"
+      ]
+    },
+    {
+      "subject": "P-products-7ca0c63f81f1",
+      "layer": "Atomic data and gf authorities",
+      "reference_ids": [
+        "scott2015_light"
+      ],
+      "claim": "P I oscillator strengths of this pool, as the product's own uncertainty budget records them (with their lineage).",
+      "evidence": [
+        "data/products/solar/P.json"
+      ]
+    },
+    {
+      "subject": "P-products-7ca0c63f81f1",
+      "layer": "Model and grid sources",
+      "reference_ids": [
+        "andrievsky_korotin2026_zenodo"
+      ],
+      "claim": "Cited solar abundance differences from the published model columns, applied additively to our LTE fits; not a new in-transfer 3D calculation. Baseline atmosphere: A_1d_lte",
+      "evidence": [
+        "data/reference/solar_nlte_tables.yaml",
+        "data/reference/p_ak26/p_ak26_nlte_solar.csv"
+      ]
+    },
+    {
+      "subject": "P-products-5dd13a5eeaac",
+      "layer": "Solar abundance and indicator analyses",
+      "reference_ids": [
+        "andrievsky_korotin2026_p"
+      ],
+      "claim": "Published line set P_AK26 (the line selection).",
+      "evidence": [
+        "data/reference/line_sets/REGISTRY.csv"
+      ]
+    },
+    {
+      "subject": "P-products-5dd13a5eeaac",
+      "layer": "Atomic data and gf authorities",
+      "reference_ids": [
+        "scott2015_light",
+        "andrievsky_korotin2026_p"
+      ],
+      "claim": "P I oscillator strengths of this pool, as the product's own uncertainty budget records them (with their lineage).",
+      "evidence": [
+        "data/products/solar/P.json"
+      ]
+    },
+    {
+      "subject": "P-products-5dd13a5eeaac",
+      "layer": "Model and grid sources",
+      "reference_ids": [
+        "gerber2023"
+      ],
+      "claim": "Feed treatment: 1D-LTE synthesis (Turbospectrum); no NLTE/3D correction claimed.",
+      "evidence": [
+        "pipeline/band_products.py"
+      ]
+    },
+    {
+      "subject": "P-products-95bbf5547d94",
+      "layer": "Solar abundance and indicator analyses",
+      "reference_ids": [
+        "andrievsky_korotin2026_p"
+      ],
+      "claim": "Published line set P_AK26 (the line selection).",
+      "evidence": [
+        "data/reference/line_sets/REGISTRY.csv"
+      ]
+    },
+    {
+      "subject": "P-products-95bbf5547d94",
+      "layer": "Atomic data and gf authorities",
+      "reference_ids": [
+        "scott2015_light",
+        "andrievsky_korotin2026_p"
+      ],
+      "claim": "P I oscillator strengths of this pool, as the product's own uncertainty budget records them (with their lineage).",
+      "evidence": [
+        "data/products/solar/P.json"
+      ]
+    },
+    {
+      "subject": "P-products-95bbf5547d94",
+      "layer": "Model and grid sources",
+      "reference_ids": [
+        "andrievsky_korotin2026_zenodo"
+      ],
+      "claim": "Cited solar abundance differences from the published model columns, applied additively to our LTE fits; not a new in-transfer 3D calculation. Baseline atmosphere: A_1d_lte",
+      "evidence": [
+        "data/reference/solar_nlte_tables.yaml",
+        "data/reference/p_ak26/p_ak26_nlte_solar.csv"
+      ]
+    },
+    {
+      "subject": "P-products-918d2f7e0ced",
+      "layer": "Solar abundance and indicator analyses",
+      "reference_ids": [
+        "scott2015_light"
+      ],
+      "claim": "Published line set P_AGSS21 (the line selection).",
+      "evidence": [
+        "data/reference/line_sets/REGISTRY.csv"
+      ]
+    },
+    {
+      "subject": "P-products-918d2f7e0ced",
+      "layer": "Atomic data and gf authorities",
+      "reference_ids": [
+        "scott2015_light"
+      ],
+      "claim": "P I oscillator strengths of this pool, as the product's own uncertainty budget records them (with their lineage).",
+      "evidence": [
+        "data/products/solar/P.json"
+      ]
+    },
+    {
+      "subject": "P-products-918d2f7e0ced",
+      "layer": "Model and grid sources",
+      "reference_ids": [
+        "gerber2023"
+      ],
+      "claim": "Feed treatment: 1D-LTE synthesis (Turbospectrum); no NLTE/3D correction claimed.",
+      "evidence": [
+        "pipeline/band_products.py"
+      ]
+    },
+    {
+      "subject": "P-products-700af00fddd9",
+      "layer": "Solar abundance and indicator analyses",
+      "reference_ids": [
+        "scott2015_light"
+      ],
+      "claim": "Published line set P_AGSS21 (the line selection).",
+      "evidence": [
+        "data/reference/line_sets/REGISTRY.csv"
+      ]
+    },
+    {
+      "subject": "P-products-700af00fddd9",
+      "layer": "Atomic data and gf authorities",
+      "reference_ids": [
+        "scott2015_light"
+      ],
+      "claim": "P I oscillator strengths of this pool, as the product's own uncertainty budget records them (with their lineage).",
+      "evidence": [
+        "data/products/solar/P.json"
+      ]
+    },
+    {
+      "subject": "P-products-700af00fddd9",
+      "layer": "Model and grid sources",
+      "reference_ids": [
+        "andrievsky_korotin2026_zenodo"
+      ],
+      "claim": "Cited solar abundance differences from the published model columns, applied additively to our LTE fits; not a new in-transfer 3D calculation. Baseline atmosphere: A_1d_lte",
+      "evidence": [
+        "data/reference/solar_nlte_tables.yaml",
+        "data/reference/p_ak26/p_ak26_nlte_solar.csv"
+      ]
+    },
+    {
+      "subject": "P-products-625a317ab94d",
+      "layer": "Solar abundance and indicator analyses",
+      "reference_ids": [
+        "andrievsky_korotin2026_p"
+      ],
+      "claim": "Published line set P_AK26 (the line selection).",
+      "evidence": [
+        "data/reference/line_sets/REGISTRY.csv"
+      ]
+    },
+    {
+      "subject": "P-products-625a317ab94d",
+      "layer": "Atomic data and gf authorities",
+      "reference_ids": [
+        "scott2015_light",
+        "andrievsky_korotin2026_p"
+      ],
+      "claim": "P I oscillator strengths of this pool, as the product's own uncertainty budget records them (with their lineage).",
+      "evidence": [
+        "data/products/solar/P.json"
+      ]
+    },
+    {
+      "subject": "P-products-625a317ab94d",
+      "layer": "Model and grid sources",
+      "reference_ids": [
+        "gerber2023"
+      ],
+      "claim": "Feed treatment: 1D-LTE synthesis (Turbospectrum); no NLTE/3D correction claimed.",
+      "evidence": [
+        "pipeline/band_products.py"
+      ]
+    },
+    {
+      "subject": "P-products-67803ec731ce",
+      "layer": "Solar abundance and indicator analyses",
+      "reference_ids": [
+        "scott2015_light"
+      ],
+      "claim": "Published line set P_AGSS21 (the line selection).",
+      "evidence": [
+        "data/reference/line_sets/REGISTRY.csv"
+      ]
+    },
+    {
+      "subject": "P-products-67803ec731ce",
+      "layer": "Atomic data and gf authorities",
+      "reference_ids": [
+        "scott2015_light",
+        "berzinsh1997_p"
+      ],
+      "claim": "P I oscillator strengths of this pool, as the product's own uncertainty budget records them (with their lineage).",
+      "evidence": [
+        "data/products/solar/P.json"
+      ]
+    },
+    {
+      "subject": "P-products-67803ec731ce",
+      "layer": "Model and grid sources",
+      "reference_ids": [
+        "gerber2023"
+      ],
+      "claim": "Feed treatment: 1D-LTE synthesis (Turbospectrum); no NLTE/3D correction claimed.",
+      "evidence": [
+        "pipeline/band_products.py"
+      ]
+    },
+    {
+      "subject": "P-products-8793bbaaf5ec",
+      "layer": "Solar abundance and indicator analyses",
+      "reference_ids": [
+        "scott2015_light"
+      ],
+      "claim": "Published line set P_AGSS21 (the line selection).",
+      "evidence": [
+        "data/reference/line_sets/REGISTRY.csv"
+      ]
+    },
+    {
+      "subject": "P-products-8793bbaaf5ec",
+      "layer": "Atomic data and gf authorities",
+      "reference_ids": [
+        "scott2015_light",
+        "berzinsh1997_p"
+      ],
+      "claim": "P I oscillator strengths of this pool, as the product's own uncertainty budget records them (with their lineage).",
+      "evidence": [
+        "data/products/solar/P.json"
+      ]
+    },
+    {
+      "subject": "P-products-8793bbaaf5ec",
+      "layer": "Model and grid sources",
+      "reference_ids": [
+        "andrievsky_korotin2026_zenodo"
+      ],
+      "claim": "Cited solar abundance differences from the published model columns, applied additively to our LTE fits; not a new in-transfer 3D calculation. Baseline atmosphere: A_1d_lte",
+      "evidence": [
+        "data/reference/solar_nlte_tables.yaml",
+        "data/reference/p_ak26/p_ak26_nlte_solar.csv"
+      ]
+    },
+    {
+      "subject": "P-products-6ac1e41eaa72",
+      "layer": "Solar abundance and indicator analyses",
+      "reference_ids": [
+        "andrievsky_korotin2026_p"
+      ],
+      "claim": "Published line set P_AK26 (the line selection).",
+      "evidence": [
+        "data/reference/line_sets/REGISTRY.csv"
+      ]
+    },
+    {
+      "subject": "P-products-6ac1e41eaa72",
+      "layer": "Atomic data and gf authorities",
+      "reference_ids": [
+        "scott2015_light",
+        "andrievsky_korotin2026_p",
+        "berzinsh1997_p"
+      ],
+      "claim": "P I oscillator strengths of this pool, as the product's own uncertainty budget records them (with their lineage).",
+      "evidence": [
+        "data/products/solar/P.json"
+      ]
+    },
+    {
+      "subject": "P-products-6ac1e41eaa72",
+      "layer": "Model and grid sources",
+      "reference_ids": [
+        "gerber2023"
+      ],
+      "claim": "Feed treatment: 1D-LTE synthesis (Turbospectrum); no NLTE/3D correction claimed.",
+      "evidence": [
+        "pipeline/band_products.py"
+      ]
+    },
+    {
+      "subject": "P-products-1f49a36e47da",
+      "layer": "Solar abundance and indicator analyses",
+      "reference_ids": [
+        "andrievsky_korotin2026_p"
+      ],
+      "claim": "Published line set P_AK26 (the line selection).",
+      "evidence": [
+        "data/reference/line_sets/REGISTRY.csv"
+      ]
+    },
+    {
+      "subject": "P-products-1f49a36e47da",
+      "layer": "Atomic data and gf authorities",
+      "reference_ids": [
+        "scott2015_light",
+        "andrievsky_korotin2026_p",
+        "berzinsh1997_p"
+      ],
+      "claim": "P I oscillator strengths of this pool, as the product's own uncertainty budget records them (with their lineage).",
+      "evidence": [
+        "data/products/solar/P.json"
+      ]
+    },
+    {
+      "subject": "P-products-1f49a36e47da",
+      "layer": "Model and grid sources",
+      "reference_ids": [
+        "andrievsky_korotin2026_zenodo"
+      ],
+      "claim": "Cited solar abundance differences from the published model columns, applied additively to our LTE fits; not a new in-transfer 3D calculation. Baseline atmosphere: A_1d_lte",
+      "evidence": [
+        "data/reference/solar_nlte_tables.yaml",
+        "data/reference/p_ak26/p_ak26_nlte_solar.csv"
+      ]
+    },
+    {
+      "subject": "P-quarantine-c135d8653ff9",
+      "layer": "Solar abundance and indicator analyses",
+      "reference_ids": [
+        "andrievsky_korotin2026_p"
+      ],
+      "claim": "Published line set P_AK26 (the line selection).",
+      "evidence": [
+        "data/reference/line_sets/REGISTRY.csv"
+      ]
+    },
+    {
+      "subject": "P-quarantine-c135d8653ff9",
+      "layer": "Atomic data and gf authorities",
+      "reference_ids": [
+        "scott2015_light",
+        "andrievsky_korotin2026_p"
+      ],
+      "claim": "P I oscillator strengths of this pool, as the product's own uncertainty budget records them (with their lineage).",
+      "evidence": [
+        "data/products/solar/P.json"
+      ]
+    },
+    {
+      "subject": "P-quarantine-c135d8653ff9",
+      "layer": "Model and grid sources",
+      "reference_ids": [
+        "andrievsky_korotin2026_zenodo"
+      ],
+      "claim": "Cited solar abundance differences from the published model columns, applied additively to our LTE fits; not a new in-transfer 3D calculation. Baseline atmosphere: A_1d_lte",
+      "evidence": [
+        "data/reference/solar_nlte_tables.yaml",
+        "data/reference/p_ak26/p_ak26_nlte_solar.csv"
+      ]
+    },
+    {
+      "subject": "P-quarantine-27a0985d9d3f",
+      "layer": "Solar abundance and indicator analyses",
+      "reference_ids": [
+        "andrievsky_korotin2026_p"
+      ],
+      "claim": "Published line set P_AK26 (the line selection).",
+      "evidence": [
+        "data/reference/line_sets/REGISTRY.csv"
+      ]
+    },
+    {
+      "subject": "P-quarantine-27a0985d9d3f",
+      "layer": "Atomic data and gf authorities",
+      "reference_ids": [
+        "andrievsky_korotin2026_p",
+        "scott2015_light",
+        "berzinsh1997_p"
+      ],
+      "claim": "P I oscillator strengths of this pool, as the product's own uncertainty budget records them (with their lineage).",
+      "evidence": [
+        "data/products/solar/P.json"
+      ]
+    },
+    {
+      "subject": "P-quarantine-27a0985d9d3f",
+      "layer": "Model and grid sources",
+      "reference_ids": [
+        "andrievsky_korotin2026_zenodo"
+      ],
+      "claim": "Cited solar abundance differences from the published model columns, applied additively to our LTE fits; not a new in-transfer 3D calculation. Baseline atmosphere: A_1d_lte",
+      "evidence": [
+        "data/reference/solar_nlte_tables.yaml",
+        "data/reference/p_ak26/p_ak26_nlte_solar.csv"
+      ]
+    }
+  ],
+  "product_sources": [
+    {
+      "publication_id": "P-products-5c6f865dc550",
+      "source_bucket": "products",
+      "source_index": 0,
+      "identity": {
+        "element": "P",
+        "ion": "I",
+        "band": "NIR",
+        "instrument": "crires_plus",
+        "holding": "solar_crires_plus_y_rya794",
+        "tier": "ALL",
+        "selector": "SET-P_AGSS21",
+        "route": "SYNTH",
+        "treatment": "1D-LTE",
+        "line_set": null,
+        "indicator": null
+      },
+      "reference_ids": [
+        "asplund2021",
+        "lodders2025",
+        "scott2015_light",
+        "berzinsh1997_p",
+        "gerber2023"
+      ],
+      "model_note": "Feed treatment: 1D-LTE synthesis (Turbospectrum); no NLTE/3D correction claimed."
+    },
+    {
+      "publication_id": "P-products-c18bf047d091",
+      "source_bucket": "products",
+      "source_index": 1,
+      "identity": {
+        "element": "P",
+        "ion": "I",
+        "band": "NIR",
+        "instrument": "crires_plus",
+        "holding": "solar_crires_plus_y_rya794",
+        "tier": "ALL",
+        "selector": "SET-P_AGSS21",
+        "route": "SYNTH",
+        "treatment": "ENGINE-A",
+        "line_set": null,
+        "indicator": null
+      },
+      "reference_ids": [
+        "asplund2021",
+        "lodders2025",
+        "scott2015_light",
+        "berzinsh1997_p",
+        "andrievsky_korotin2026_zenodo"
+      ],
+      "model_note": "Cited solar abundance differences from the published model columns, applied additively to our LTE fits; not a new in-transfer 3D calculation. Baseline atmosphere: A_1d_lte"
+    },
+    {
+      "publication_id": "P-products-aa958e448f73",
+      "source_bucket": "products",
+      "source_index": 2,
+      "identity": {
+        "element": "P",
+        "ion": "I",
+        "band": "NIR",
+        "instrument": "crires_plus",
+        "holding": "solar_crires_plus_y_rya794",
+        "tier": "ALL",
+        "selector": "SET-P_AK26",
+        "route": "SYNTH",
+        "treatment": "1D-LTE",
+        "line_set": null,
+        "indicator": null
+      },
+      "reference_ids": [
+        "asplund2021",
+        "lodders2025",
+        "andrievsky_korotin2026_p",
+        "scott2015_light",
+        "berzinsh1997_p",
+        "gerber2023"
+      ],
+      "model_note": "Feed treatment: 1D-LTE synthesis (Turbospectrum); no NLTE/3D correction claimed."
+    },
+    {
+      "publication_id": "P-products-2775193ddea2",
+      "source_bucket": "products",
+      "source_index": 3,
+      "identity": {
+        "element": "P",
+        "ion": "I",
+        "band": "NIR",
+        "instrument": "crires_plus",
+        "holding": "solar_crires_plus_y_rya794",
+        "tier": "ALL",
+        "selector": "SET-P_AK26",
+        "route": "SYNTH",
+        "treatment": "ENGINE-A",
+        "line_set": null,
+        "indicator": null
+      },
+      "reference_ids": [
+        "asplund2021",
+        "lodders2025",
+        "andrievsky_korotin2026_p",
+        "scott2015_light",
+        "berzinsh1997_p",
+        "andrievsky_korotin2026_zenodo"
+      ],
+      "model_note": "Cited solar abundance differences from the published model columns, applied additively to our LTE fits; not a new in-transfer 3D calculation. Baseline atmosphere: A_1d_lte"
+    },
+    {
+      "publication_id": "P-products-399b409d85fa",
+      "source_bucket": "products",
+      "source_index": 4,
+      "identity": {
+        "element": "P",
+        "ion": "I",
+        "band": "NIR",
+        "instrument": "crires_plus",
+        "holding": "solar_crires_plus_y_wide_rya1054",
+        "tier": "ALL",
+        "selector": "SET-P_AGSS21",
+        "route": "SYNTH",
+        "treatment": "1D-LTE",
+        "line_set": null,
+        "indicator": null
+      },
+      "reference_ids": [
+        "asplund2021",
+        "lodders2025",
+        "scott2015_light",
+        "berzinsh1997_p",
+        "gerber2023"
+      ],
+      "model_note": "Feed treatment: 1D-LTE synthesis (Turbospectrum); no NLTE/3D correction claimed."
+    },
+    {
+      "publication_id": "P-products-73071a072f56",
+      "source_bucket": "products",
+      "source_index": 5,
+      "identity": {
+        "element": "P",
+        "ion": "I",
+        "band": "NIR",
+        "instrument": "crires_plus",
+        "holding": "solar_crires_plus_y_wide_rya1054",
+        "tier": "ALL",
+        "selector": "SET-P_AGSS21",
+        "route": "SYNTH",
+        "treatment": "ENGINE-A",
+        "line_set": null,
+        "indicator": null
+      },
+      "reference_ids": [
+        "asplund2021",
+        "lodders2025",
+        "scott2015_light",
+        "berzinsh1997_p",
+        "andrievsky_korotin2026_zenodo"
+      ],
+      "model_note": "Cited solar abundance differences from the published model columns, applied additively to our LTE fits; not a new in-transfer 3D calculation. Baseline atmosphere: A_1d_lte"
+    },
+    {
+      "publication_id": "P-products-48becd2f35d3",
+      "source_bucket": "products",
+      "source_index": 6,
+      "identity": {
+        "element": "P",
+        "ion": "I",
+        "band": "NIR",
+        "instrument": "crires_plus",
+        "holding": "solar_crires_plus_y_wide_rya1054",
+        "tier": "ALL",
+        "selector": "SET-P_AK26",
+        "route": "SYNTH",
+        "treatment": "1D-LTE",
+        "line_set": null,
+        "indicator": null
+      },
+      "reference_ids": [
+        "asplund2021",
+        "lodders2025",
+        "andrievsky_korotin2026_p",
+        "scott2015_light",
+        "berzinsh1997_p",
+        "gerber2023"
+      ],
+      "model_note": "Feed treatment: 1D-LTE synthesis (Turbospectrum); no NLTE/3D correction claimed."
+    },
+    {
+      "publication_id": "P-products-6adbe5357d1f",
+      "source_bucket": "products",
+      "source_index": 7,
+      "identity": {
+        "element": "P",
+        "ion": "I",
+        "band": "NIR",
+        "instrument": "iag_fts_solar_atlas",
+        "holding": "solar_iag",
+        "tier": "ALL",
+        "selector": "SET-P_AGSS21",
+        "route": "SYNTH",
+        "treatment": "1D-LTE",
+        "line_set": null,
+        "indicator": null
+      },
+      "reference_ids": [
+        "asplund2021",
+        "lodders2025",
+        "scott2015_light",
+        "gerber2023"
+      ],
+      "model_note": "Feed treatment: 1D-LTE synthesis (Turbospectrum); no NLTE/3D correction claimed."
+    },
+    {
+      "publication_id": "P-products-7ca0c63f81f1",
+      "source_bucket": "products",
+      "source_index": 8,
+      "identity": {
+        "element": "P",
+        "ion": "I",
+        "band": "NIR",
+        "instrument": "iag_fts_solar_atlas",
+        "holding": "solar_iag",
+        "tier": "ALL",
+        "selector": "SET-P_AGSS21",
+        "route": "SYNTH",
+        "treatment": "ENGINE-A",
+        "line_set": null,
+        "indicator": null
+      },
+      "reference_ids": [
+        "asplund2021",
+        "lodders2025",
+        "scott2015_light",
+        "andrievsky_korotin2026_zenodo"
+      ],
+      "model_note": "Cited solar abundance differences from the published model columns, applied additively to our LTE fits; not a new in-transfer 3D calculation. Baseline atmosphere: A_1d_lte"
+    },
+    {
+      "publication_id": "P-products-5dd13a5eeaac",
+      "source_bucket": "products",
+      "source_index": 9,
+      "identity": {
+        "element": "P",
+        "ion": "I",
+        "band": "NIR",
+        "instrument": "iag_fts_solar_atlas",
+        "holding": "solar_iag",
+        "tier": "ALL",
+        "selector": "SET-P_AK26",
+        "route": "SYNTH",
+        "treatment": "1D-LTE",
+        "line_set": null,
+        "indicator": null
+      },
+      "reference_ids": [
+        "asplund2021",
+        "lodders2025",
+        "andrievsky_korotin2026_p",
+        "scott2015_light",
+        "gerber2023"
+      ],
+      "model_note": "Feed treatment: 1D-LTE synthesis (Turbospectrum); no NLTE/3D correction claimed."
+    },
+    {
+      "publication_id": "P-products-95bbf5547d94",
+      "source_bucket": "products",
+      "source_index": 10,
+      "identity": {
+        "element": "P",
+        "ion": "I",
+        "band": "NIR",
+        "instrument": "iag_fts_solar_atlas",
+        "holding": "solar_iag",
+        "tier": "ALL",
+        "selector": "SET-P_AK26",
+        "route": "SYNTH",
+        "treatment": "ENGINE-A",
+        "line_set": null,
+        "indicator": null
+      },
+      "reference_ids": [
+        "asplund2021",
+        "lodders2025",
+        "andrievsky_korotin2026_p",
+        "scott2015_light",
+        "andrievsky_korotin2026_zenodo"
+      ],
+      "model_note": "Cited solar abundance differences from the published model columns, applied additively to our LTE fits; not a new in-transfer 3D calculation. Baseline atmosphere: A_1d_lte"
+    },
+    {
+      "publication_id": "P-products-918d2f7e0ced",
+      "source_bucket": "products",
+      "source_index": 11,
+      "identity": {
+        "element": "P",
+        "ion": "I",
+        "band": "NIR",
+        "instrument": "kpno_solar_atlas",
+        "holding": "solar_kpno_kurucz2005_corrected",
+        "tier": "ALL",
+        "selector": "SET-P_AGSS21",
+        "route": "SYNTH",
+        "treatment": "1D-LTE",
+        "line_set": null,
+        "indicator": null
+      },
+      "reference_ids": [
+        "asplund2021",
+        "lodders2025",
+        "scott2015_light",
+        "gerber2023"
+      ],
+      "model_note": "Feed treatment: 1D-LTE synthesis (Turbospectrum); no NLTE/3D correction claimed."
+    },
+    {
+      "publication_id": "P-products-700af00fddd9",
+      "source_bucket": "products",
+      "source_index": 12,
+      "identity": {
+        "element": "P",
+        "ion": "I",
+        "band": "NIR",
+        "instrument": "kpno_solar_atlas",
+        "holding": "solar_kpno_kurucz2005_corrected",
+        "tier": "ALL",
+        "selector": "SET-P_AGSS21",
+        "route": "SYNTH",
+        "treatment": "ENGINE-A",
+        "line_set": null,
+        "indicator": null
+      },
+      "reference_ids": [
+        "asplund2021",
+        "lodders2025",
+        "scott2015_light",
+        "andrievsky_korotin2026_zenodo"
+      ],
+      "model_note": "Cited solar abundance differences from the published model columns, applied additively to our LTE fits; not a new in-transfer 3D calculation. Baseline atmosphere: A_1d_lte"
+    },
+    {
+      "publication_id": "P-products-625a317ab94d",
+      "source_bucket": "products",
+      "source_index": 13,
+      "identity": {
+        "element": "P",
+        "ion": "I",
+        "band": "NIR",
+        "instrument": "kpno_solar_atlas",
+        "holding": "solar_kpno_kurucz2005_corrected",
+        "tier": "ALL",
+        "selector": "SET-P_AK26",
+        "route": "SYNTH",
+        "treatment": "1D-LTE",
+        "line_set": null,
+        "indicator": null
+      },
+      "reference_ids": [
+        "asplund2021",
+        "lodders2025",
+        "andrievsky_korotin2026_p",
+        "scott2015_light",
+        "gerber2023"
+      ],
+      "model_note": "Feed treatment: 1D-LTE synthesis (Turbospectrum); no NLTE/3D correction claimed."
+    },
+    {
+      "publication_id": "P-products-67803ec731ce",
+      "source_bucket": "products",
+      "source_index": 14,
+      "identity": {
+        "element": "P",
+        "ion": "I",
+        "band": "NIR",
+        "instrument": "kpno_solar_atlas",
+        "holding": "solar_kpno_molecfit_corrected",
+        "tier": "ALL",
+        "selector": "SET-P_AGSS21",
+        "route": "SYNTH",
+        "treatment": "1D-LTE",
+        "line_set": null,
+        "indicator": null
+      },
+      "reference_ids": [
+        "asplund2021",
+        "lodders2025",
+        "scott2015_light",
+        "berzinsh1997_p",
+        "gerber2023"
+      ],
+      "model_note": "Feed treatment: 1D-LTE synthesis (Turbospectrum); no NLTE/3D correction claimed."
+    },
+    {
+      "publication_id": "P-products-8793bbaaf5ec",
+      "source_bucket": "products",
+      "source_index": 15,
+      "identity": {
+        "element": "P",
+        "ion": "I",
+        "band": "NIR",
+        "instrument": "kpno_solar_atlas",
+        "holding": "solar_kpno_molecfit_corrected",
+        "tier": "ALL",
+        "selector": "SET-P_AGSS21",
+        "route": "SYNTH",
+        "treatment": "ENGINE-A",
+        "line_set": null,
+        "indicator": null
+      },
+      "reference_ids": [
+        "asplund2021",
+        "lodders2025",
+        "scott2015_light",
+        "berzinsh1997_p",
+        "andrievsky_korotin2026_zenodo"
+      ],
+      "model_note": "Cited solar abundance differences from the published model columns, applied additively to our LTE fits; not a new in-transfer 3D calculation. Baseline atmosphere: A_1d_lte"
+    },
+    {
+      "publication_id": "P-products-6ac1e41eaa72",
+      "source_bucket": "products",
+      "source_index": 16,
+      "identity": {
+        "element": "P",
+        "ion": "I",
+        "band": "NIR",
+        "instrument": "kpno_solar_atlas",
+        "holding": "solar_kpno_molecfit_corrected",
+        "tier": "ALL",
+        "selector": "SET-P_AK26",
+        "route": "SYNTH",
+        "treatment": "1D-LTE",
+        "line_set": null,
+        "indicator": null
+      },
+      "reference_ids": [
+        "asplund2021",
+        "lodders2025",
+        "andrievsky_korotin2026_p",
+        "scott2015_light",
+        "berzinsh1997_p",
+        "gerber2023"
+      ],
+      "model_note": "Feed treatment: 1D-LTE synthesis (Turbospectrum); no NLTE/3D correction claimed."
+    },
+    {
+      "publication_id": "P-products-1f49a36e47da",
+      "source_bucket": "products",
+      "source_index": 17,
+      "identity": {
+        "element": "P",
+        "ion": "I",
+        "band": "NIR",
+        "instrument": "kpno_solar_atlas",
+        "holding": "solar_kpno_molecfit_corrected",
+        "tier": "ALL",
+        "selector": "SET-P_AK26",
+        "route": "SYNTH",
+        "treatment": "ENGINE-A",
+        "line_set": null,
+        "indicator": null
+      },
+      "reference_ids": [
+        "asplund2021",
+        "lodders2025",
+        "andrievsky_korotin2026_p",
+        "scott2015_light",
+        "berzinsh1997_p",
+        "andrievsky_korotin2026_zenodo"
+      ],
+      "model_note": "Cited solar abundance differences from the published model columns, applied additively to our LTE fits; not a new in-transfer 3D calculation. Baseline atmosphere: A_1d_lte"
+    },
+    {
+      "publication_id": "P-quarantine-c135d8653ff9",
+      "source_bucket": "quarantine",
+      "source_index": 0,
+      "identity": {
+        "element": "P",
+        "ion": "I",
+        "band": "NIR",
+        "instrument": "kpno_solar_atlas",
+        "holding": "solar_kpno_kurucz2005_corrected",
+        "tier": "ALL",
+        "selector": "SET-P_AK26",
+        "route": "SYNTH",
+        "treatment": "ENGINE-A",
+        "line_set": null,
+        "indicator": null
+      },
+      "reference_ids": [
+        "asplund2021",
+        "lodders2025",
+        "andrievsky_korotin2026_p",
+        "scott2015_light",
+        "andrievsky_korotin2026_zenodo"
+      ],
+      "model_note": "Cited solar abundance differences from the published model columns, applied additively to our LTE fits; not a new in-transfer 3D calculation. Baseline atmosphere: A_1d_lte"
+    },
+    {
+      "publication_id": "P-quarantine-27a0985d9d3f",
+      "source_bucket": "quarantine",
+      "source_index": 1,
+      "identity": {
+        "element": "P",
+        "ion": "I",
+        "band": "NIR",
+        "instrument": "crires_plus",
+        "holding": "solar_crires_plus_y_wide_rya1054",
+        "tier": "ALL",
+        "selector": "SET-P_AK26",
+        "route": "SYNTH",
+        "treatment": "ENGINE-A",
+        "line_set": null,
+        "indicator": null
+      },
+      "reference_ids": [
+        "asplund2021",
+        "lodders2025",
+        "andrievsky_korotin2026_p",
+        "scott2015_light",
+        "berzinsh1997_p",
+        "andrievsky_korotin2026_zenodo"
+      ],
+      "model_note": "Cited solar abundance differences from the published model columns, applied additively to our LTE fits; not a new in-transfer 3D calculation. Baseline atmosphere: A_1d_lte"
+    }
+  ],
+  "source_paths": [
+    "data/reference/line_sets/REGISTRY.csv",
+    "data/reference/p_ak26/p_ak26_nlte_solar.csv",
+    "data/reference/solar_nlte_tables.yaml",
+    "data/refs/bibliography.csv"
+  ],
+  "policy": "Sources resolved from the science repo records: line-set registry, the products' own gf sources, and the engine of each treatment."
+}

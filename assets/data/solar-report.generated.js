@@ -1483,9 +1483,9 @@ window.SOLAR_REPORT = {
         "registry": "data/registry/problem_children.csv",
         "instrument": "NSO Kitt Peak solar flux atlas · 3800–6910 Å",
         "bandProductCommit": "74c1750a5856a19152b5e004f3eb7fc1614bcba1",
-        "registryCommit": "34eabffe0c41600cf4710503b04e06bf5aa97ad7",
-        "scienceGit": "4ef52931b6d05d0eb88997112f6c9969a1834d58",
-        "generatedAt": "2026-11-29T16:12:34+00:00"
+        "registryCommit": "d3c87da86d5e7497fb04b443dc40faba3a931050",
+        "scienceGit": "04301d025e76e6b34574a0f046e1ad4b6502f782",
+        "generatedAt": "2026-11-29T18:27:50+00:00"
       },
       "downloadPath": "/assets/data/solar/FeII_perline.csv",
       "statusDetail": "arbiter · generated"
@@ -1553,7 +1553,7 @@ window.SOLAR_REPORT = {
       "name": "Oxygen",
       "status": "Published",
       "tier": "",
-      "method": "Asplund+2021 combination of [O I] 8.973, O I 8.751 (O.json v1.102)",
+      "method": "Asplund+2021 combination of [O I] 8.973, O I 8.751 (O.json v1.103)",
       "asplund": 8.69,
       "measurementNote": "",
       "appendixPath": "/systems/sol/elements/o/",
@@ -1646,18 +1646,19 @@ window.SOLAR_REPORT = {
       "symbol": "P",
       "ion": "I",
       "name": "Phosphorus",
-      "status": "Curation owed",
+      "status": "Published",
       "tier": "",
-      "method": "kittpeak: P I 10581/10596 near-IR multiplet",
+      "method": "Asplund+2021 line set, 6 lines on kpno_solar_atlas: P I NIR 5.459 (P.json v1.20)",
       "asplund": 5.41,
       "measurementNote": "",
+      "appendixPath": "/systems/sol/elements/p/",
       "primaryValue": {
-        "value": 6.61,
-        "sigmaTotal": null,
-        "lineCount": 2.0
+        "value": 5.459,
+        "sigmaTotal": 0.1008,
+        "lineCount": 6
       },
-      "delta": 1.2,
-      "statusDetail": "curation-owed"
+      "delta": 0.049,
+      "statusDetail": "published · reference grade · rya-587 budget"
     },
     {
       "atomicNumber": 16,
@@ -6273,7 +6274,7 @@ window.SOLAR_REPORT = {
     "version": "1.0.0",
     "sourceArtifact": "data/products/solar/Fe_perline.csv",
     "instrument": "Kitt Peak solar atlas + Solar gold v5",
-    "gitCommit": "4ef52931b6d05d0eb88997112f6c9969a1834d58",
+    "gitCommit": "04301d025e76e6b34574a0f046e1ad4b6502f782",
     "productCommit": "7fdb8035823da14662e6ca185160731183b40f05",
     "goldVersion": "Fe_I=v5",
     "generatedAt": "2026-11-17T01:42:35+00:00"
