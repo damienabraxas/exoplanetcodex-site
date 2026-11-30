@@ -1484,8 +1484,8 @@ window.SOLAR_REPORT = {
         "instrument": "NSO Kitt Peak solar flux atlas · 3800–6910 Å",
         "bandProductCommit": "74c1750a5856a19152b5e004f3eb7fc1614bcba1",
         "registryCommit": "d3c87da86d5e7497fb04b443dc40faba3a931050",
-        "scienceGit": "402a3d274bb13f93648f2953e9a5d519aff1c3ba",
-        "generatedAt": "2026-11-30T05:17:58+00:00"
+        "scienceGit": "68dc985cb5f4b37d33f89eb9033eeae4d07adbcb",
+        "generatedAt": "2026-11-30T05:52:04+00:00"
       },
       "downloadPath": "/assets/data/solar/FeII_perline.csv",
       "statusDetail": "arbiter · generated"
@@ -6274,7 +6274,7 @@ window.SOLAR_REPORT = {
     "version": "1.0.0",
     "sourceArtifact": "data/products/solar/Fe_perline.csv",
     "instrument": "Kitt Peak solar atlas + Solar gold v5",
-    "gitCommit": "402a3d274bb13f93648f2953e9a5d519aff1c3ba",
+    "gitCommit": "68dc985cb5f4b37d33f89eb9033eeae4d07adbcb",
     "productCommit": "7fdb8035823da14662e6ca185160731183b40f05",
     "goldVersion": "Fe_I=v5",
     "generatedAt": "2026-11-17T01:42:35+00:00"
