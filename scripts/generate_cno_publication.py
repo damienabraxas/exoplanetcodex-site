@@ -42,6 +42,11 @@ CONTEXT = {
           'line. Three more lines, at 1.008, 1.118 and 1.648 microns, have only calculated oscillator '
           'strengths; they are measured on CRIRES+ and Kitt Peak and shown as a Theoretical Codex set. '
           'They read lower than the reference lines and do not change the headline value. '
+          'One more line, at 1.711 microns, used to carry only a rough guessed oscillator strength. A '
+          'newer calculation (Nahar & Shafique 2025) gives a value four times smaller. With it, the line '
+          'reads about 0.9 dex above the headline on both CRIRES+ H spectra, so either the calculation '
+          'is too low for this line or something unidentified is blended with it. It is shown as its own '
+          'Theoretical Codex set and does not affect the headline. '
           'No model atom for phosphorus is wired into our own non-LTE engines yet, so the non-LTE '
           'values add the corrections Andrievsky & Korotin published for each line. Our LTE values are '
           'about 0.1 dex above the non-LTE ones, and the non-LTE values sit close to Asplund. Two very '
@@ -217,6 +222,7 @@ INDICATOR_NAMES = {
     'SET-P_AGSS21': '{el} · Asplund et al. 2021 lines',
     'SET-P_AK26': '{el} · Andrievsky & Korotin 2026 lines',
     'SET-P_BERZINSH1997': '{el} · Berzinsh et al. 1997 lines (calculated gf)',
+    'SET-P_NAHAR2025': '{el} · 1.711 micron line (Nahar & Shafique 2025 calculated gf)',
 }
 HOLDING_NAMES = {
     'solar_harps_molecfit_corrected': 'HARPS',
