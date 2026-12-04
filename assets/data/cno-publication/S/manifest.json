@@ -1,0 +1,45 @@
+{
+  "generator": "scripts/generate_cno_publication.py",
+  "version": "1.0.0",
+  "source_commit": "f27b4a633665d1b1b9646802ebbb7bfe03c3671f",
+  "source_url": "https://github.com/damienabraxas/exoplanetcodex/blob/f27b4a633665d1b1b9646802ebbb7bfe03c3671f",
+  "generated_at": "2026-12-07T08:14:06-07:00",
+  "timestamp_basis": "source commit timestamp (deterministic build)",
+  "feed_version": "1.108",
+  "feed_updated_at": "2026-12-02T22:47:59Z",
+  "feed_sha256": "2127165ab7e0742905d1e8cbd284e0ec345512203963901273527590ae08f5ff",
+  "source_sha256": {
+    "data/products/solar/S.json": "2127165ab7e0742905d1e8cbd284e0ec345512203963901273527590ae08f5ff",
+    "data/refs/bibliography.csv": "1107bb14049ff89063543ab8a86a3cf3cf4348be2aaebaa47ec0d02af4f48d89",
+    "data/catalog/holdings_manifest_registry.csv": "4498f11d539efa251eb50be8851ca45de2a96b4e0634f293df55d279c23be13d",
+    "data/reference/line_sets/REGISTRY.csv": "bced98ffac8de9b4c691a2d09b3707f9e248329eee73c0fe494f8e14b343befb",
+    "data/reference/gf_error_model.csv": "00fa7a66ab23de8ba17ed42d5e89789b54e8a051afb9f31d511e0d01b3e41743",
+    "data/reference/litscan/S.yaml": "96f065c087586d3aedfc1eba532c091f9ee94c3cb3633d19dd59d4ffd8670368",
+    "data/nlte_grids/S_Amarsi2025_PySME.prov.json": "0ee98e578f3c260baf68d862cc23d401b16f9ba69f319e8ba0cece06c8f1cded",
+    "data/reference/s_amarsi2025/s_amarsi2025_solar_abundances.csv": "c66a9edad8bba00599bdc4c2d5d259855be80c14a8ed37a55365fcf7981ae517",
+    "data/reference/solar_nlte_tables.yaml": "1164f0e90e4428031475f61972bba463c9d910246f467a9de9803314835ed01b"
+  },
+  "generator_sha256": "c066f6dbfe01779929df82a7c3994906804ea00696bd9ab31a541d0eb9e7e3ee",
+  "reference_resolver_sha256": "f07fabf56e81ca4948c03692ebb1feface68ac01c5724a96a80e8c658e80e371",
+  "reference_supplement_sha256": "0001bf4e51cdfa30a8b457f437d83f5320b7c833756b322cefb2a3fb416a6d73",
+  "reference_count": 9,
+  "template_sha256": "7cb6f1d962ceb2614cfca73e6c3b449a783adc30d1b8890e089845f3f9ba840b",
+  "highlight_selectors_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "pdf_generator_sha256": "be948cb041d498234ccead8280b5bdbe2526b4f776540f4e50093b985d9c5a22",
+  "pdf_brand_sha256": "b8b854fc4bde7855b967369d62ac71a06e7580aa581a58c22832e43fe3ebb7f6",
+  "counts": {
+    "products": 76,
+    "quarantine": 9,
+    "archive": 18,
+    "superseded": 0
+  },
+  "visible_products": 76,
+  "dispositions": {
+    "products": 76,
+    "quarantine": 9,
+    "archive": 18
+  },
+  "highlight_selectors": [],
+  "status": "products",
+  "table_renderer_sha256": "23390d60a313b8edad8a906411f1dadee8448dc64acf18e35a49b287c163d349"
+}

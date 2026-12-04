@@ -26,7 +26,7 @@ ROOT = Path(__file__).resolve().parents[1]
 OUT = Path('assets/data/cno-publication')
 AUDIT = 'data/audit/rya1214_cno_products/'
 IDENTITY = ('element', 'ion', 'band', 'instrument', 'holding', 'tier', 'selector', 'route', 'treatment', 'line_set', 'indicator')
-NAMES = dict(C='Carbon', N='Nitrogen', O='Oxygen', Si='Silicon', Al='Aluminium', Mg='Magnesium', Na='Sodium', Ca='Calcium', Ti='Titanium', Cr='Chromium', V='Vanadium', Ni='Nickel', P='Phosphorus')
+NAMES = dict(C='Carbon', N='Nitrogen', O='Oxygen', Si='Silicon', Al='Aluminium', Mg='Magnesium', Na='Sodium', Ca='Calcium', Ti='Titanium', Cr='Chromium', V='Vanadium', Ni='Nickel', P='Phosphorus', S='Sulfur')
 #: Elements measured on molecular indicators too; the rest are atomic-only (RYA-1233).
 CNO = ('C', 'N', 'O')
 #: Reader-facing instrument names. Unknown ids fall through unchanged rather than raising.
@@ -52,6 +52,20 @@ CONTEXT = {
           'about 0.1 dex above the non-LTE ones, and the non-LTE values sit close to Asplund. Two very '
           'weak lines (9790 and 10769 \u00c5) read high on every spectrum, and the two products they '
           'disturb most are held back. Every infrared spectrum used here has been corrected for '
+          'absorption by the Earth\'s atmosphere, and the lines were checked against it one by one.'),
+    'S': ('Sulfur is measured from a few neutral S I lines spread from the blue (469 nm) to the '
+          'near-infrared (1.045 microns). The reference lines are the eight Asplund et al. 2021 used '
+          '(from Scott et al. 2015); the seven lines Amarsi et al. 2025 used are shown as a second set. '
+          'The three lines at 1.045 microns have laboratory oscillator strengths (Zerne et al. 1997); the '
+          'others rely on calculated values. Most of these lines are weak, only a few percent deep, so '
+          'where the continuum is drawn matters as much as the line itself. One of them, at 4695 Å, '
+          'is so weak that a 2 percent ripple in the nearby continuum, seen in two different spectra, '
+          'decides its answer; it is measured and shown but left out of the averages. '
+          'There is no sulfur model atom in our own non-LTE engines yet, so the non-LTE values use the '
+          'departure data and per-line corrections published by Amarsi and colleagues. '
+          'The lines do not all agree: the red lines near 869 nm read highest, and the 1.045 micron '
+          'lines read higher than the visible ones, an offset earlier studies also found (Caffau et al. '
+          '2007). Every infrared spectrum used here has been corrected for '
           'absorption by the Earth\'s atmosphere, and the lines were checked against it one by one.'),
     'Ni': ('Solar nickel is measured from neutral Ni I lines and compared with ionized Ni II. '
            'The optical Ni I products include laboratory oscillator strengths. The infrared '
@@ -223,6 +237,8 @@ INDICATOR_NAMES = {
     'SET-P_AK26': '{el} · Andrievsky & Korotin 2026 lines',
     'SET-P_BERZINSH1997': '{el} · Berzinsh et al. 1997 lines (calculated gf)',
     'SET-P_NAHAR2025': '{el} · 1.711 micron line (Nahar & Shafique 2025 calculated gf)',
+    'SET-S_AGSS21': '{el} · Asplund et al. 2021 lines',
+    'SET-S_AMARSI2025': '{el} · Amarsi et al. 2025 lines',
 }
 HOLDING_NAMES = {
     'solar_harps_molecfit_corrected': 'HARPS',
