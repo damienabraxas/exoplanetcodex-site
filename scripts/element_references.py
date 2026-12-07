@@ -32,7 +32,10 @@ ENGINE_A_GRID = 'amarsi2020_galah'
 ENGINE_A_GRIDS = {'Ti': ('mallinson2024', 'Ti_Mallinson2024_PySME.csv',
                          'Ti_Mallinson2024_PySME.csv.prov.json'),
                   'Cr': ('bergemann_cescutti2010', 'Cr_Bergemann2010_MPIA.csv',
-                         'Cr_Bergemann2010_MPIA.prov.json')}
+                         'Cr_Bergemann2010_MPIA.prov.json'),
+                  # RYA-724 / RYA-402: S runs on the Amarsi et al. 2025 departure grid (Zenodo 17064337).
+                  'S': ('amarsi2025_s', 'S_Amarsi2025_PySME.csv',
+                        'S_Amarsi2025_PySME.prov.json')}
 
 
 def reconcile_atomic(science, element, feed, audit):
@@ -105,8 +108,22 @@ def reconcile_atomic(science, element, feed, audit):
         u = json.loads(u) if isinstance(u, str) else (u or {})
         td = next((c for c in u.get('components', []) if c.get('name') == 'transition_data'), {})
         gf = []
-        for s in (td.get('evidence') or {}).get('line_sources', []):
+        _ev = td.get('evidence') or {}
+        _ids = list(_ev.get('indicator_ids') or [])
+        for _i, s in enumerate(_ev.get('line_sources', [])):
             key = by_doi.get(str(s).strip().lower())
+            # RYA-724: S I rows that canonical_gf tags only 'VALD3', resolved line by line from
+            # VALD's own reference codes (vald_solar_ir_9500_17000_hfson_raw.txt, vald_solar_raw.txt):
+            # 10456.79 and 10459.46 are ZCBS = Zerne, Caiyan, Berzinsh & Svanberg 1997 (laser
+            # lifetimes; their per-line sigma is the one the budget carries); 6757.15 is BQZ =
+            # Biemont, Quinet & Zeippen 1993 (calculated). Keyed on the physical line id because
+            # the two VALD3 rows in one pool have different sources.
+            _pid = _ids[_i] if _i < len(_ids) else None
+            if key is None and str(s).strip() == 'BQZ' and element == 'S':
+                key = 'biemont1993_s'
+            if key is None and str(s).strip() == 'VALD3' and element == 'S':
+                key = {'pk_7b0abe0fe5d8': 'zerne1997', 'pk_ff7d9c6c7c2f': 'zerne1997',
+                       'pk_3799d9e34017': 'biemont1993_s'}.get(_pid)
             if key is None:
                 hit = [k for d, k in by_doi.items() if d and d in str(s).lower()]
                 key = hit[0] if hit else None
@@ -163,7 +180,8 @@ def reconcile_atomic(science, element, feed, audit):
             if key is None and str(s).strip().startswith('Huber & Sandeman 1980') and element == 'Ni':
                 key = 'huber1980_ni1'
             # The GES v5 report maps K07 to Kurucz's calculated oscillator strengths.
-            if key is None and str(s).strip() in ('K07', 'K08'):
+            # K04 (VALD code, Kurucz 2004 release) is the same calculated source (RYA-724, S I).
+            if key is None and str(s).strip() in ('K04', 'K07', 'K08'):
                 key = 'kurucz_online'
             if key is None and str(s).strip() == '2003ApJ...' and element == 'Ni' and sel == 'SET-NI_AGSS21':
                 bind(subject, LAYER_ORDER[1], [ref(set_key['NI_AGSS21'])],
@@ -220,8 +238,8 @@ def reconcile_atomic(science, element, feed, audit):
                 element, (ENGINE_A_GRID, f'{element}_Amarsi2020_PySME.csv',
                           f'{element}_Amarsi2020_PySME.prov.json'))
             keys.append(ref(grid_key))
-            grid_name = ('Mallinson et al. 2024' if grid_key == 'mallinson2024'
-                         else 'Amarsi 2020 GALAH')
+            grid_name = {'mallinson2024': 'Mallinson et al. 2024',
+                         'amarsi2025_s': 'Amarsi et al. 2025'}.get(grid_key, 'Amarsi 2020 GALAH')
             note = ('Feed treatment: 1D NLTE, per-line correction from the ' + grid_name +
                     ' departure grid via PySME (data/nlte_grids/' + grid_csv + ').')
             paths.add(f'data/nlte_grids/{grid_prov}')
