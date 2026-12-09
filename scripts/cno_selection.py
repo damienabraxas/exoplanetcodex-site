@@ -362,12 +362,14 @@ def asplund_headline(products, element):
 # them by 1/sigma^2. The spectrum is the one that covers the most of the set, then the
 # tightest. Splitting the set across spectra would average holdings as if independent.
 LINE_SET_SELECTORS = {'Si': 'SET-SI_AGSS21', 'Al': 'SET-AL_AGSS21', 'Na': 'SET-NA_AGSS21',
-                      'P': 'SET-P_AGSS21', 'S': 'SET-S_AGSS21'}
+                      'P': 'SET-P_AGSS21', 'S': 'SET-S_AGSS21',
+                      'Li': 'SET-LI_AGSS21'}
 LINE_SET_SOURCE = {'Si': 'Amarsi & Asplund 2017: nine Si I and one Si II line',
                    'Al': 'Nordlander & Lind 2017: the Al I lines of their Table A.1',
                    'Na': 'the five Na I lines of their Table A.1',
                    'P': 'Scott et al. 2015: eight P I lines',
-                   'S': 'Scott et al. 2015: eight S I lines'}
+                   'S': 'Scott et al. 2015: eight S I lines',
+                   'Li': 'Wang et al. 2021: the Li I 6707 doublet'}
 
 
 def asplund_line_set(products, element):
@@ -396,7 +398,8 @@ def asplund_line_set(products, element):
     _, a, s, n, rep = best
     return {'element': element, 'A': a, 'sigma': s, 'n_lines': n, 'kind': 'line_set',
             'rule': (f'the Asplund et al. 2021 line set ({LINE_SET_SOURCE[element]}), '
-                     f'{n} lines measured on one spectrum, each part weighted by its uncertainty'),
+                     + (f'{n} lines measured on one spectrum, each part weighted by its uncertainty'
+                        if n != 1 else 'one line measured on one spectrum')),
             'families': [{'family': f'{element} {str(p.get("ion") or "I").strip()}',
                           'A': float(p['A']), 'sigma': float(total_sigma(p)), 'product': p}
                          for p in rep],
