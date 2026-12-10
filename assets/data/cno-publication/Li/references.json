@@ -91,6 +91,24 @@
       "roles": [
         "Feed treatment: 1D-LTE synthesis (Turbospectrum); no NLTE/3D correction claimed."
       ]
+    },
+    {
+      "id": "amarsi2020_galah",
+      "citation": "Amarsi, A. M.; Lind, K.; Osorio, Y.; Nordlander, T.; Bergemann, M.; et al. (2020). The GALAH Survey: non-LTE departure coefficients for large spectroscopic surveys. A&A 642, A62",
+      "doi": "10.1051/0004-6361/202038650",
+      "url": "https://www.aanda.org/articles/aa/abs/2020/10/aa38650-20/aa38650-20.html",
+      "evidence": [
+        {
+          "path": "data/refs/bibliography.csv",
+          "record": "amarsi2020_galah"
+        }
+      ],
+      "layers": [
+        "Model and grid sources"
+      ],
+      "roles": [
+        "Feed treatment: 1D NLTE, per-line correction from the Amarsi 2020 GALAH departure grid via PySME (data/nlte_grids/Li_Amarsi2020_PySME.csv)."
+      ]
     }
   ],
   "bindings": [
@@ -174,52 +192,7 @@
       ]
     },
     {
-      "subject": "Li-products-ed1d46086482",
-      "layer": "Atomic data and gf authorities",
-      "reference_ids": [
-        "nist_asd"
-      ],
-      "claim": "Li I oscillator strengths of this pool, as the product's own uncertainty budget records them (with their lineage).",
-      "evidence": [
-        "data/products/solar/Li.json"
-      ]
-    },
-    {
-      "subject": "Li-products-ed1d46086482",
-      "layer": "Model and grid sources",
-      "reference_ids": [
-        "gerber2023"
-      ],
-      "claim": "Feed treatment: 1D-LTE synthesis (Turbospectrum); no NLTE/3D correction claimed.",
-      "evidence": [
-        "pipeline/band_products.py"
-      ]
-    },
-    {
-      "subject": "Li-products-76270174796e",
-      "layer": "Atomic data and gf authorities",
-      "reference_ids": [
-        "nist_asd"
-      ],
-      "claim": "Li I oscillator strengths of this pool, as the product's own uncertainty budget records them (with their lineage).",
-      "evidence": [
-        "data/products/solar/Li.json"
-      ]
-    },
-    {
-      "subject": "Li-products-76270174796e",
-      "layer": "Model and grid sources",
-      "reference_ids": [
-        "wang2021_li"
-      ],
-      "claim": "Cited solar abundance differences from the published model columns, applied additively to our LTE fits; not a new in-transfer 3D calculation. Baseline atmosphere: A_1d_lte",
-      "evidence": [
-        "data/reference/solar_nlte_tables.yaml",
-        "data/reference/li_wang2021/li_wang2021_solar.csv"
-      ]
-    },
-    {
-      "subject": "Li-products-e9c251a1f3aa",
+      "subject": "Li-products-da007ddf2653",
       "layer": "Solar abundance and indicator analyses",
       "reference_ids": [
         "wang2021_li"
@@ -230,7 +203,7 @@
       ]
     },
     {
-      "subject": "Li-products-e9c251a1f3aa",
+      "subject": "Li-products-da007ddf2653",
       "layer": "Atomic data and gf authorities",
       "reference_ids": [
         "nist_asd"
@@ -241,7 +214,29 @@
       ]
     },
     {
-      "subject": "Li-products-e9c251a1f3aa",
+      "subject": "Li-products-da007ddf2653",
+      "layer": "Model and grid sources",
+      "reference_ids": [
+        "amarsi2020_galah"
+      ],
+      "claim": "Feed treatment: 1D NLTE, per-line correction from the Amarsi 2020 GALAH departure grid via PySME (data/nlte_grids/Li_Amarsi2020_PySME.csv).",
+      "evidence": [
+        "data/nlte_grids/Li_Amarsi2020_PySME.prov.json"
+      ]
+    },
+    {
+      "subject": "Li-products-8f95e5e5e699",
+      "layer": "Atomic data and gf authorities",
+      "reference_ids": [
+        "nist_asd"
+      ],
+      "claim": "Li I oscillator strengths of this pool, as the product's own uncertainty budget records them (with their lineage).",
+      "evidence": [
+        "data/products/solar/Li.json"
+      ]
+    },
+    {
+      "subject": "Li-products-8f95e5e5e699",
       "layer": "Model and grid sources",
       "reference_ids": [
         "gerber2023"
@@ -252,7 +247,52 @@
       ]
     },
     {
-      "subject": "Li-products-24e3ab5984fc",
+      "subject": "Li-products-6c1201e842a5",
+      "layer": "Atomic data and gf authorities",
+      "reference_ids": [
+        "nist_asd"
+      ],
+      "claim": "Li I oscillator strengths of this pool, as the product's own uncertainty budget records them (with their lineage).",
+      "evidence": [
+        "data/products/solar/Li.json"
+      ]
+    },
+    {
+      "subject": "Li-products-6c1201e842a5",
+      "layer": "Model and grid sources",
+      "reference_ids": [
+        "wang2021_li"
+      ],
+      "claim": "Cited solar abundance differences from the published model columns, applied additively to our LTE fits; not a new in-transfer 3D calculation. Baseline atmosphere: A_1d_lte",
+      "evidence": [
+        "data/reference/solar_nlte_tables.yaml",
+        "data/reference/li_wang2021/li_wang2021_solar.csv"
+      ]
+    },
+    {
+      "subject": "Li-products-8cf0c09fc25e",
+      "layer": "Atomic data and gf authorities",
+      "reference_ids": [
+        "nist_asd"
+      ],
+      "claim": "Li I oscillator strengths of this pool, as the product's own uncertainty budget records them (with their lineage).",
+      "evidence": [
+        "data/products/solar/Li.json"
+      ]
+    },
+    {
+      "subject": "Li-products-8cf0c09fc25e",
+      "layer": "Model and grid sources",
+      "reference_ids": [
+        "amarsi2020_galah"
+      ],
+      "claim": "Feed treatment: 1D NLTE, per-line correction from the Amarsi 2020 GALAH departure grid via PySME (data/nlte_grids/Li_Amarsi2020_PySME.csv).",
+      "evidence": [
+        "data/nlte_grids/Li_Amarsi2020_PySME.prov.json"
+      ]
+    },
+    {
+      "subject": "Li-products-e82819a61a81",
       "layer": "Solar abundance and indicator analyses",
       "reference_ids": [
         "wang2021_li"
@@ -263,7 +303,7 @@
       ]
     },
     {
-      "subject": "Li-products-24e3ab5984fc",
+      "subject": "Li-products-e82819a61a81",
       "layer": "Atomic data and gf authorities",
       "reference_ids": [
         "nist_asd"
@@ -274,30 +314,7 @@
       ]
     },
     {
-      "subject": "Li-products-24e3ab5984fc",
-      "layer": "Model and grid sources",
-      "reference_ids": [
-        "wang2021_li"
-      ],
-      "claim": "Cited solar abundance differences from the published model columns, applied additively to our LTE fits; not a new in-transfer 3D calculation. Baseline atmosphere: A_1d_lte",
-      "evidence": [
-        "data/reference/solar_nlte_tables.yaml",
-        "data/reference/li_wang2021/li_wang2021_solar.csv"
-      ]
-    },
-    {
-      "subject": "Li-products-17c0d522feec",
-      "layer": "Atomic data and gf authorities",
-      "reference_ids": [
-        "nist_asd"
-      ],
-      "claim": "Li I oscillator strengths of this pool, as the product's own uncertainty budget records them (with their lineage).",
-      "evidence": [
-        "data/products/solar/Li.json"
-      ]
-    },
-    {
-      "subject": "Li-products-17c0d522feec",
+      "subject": "Li-products-e82819a61a81",
       "layer": "Model and grid sources",
       "reference_ids": [
         "gerber2023"
@@ -308,30 +325,7 @@
       ]
     },
     {
-      "subject": "Li-products-6d55ad974ea1",
-      "layer": "Atomic data and gf authorities",
-      "reference_ids": [
-        "nist_asd"
-      ],
-      "claim": "Li I oscillator strengths of this pool, as the product's own uncertainty budget records them (with their lineage).",
-      "evidence": [
-        "data/products/solar/Li.json"
-      ]
-    },
-    {
-      "subject": "Li-products-6d55ad974ea1",
-      "layer": "Model and grid sources",
-      "reference_ids": [
-        "wang2021_li"
-      ],
-      "claim": "Cited solar abundance differences from the published model columns, applied additively to our LTE fits; not a new in-transfer 3D calculation. Baseline atmosphere: A_1d_lte",
-      "evidence": [
-        "data/reference/solar_nlte_tables.yaml",
-        "data/reference/li_wang2021/li_wang2021_solar.csv"
-      ]
-    },
-    {
-      "subject": "Li-products-869a3dbc41ec",
+      "subject": "Li-products-829332f2db59",
       "layer": "Solar abundance and indicator analyses",
       "reference_ids": [
         "wang2021_li"
@@ -342,7 +336,7 @@
       ]
     },
     {
-      "subject": "Li-products-869a3dbc41ec",
+      "subject": "Li-products-829332f2db59",
       "layer": "Atomic data and gf authorities",
       "reference_ids": [
         "nist_asd"
@@ -353,18 +347,19 @@
       ]
     },
     {
-      "subject": "Li-products-869a3dbc41ec",
+      "subject": "Li-products-829332f2db59",
       "layer": "Model and grid sources",
       "reference_ids": [
-        "gerber2023"
+        "wang2021_li"
       ],
-      "claim": "Feed treatment: 1D-LTE synthesis (Turbospectrum); no NLTE/3D correction claimed.",
+      "claim": "Cited solar abundance differences from the published model columns, applied additively to our LTE fits; not a new in-transfer 3D calculation. Baseline atmosphere: A_1d_lte",
       "evidence": [
-        "pipeline/band_products.py"
+        "data/reference/solar_nlte_tables.yaml",
+        "data/reference/li_wang2021/li_wang2021_solar.csv"
       ]
     },
     {
-      "subject": "Li-products-dcf7fd8af28f",
+      "subject": "Li-products-b84c8dea0a04",
       "layer": "Solar abundance and indicator analyses",
       "reference_ids": [
         "wang2021_li"
@@ -375,7 +370,7 @@
       ]
     },
     {
-      "subject": "Li-products-dcf7fd8af28f",
+      "subject": "Li-products-b84c8dea0a04",
       "layer": "Atomic data and gf authorities",
       "reference_ids": [
         "nist_asd"
@@ -386,19 +381,18 @@
       ]
     },
     {
-      "subject": "Li-products-dcf7fd8af28f",
+      "subject": "Li-products-b84c8dea0a04",
       "layer": "Model and grid sources",
       "reference_ids": [
-        "wang2021_li"
+        "amarsi2020_galah"
       ],
-      "claim": "Cited solar abundance differences from the published model columns, applied additively to our LTE fits; not a new in-transfer 3D calculation. Baseline atmosphere: A_1d_lte",
+      "claim": "Feed treatment: 1D NLTE, per-line correction from the Amarsi 2020 GALAH departure grid via PySME (data/nlte_grids/Li_Amarsi2020_PySME.csv).",
       "evidence": [
-        "data/reference/solar_nlte_tables.yaml",
-        "data/reference/li_wang2021/li_wang2021_solar.csv"
+        "data/nlte_grids/Li_Amarsi2020_PySME.prov.json"
       ]
     },
     {
-      "subject": "Li-products-5fa1a58f94e2",
+      "subject": "Li-products-d3614ccbcdf0",
       "layer": "Atomic data and gf authorities",
       "reference_ids": [
         "nist_asd"
@@ -409,7 +403,7 @@
       ]
     },
     {
-      "subject": "Li-products-5fa1a58f94e2",
+      "subject": "Li-products-d3614ccbcdf0",
       "layer": "Model and grid sources",
       "reference_ids": [
         "gerber2023"
@@ -420,7 +414,7 @@
       ]
     },
     {
-      "subject": "Li-products-4a63d088fb4e",
+      "subject": "Li-products-57f14a5080e7",
       "layer": "Atomic data and gf authorities",
       "reference_ids": [
         "nist_asd"
@@ -431,7 +425,7 @@
       ]
     },
     {
-      "subject": "Li-products-4a63d088fb4e",
+      "subject": "Li-products-57f14a5080e7",
       "layer": "Model and grid sources",
       "reference_ids": [
         "wang2021_li"
@@ -440,6 +434,195 @@
       "evidence": [
         "data/reference/solar_nlte_tables.yaml",
         "data/reference/li_wang2021/li_wang2021_solar.csv"
+      ]
+    },
+    {
+      "subject": "Li-products-2dcc560509ea",
+      "layer": "Atomic data and gf authorities",
+      "reference_ids": [
+        "nist_asd"
+      ],
+      "claim": "Li I oscillator strengths of this pool, as the product's own uncertainty budget records them (with their lineage).",
+      "evidence": [
+        "data/products/solar/Li.json"
+      ]
+    },
+    {
+      "subject": "Li-products-2dcc560509ea",
+      "layer": "Model and grid sources",
+      "reference_ids": [
+        "amarsi2020_galah"
+      ],
+      "claim": "Feed treatment: 1D NLTE, per-line correction from the Amarsi 2020 GALAH departure grid via PySME (data/nlte_grids/Li_Amarsi2020_PySME.csv).",
+      "evidence": [
+        "data/nlte_grids/Li_Amarsi2020_PySME.prov.json"
+      ]
+    },
+    {
+      "subject": "Li-products-829260bfbdf2",
+      "layer": "Solar abundance and indicator analyses",
+      "reference_ids": [
+        "wang2021_li"
+      ],
+      "claim": "Published line set LI_AGSS21 (the line selection).",
+      "evidence": [
+        "data/reference/line_sets/REGISTRY.csv"
+      ]
+    },
+    {
+      "subject": "Li-products-829260bfbdf2",
+      "layer": "Atomic data and gf authorities",
+      "reference_ids": [
+        "nist_asd"
+      ],
+      "claim": "Li I oscillator strengths of this pool, as the product's own uncertainty budget records them (with their lineage).",
+      "evidence": [
+        "data/products/solar/Li.json"
+      ]
+    },
+    {
+      "subject": "Li-products-829260bfbdf2",
+      "layer": "Model and grid sources",
+      "reference_ids": [
+        "gerber2023"
+      ],
+      "claim": "Feed treatment: 1D-LTE synthesis (Turbospectrum); no NLTE/3D correction claimed.",
+      "evidence": [
+        "pipeline/band_products.py"
+      ]
+    },
+    {
+      "subject": "Li-products-f90dc612109d",
+      "layer": "Solar abundance and indicator analyses",
+      "reference_ids": [
+        "wang2021_li"
+      ],
+      "claim": "Published line set LI_AGSS21 (the line selection).",
+      "evidence": [
+        "data/reference/line_sets/REGISTRY.csv"
+      ]
+    },
+    {
+      "subject": "Li-products-f90dc612109d",
+      "layer": "Atomic data and gf authorities",
+      "reference_ids": [
+        "nist_asd"
+      ],
+      "claim": "Li I oscillator strengths of this pool, as the product's own uncertainty budget records them (with their lineage).",
+      "evidence": [
+        "data/products/solar/Li.json"
+      ]
+    },
+    {
+      "subject": "Li-products-f90dc612109d",
+      "layer": "Model and grid sources",
+      "reference_ids": [
+        "wang2021_li"
+      ],
+      "claim": "Cited solar abundance differences from the published model columns, applied additively to our LTE fits; not a new in-transfer 3D calculation. Baseline atmosphere: A_1d_lte",
+      "evidence": [
+        "data/reference/solar_nlte_tables.yaml",
+        "data/reference/li_wang2021/li_wang2021_solar.csv"
+      ]
+    },
+    {
+      "subject": "Li-products-68c5c5933048",
+      "layer": "Solar abundance and indicator analyses",
+      "reference_ids": [
+        "wang2021_li"
+      ],
+      "claim": "Published line set LI_AGSS21 (the line selection).",
+      "evidence": [
+        "data/reference/line_sets/REGISTRY.csv"
+      ]
+    },
+    {
+      "subject": "Li-products-68c5c5933048",
+      "layer": "Atomic data and gf authorities",
+      "reference_ids": [
+        "nist_asd"
+      ],
+      "claim": "Li I oscillator strengths of this pool, as the product's own uncertainty budget records them (with their lineage).",
+      "evidence": [
+        "data/products/solar/Li.json"
+      ]
+    },
+    {
+      "subject": "Li-products-68c5c5933048",
+      "layer": "Model and grid sources",
+      "reference_ids": [
+        "amarsi2020_galah"
+      ],
+      "claim": "Feed treatment: 1D NLTE, per-line correction from the Amarsi 2020 GALAH departure grid via PySME (data/nlte_grids/Li_Amarsi2020_PySME.csv).",
+      "evidence": [
+        "data/nlte_grids/Li_Amarsi2020_PySME.prov.json"
+      ]
+    },
+    {
+      "subject": "Li-products-8d91e9a23ce6",
+      "layer": "Atomic data and gf authorities",
+      "reference_ids": [
+        "nist_asd"
+      ],
+      "claim": "Li I oscillator strengths of this pool, as the product's own uncertainty budget records them (with their lineage).",
+      "evidence": [
+        "data/products/solar/Li.json"
+      ]
+    },
+    {
+      "subject": "Li-products-8d91e9a23ce6",
+      "layer": "Model and grid sources",
+      "reference_ids": [
+        "gerber2023"
+      ],
+      "claim": "Feed treatment: 1D-LTE synthesis (Turbospectrum); no NLTE/3D correction claimed.",
+      "evidence": [
+        "pipeline/band_products.py"
+      ]
+    },
+    {
+      "subject": "Li-products-0807902637ab",
+      "layer": "Atomic data and gf authorities",
+      "reference_ids": [
+        "nist_asd"
+      ],
+      "claim": "Li I oscillator strengths of this pool, as the product's own uncertainty budget records them (with their lineage).",
+      "evidence": [
+        "data/products/solar/Li.json"
+      ]
+    },
+    {
+      "subject": "Li-products-0807902637ab",
+      "layer": "Model and grid sources",
+      "reference_ids": [
+        "wang2021_li"
+      ],
+      "claim": "Cited solar abundance differences from the published model columns, applied additively to our LTE fits; not a new in-transfer 3D calculation. Baseline atmosphere: A_1d_lte",
+      "evidence": [
+        "data/reference/solar_nlte_tables.yaml",
+        "data/reference/li_wang2021/li_wang2021_solar.csv"
+      ]
+    },
+    {
+      "subject": "Li-products-153ce191f5ae",
+      "layer": "Atomic data and gf authorities",
+      "reference_ids": [
+        "nist_asd"
+      ],
+      "claim": "Li I oscillator strengths of this pool, as the product's own uncertainty budget records them (with their lineage).",
+      "evidence": [
+        "data/products/solar/Li.json"
+      ]
+    },
+    {
+      "subject": "Li-products-153ce191f5ae",
+      "layer": "Model and grid sources",
+      "reference_ids": [
+        "amarsi2020_galah"
+      ],
+      "claim": "Feed treatment: 1D NLTE, per-line correction from the Amarsi 2020 GALAH departure grid via PySME (data/nlte_grids/Li_Amarsi2020_PySME.csv).",
+      "evidence": [
+        "data/nlte_grids/Li_Amarsi2020_PySME.prov.json"
       ]
     }
   ],
@@ -496,7 +679,7 @@
       "model_note": "Cited solar abundance differences from the published model columns, applied additively to our LTE fits; not a new in-transfer 3D calculation. Baseline atmosphere: A_1d_lte"
     },
     {
-      "publication_id": "Li-products-ed1d46086482",
+      "publication_id": "Li-products-da007ddf2653",
       "source_bucket": "products",
       "source_index": 2,
       "identity": {
@@ -505,23 +688,24 @@
         "band": "VIS",
         "instrument": "harps",
         "holding": "solar_harps_molecfit_corrected",
-        "tier": "GRADED",
-        "selector": "GRADED",
+        "tier": "ALL",
+        "selector": "SET-LI_AGSS21",
         "route": "SYNTH",
-        "treatment": "1D-LTE",
+        "treatment": "ENGINE-A",
         "line_set": null,
         "indicator": null
       },
       "reference_ids": [
         "asplund2021",
         "lodders2025",
+        "wang2021_li",
         "nist_asd",
-        "gerber2023"
+        "amarsi2020_galah"
       ],
-      "model_note": "Feed treatment: 1D-LTE synthesis (Turbospectrum); no NLTE/3D correction claimed."
+      "model_note": "Feed treatment: 1D NLTE, per-line correction from the Amarsi 2020 GALAH departure grid via PySME (data/nlte_grids/Li_Amarsi2020_PySME.csv)."
     },
     {
-      "publication_id": "Li-products-76270174796e",
+      "publication_id": "Li-products-8f95e5e5e699",
       "source_bucket": "products",
       "source_index": 3,
       "identity": {
@@ -533,6 +717,31 @@
         "tier": "GRADED",
         "selector": "GRADED",
         "route": "SYNTH",
+        "treatment": "1D-LTE",
+        "line_set": null,
+        "indicator": null
+      },
+      "reference_ids": [
+        "asplund2021",
+        "lodders2025",
+        "nist_asd",
+        "gerber2023"
+      ],
+      "model_note": "Feed treatment: 1D-LTE synthesis (Turbospectrum); no NLTE/3D correction claimed."
+    },
+    {
+      "publication_id": "Li-products-6c1201e842a5",
+      "source_bucket": "products",
+      "source_index": 4,
+      "identity": {
+        "element": "Li",
+        "ion": "I",
+        "band": "VIS",
+        "instrument": "harps",
+        "holding": "solar_harps_molecfit_corrected",
+        "tier": "GRADED",
+        "selector": "GRADED",
+        "route": "SYNTH",
         "treatment": "ENGINE-A-3DNLTE",
         "line_set": null,
         "indicator": null
@@ -546,58 +755,32 @@
       "model_note": "Cited solar abundance differences from the published model columns, applied additively to our LTE fits; not a new in-transfer 3D calculation. Baseline atmosphere: A_1d_lte"
     },
     {
-      "publication_id": "Li-products-e9c251a1f3aa",
-      "source_bucket": "products",
-      "source_index": 4,
-      "identity": {
-        "element": "Li",
-        "ion": "I",
-        "band": "VIS",
-        "instrument": "kpno_solar_atlas",
-        "holding": "solar_kpno_kurucz2005_corrected",
-        "tier": "ALL",
-        "selector": "SET-LI_AGSS21",
-        "route": "SYNTH",
-        "treatment": "1D-LTE",
-        "line_set": null,
-        "indicator": null
-      },
-      "reference_ids": [
-        "asplund2021",
-        "lodders2025",
-        "wang2021_li",
-        "nist_asd",
-        "gerber2023"
-      ],
-      "model_note": "Feed treatment: 1D-LTE synthesis (Turbospectrum); no NLTE/3D correction claimed."
-    },
-    {
-      "publication_id": "Li-products-24e3ab5984fc",
+      "publication_id": "Li-products-8cf0c09fc25e",
       "source_bucket": "products",
       "source_index": 5,
       "identity": {
         "element": "Li",
         "ion": "I",
         "band": "VIS",
-        "instrument": "kpno_solar_atlas",
-        "holding": "solar_kpno_kurucz2005_corrected",
-        "tier": "ALL",
-        "selector": "SET-LI_AGSS21",
+        "instrument": "harps",
+        "holding": "solar_harps_molecfit_corrected",
+        "tier": "GRADED",
+        "selector": "GRADED",
         "route": "SYNTH",
-        "treatment": "ENGINE-A-3DNLTE",
+        "treatment": "ENGINE-A",
         "line_set": null,
         "indicator": null
       },
       "reference_ids": [
         "asplund2021",
         "lodders2025",
-        "wang2021_li",
-        "nist_asd"
+        "nist_asd",
+        "amarsi2020_galah"
       ],
-      "model_note": "Cited solar abundance differences from the published model columns, applied additively to our LTE fits; not a new in-transfer 3D calculation. Baseline atmosphere: A_1d_lte"
+      "model_note": "Feed treatment: 1D NLTE, per-line correction from the Amarsi 2020 GALAH departure grid via PySME (data/nlte_grids/Li_Amarsi2020_PySME.csv)."
     },
     {
-      "publication_id": "Li-products-17c0d522feec",
+      "publication_id": "Li-products-e82819a61a81",
       "source_bucket": "products",
       "source_index": 6,
       "identity": {
@@ -606,6 +789,83 @@
         "band": "VIS",
         "instrument": "kpno_solar_atlas",
         "holding": "solar_kpno_kurucz2005_corrected",
+        "tier": "ALL",
+        "selector": "SET-LI_AGSS21",
+        "route": "SYNTH",
+        "treatment": "1D-LTE",
+        "line_set": null,
+        "indicator": null
+      },
+      "reference_ids": [
+        "asplund2021",
+        "lodders2025",
+        "wang2021_li",
+        "nist_asd",
+        "gerber2023"
+      ],
+      "model_note": "Feed treatment: 1D-LTE synthesis (Turbospectrum); no NLTE/3D correction claimed."
+    },
+    {
+      "publication_id": "Li-products-829332f2db59",
+      "source_bucket": "products",
+      "source_index": 7,
+      "identity": {
+        "element": "Li",
+        "ion": "I",
+        "band": "VIS",
+        "instrument": "kpno_solar_atlas",
+        "holding": "solar_kpno_kurucz2005_corrected",
+        "tier": "ALL",
+        "selector": "SET-LI_AGSS21",
+        "route": "SYNTH",
+        "treatment": "ENGINE-A-3DNLTE",
+        "line_set": null,
+        "indicator": null
+      },
+      "reference_ids": [
+        "asplund2021",
+        "lodders2025",
+        "wang2021_li",
+        "nist_asd"
+      ],
+      "model_note": "Cited solar abundance differences from the published model columns, applied additively to our LTE fits; not a new in-transfer 3D calculation. Baseline atmosphere: A_1d_lte"
+    },
+    {
+      "publication_id": "Li-products-b84c8dea0a04",
+      "source_bucket": "products",
+      "source_index": 8,
+      "identity": {
+        "element": "Li",
+        "ion": "I",
+        "band": "VIS",
+        "instrument": "kpno_solar_atlas",
+        "holding": "solar_kpno_kurucz2005_corrected",
+        "tier": "ALL",
+        "selector": "SET-LI_AGSS21",
+        "route": "SYNTH",
+        "treatment": "ENGINE-A",
+        "line_set": null,
+        "indicator": null
+      },
+      "reference_ids": [
+        "asplund2021",
+        "lodders2025",
+        "wang2021_li",
+        "nist_asd",
+        "amarsi2020_galah"
+      ],
+      "model_note": "Feed treatment: 1D NLTE, per-line correction from the Amarsi 2020 GALAH departure grid via PySME (data/nlte_grids/Li_Amarsi2020_PySME.csv)."
+    },
+    {
+      "publication_id": "Li-products-d3614ccbcdf0",
+      "source_bucket": "products",
+      "source_index": 9,
+      "identity": {
+        "element": "Li",
+        "ion": "I",
+        "band": "VIS",
+        "instrument": "kpno_solar_atlas",
+        "holding": "solar_kpno_kurucz2005_corrected",
         "tier": "GRADED",
         "selector": "GRADED",
         "route": "SYNTH",
@@ -622,9 +882,9 @@
       "model_note": "Feed treatment: 1D-LTE synthesis (Turbospectrum); no NLTE/3D correction claimed."
     },
     {
-      "publication_id": "Li-products-6d55ad974ea1",
+      "publication_id": "Li-products-57f14a5080e7",
       "source_bucket": "products",
-      "source_index": 7,
+      "source_index": 10,
       "identity": {
         "element": "Li",
         "ion": "I",
@@ -647,9 +907,34 @@
       "model_note": "Cited solar abundance differences from the published model columns, applied additively to our LTE fits; not a new in-transfer 3D calculation. Baseline atmosphere: A_1d_lte"
     },
     {
-      "publication_id": "Li-products-869a3dbc41ec",
+      "publication_id": "Li-products-2dcc560509ea",
       "source_bucket": "products",
-      "source_index": 8,
+      "source_index": 11,
+      "identity": {
+        "element": "Li",
+        "ion": "I",
+        "band": "VIS",
+        "instrument": "kpno_solar_atlas",
+        "holding": "solar_kpno_kurucz2005_corrected",
+        "tier": "GRADED",
+        "selector": "GRADED",
+        "route": "SYNTH",
+        "treatment": "ENGINE-A",
+        "line_set": null,
+        "indicator": null
+      },
+      "reference_ids": [
+        "asplund2021",
+        "lodders2025",
+        "nist_asd",
+        "amarsi2020_galah"
+      ],
+      "model_note": "Feed treatment: 1D NLTE, per-line correction from the Amarsi 2020 GALAH departure grid via PySME (data/nlte_grids/Li_Amarsi2020_PySME.csv)."
+    },
+    {
+      "publication_id": "Li-products-829260bfbdf2",
+      "source_bucket": "products",
+      "source_index": 12,
       "identity": {
         "element": "Li",
         "ion": "I",
@@ -673,9 +958,9 @@
       "model_note": "Feed treatment: 1D-LTE synthesis (Turbospectrum); no NLTE/3D correction claimed."
     },
     {
-      "publication_id": "Li-products-dcf7fd8af28f",
+      "publication_id": "Li-products-f90dc612109d",
       "source_bucket": "products",
-      "source_index": 9,
+      "source_index": 13,
       "identity": {
         "element": "Li",
         "ion": "I",
@@ -698,9 +983,35 @@
       "model_note": "Cited solar abundance differences from the published model columns, applied additively to our LTE fits; not a new in-transfer 3D calculation. Baseline atmosphere: A_1d_lte"
     },
     {
-      "publication_id": "Li-products-5fa1a58f94e2",
+      "publication_id": "Li-products-68c5c5933048",
       "source_bucket": "products",
-      "source_index": 10,
+      "source_index": 14,
+      "identity": {
+        "element": "Li",
+        "ion": "I",
+        "band": "VIS",
+        "instrument": "kpno_solar_atlas",
+        "holding": "solar_kpno_molecfit_corrected",
+        "tier": "ALL",
+        "selector": "SET-LI_AGSS21",
+        "route": "SYNTH",
+        "treatment": "ENGINE-A",
+        "line_set": null,
+        "indicator": null
+      },
+      "reference_ids": [
+        "asplund2021",
+        "lodders2025",
+        "wang2021_li",
+        "nist_asd",
+        "amarsi2020_galah"
+      ],
+      "model_note": "Feed treatment: 1D NLTE, per-line correction from the Amarsi 2020 GALAH departure grid via PySME (data/nlte_grids/Li_Amarsi2020_PySME.csv)."
+    },
+    {
+      "publication_id": "Li-products-8d91e9a23ce6",
+      "source_bucket": "products",
+      "source_index": 15,
       "identity": {
         "element": "Li",
         "ion": "I",
@@ -723,9 +1034,9 @@
       "model_note": "Feed treatment: 1D-LTE synthesis (Turbospectrum); no NLTE/3D correction claimed."
     },
     {
-      "publication_id": "Li-products-4a63d088fb4e",
+      "publication_id": "Li-products-0807902637ab",
       "source_bucket": "products",
-      "source_index": 11,
+      "source_index": 16,
       "identity": {
         "element": "Li",
         "ion": "I",
@@ -746,9 +1057,35 @@
         "wang2021_li"
       ],
       "model_note": "Cited solar abundance differences from the published model columns, applied additively to our LTE fits; not a new in-transfer 3D calculation. Baseline atmosphere: A_1d_lte"
+    },
+    {
+      "publication_id": "Li-products-153ce191f5ae",
+      "source_bucket": "products",
+      "source_index": 17,
+      "identity": {
+        "element": "Li",
+        "ion": "I",
+        "band": "VIS",
+        "instrument": "kpno_solar_atlas",
+        "holding": "solar_kpno_molecfit_corrected",
+        "tier": "GRADED",
+        "selector": "GRADED",
+        "route": "SYNTH",
+        "treatment": "ENGINE-A",
+        "line_set": null,
+        "indicator": null
+      },
+      "reference_ids": [
+        "asplund2021",
+        "lodders2025",
+        "nist_asd",
+        "amarsi2020_galah"
+      ],
+      "model_note": "Feed treatment: 1D NLTE, per-line correction from the Amarsi 2020 GALAH departure grid via PySME (data/nlte_grids/Li_Amarsi2020_PySME.csv)."
     }
   ],
   "source_paths": [
+    "data/nlte_grids/Li_Amarsi2020_PySME.prov.json",
     "data/reference/li_wang2021/li_wang2021_solar.csv",
     "data/reference/line_sets/REGISTRY.csv",
     "data/reference/solar_nlte_tables.yaml",
