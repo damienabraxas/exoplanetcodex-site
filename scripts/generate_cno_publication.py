@@ -26,7 +26,7 @@ ROOT = Path(__file__).resolve().parents[1]
 OUT = Path('assets/data/cno-publication')
 AUDIT = 'data/audit/rya1214_cno_products/'
 IDENTITY = ('element', 'ion', 'band', 'instrument', 'holding', 'tier', 'selector', 'route', 'treatment', 'line_set', 'indicator')
-NAMES = dict(C='Carbon', N='Nitrogen', O='Oxygen', Si='Silicon', Al='Aluminium', Mg='Magnesium', Na='Sodium', Ca='Calcium', Ti='Titanium', Cr='Chromium', V='Vanadium', Ni='Nickel', P='Phosphorus', S='Sulfur')
+NAMES = dict(C='Carbon', N='Nitrogen', O='Oxygen', Si='Silicon', Al='Aluminium', Mg='Magnesium', Na='Sodium', Ca='Calcium', Ti='Titanium', Cr='Chromium', V='Vanadium', Ni='Nickel', P='Phosphorus', S='Sulfur', Li='Lithium')
 #: Elements measured on molecular indicators too; the rest are atomic-only (RYA-1233).
 CNO = ('C', 'N', 'O')
 #: Reader-facing instrument names. Unknown ids fall through unchanged rather than raising.
@@ -53,6 +53,30 @@ CONTEXT = {
           'weak lines (9790 and 10769 \u00c5) read high on every spectrum, and the two products they '
           'disturb most are held back. Every infrared spectrum used here has been corrected for '
           'absorption by the Earth\'s atmosphere, and the lines were checked against it one by one.'),
+    'Li': ('Lithium is measured from a single feature: the neutral Li I resonance doublet at 6707.8 \u00c5. '
+           'It is very weak in the Sun, only about 1 percent deep, because the Sun has destroyed most of its '
+           'original lithium; the abundance in meteorites is about 200 times higher, and the two are not '
+           'compared here. The feature sits on top of several weak lines of other elements, mostly iron, '
+           'so it is measured by fitting a full synthetic spectrum of the region rather than by measuring '
+           'its width. The oscillator strengths of the two doublet components come from laboratory and '
+           'theoretical work with very small uncertainties (NIST grade AAA). We tested whether the line is '
+           'really there by fitting the same spectra with no lithium at all; the fit gets clearly worse '
+           'on every spectrum, so this is a measured value and not an upper limit. '
+           'The 1D non-LTE values come from the Amarsi et al. 2020 lithium departure grid run through '
+           'PySME: for this line in the Sun it lowers the abundance by 0.03 dex, close to the 0.04 dex '
+           'Wang et al. 2021 find. An older model atom (Lind et al. 2009) gives a small correction of the '
+           'opposite sign; Wang et al. trace the difference to an opacity source the older atom left out. '
+           'The 3D non-LTE values add the correction Wang et al. 2021 published for this line in the Sun '
+           '(-0.02 dex); lithium has no model atom in our own 3D engines yet. '
+           'Changing the line list of the blending lines, or treating all the lithium as the heavier '
+           'isotope, moves the answer by about 0.02 dex. '
+           'We also fitted every other lithium line listed by NIST, 28 of them from 4600 \u00c5 to '
+           '2.4 microns, on every solar spectrum we hold, including all six CRIRES+ infrared settings. '
+           'None of them is detected. The best of them only shows that the abundance is below 2.4 '
+           '(the line at 6104 \u00c5); in the infrared the best limit is 4.4, far above the real value. '
+           'A few infrared fits did find something, but at lithium abundances a thousand times too high: '
+           'they had fitted leftover absorption from the Earth\'s atmosphere or other lines, and they are '
+           'excluded. So the 6707 \u00c5 doublet is the only lithium line that carries information in the Sun.'),
     'S': ('Sulfur is measured from a few neutral S I lines spread from the blue (469 nm) to the '
           'near-infrared (1.045 microns). The reference lines are the eight Asplund et al. 2021 used '
           '(from Scott et al. 2015); the seven lines Amarsi et al. 2025 used are shown as a second set. '
@@ -238,6 +262,7 @@ INDICATOR_NAMES = {
     'SET-P_BERZINSH1997': '{el} · Berzinsh et al. 1997 lines (calculated gf)',
     'SET-P_NAHAR2025': '{el} · 1.711 micron line (Nahar & Shafique 2025 calculated gf)',
     'SET-S_AGSS21': '{el} · Asplund et al. 2021 lines',
+    'SET-LI_AGSS21': '{el} · Asplund et al. 2021 line',
     'SET-S_AMARSI2025': '{el} · Amarsi et al. 2025 lines',
 }
 HOLDING_NAMES = {
@@ -665,12 +690,39 @@ def lodders_comparator(science, element):
         for row in csv.DictReader(r for r in fh if not r.startswith('#')):
             if row.get('element') == element:
                 try:
-                    return {'name': 'Lodders, Bergemann & Palme 2025',
-                            'value': float(row['A_present']),
-                            'sigma': float(row['sigma_present'])}
+                    t6 = {'name': 'Lodders, Bergemann & Palme 2025',
+                          'value': float(row['A_present']),
+                          'sigma': float(row['sigma_present']), 'basis': 'present-day Sun'}
                 except (TypeError, ValueError, KeyError):
                     return None
+                return _photospheric_if_table6_is_not(science, element, t6)
     return None
+
+
+#: Table 6 vs Lodders' own photospheric value, in combined sigmas, beyond which Table 6 is
+#: not a photospheric number. Measured over every LITSCAN element: all sit at z <= 1.4
+#: except Li at 24.5 (Table 6 3.30 is meteoritic; the photosphere has burned its Li).
+TABLE6_NOT_PHOTOSPHERIC_Z = 3.0
+
+
+def _photospheric_if_table6_is_not(science, element, t6):
+    """Swap in Lodders' Table 2 PHOTOSPHERIC value (from the element's LITSCAN) when Table 6
+    disagrees with it beyond TABLE6_NOT_PHOTOSPHERIC_Z: meteoritic and photospheric
+    abundances are never compared (RYA-740, Li)."""
+    path = science / f'data/reference/litscan/{element}.yaml'
+    if not path.exists():
+        return t6
+    import yaml
+    for e in (yaml.safe_load(path.read_text()) or {}).get('entries') or []:
+        if 'Lodders' not in str(e.get('source')) or 'Table 2' not in str(e.get('citation')):
+            continue
+        try:
+            v, s = float(e['value']), float(e.get('sigma') or 0.0)
+        except (TypeError, ValueError, KeyError):
+            continue
+        if abs(v - t6['value']) > TABLE6_NOT_PHOTOSPHERIC_Z * math.hypot(s, t6['sigma']):
+            return {'name': t6['name'], 'value': v, 'sigma': s, 'basis': 'photosphere'}
+    return t6
 
 
 def in_band_order(bands):
@@ -735,7 +787,7 @@ def forest(element, products, cmp=None):
                     f'Grevesse 2021 photospheric reference, A({element}) = {ref:.2f} '
                     f'&plusmn; {rs:.2f}, drawn behind every row.'
                     + (f' Yellow band: {esc(cmp["name"])}, {cmp["value"]:.2f} '
-                       f'&plusmn; {cmp["sigma"]:.2f} (present-day Sun).' if cmp else '')
+                       f'&plusmn; {cmp["sigma"]:.2f} ({cmp.get("basis", "present-day Sun")}).' if cmp else '')
                     + '</p>')
         ticks = ''.join(f'<span class="tick" style="left:{j*25}%">{lo+(hi-lo)*j/4:.2f}</span>' for j in range(5))
         out += f'<div class="axis"><span></span><span class="ticks">{ticks}</span><span class="forest-value">A({element}) dex</span></div>'
