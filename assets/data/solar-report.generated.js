@@ -1484,8 +1484,8 @@ window.SOLAR_REPORT = {
         "instrument": "NSO Kitt Peak solar flux atlas · 3800–6910 Å",
         "bandProductCommit": "74c1750a5856a19152b5e004f3eb7fc1614bcba1",
         "registryCommit": "8af4b81c00f01b41b092f2208fe8fb94b4f49e6f",
-        "scienceGit": "14e69bb7df7ba8e26489bd3347596fdde5db1f84",
-        "generatedAt": "2026-12-14T14:48:40+00:00"
+        "scienceGit": "413779722740628673325e7cc1124cde23afae77",
+        "generatedAt": "2026-12-15T17:11:33+00:00"
       },
       "downloadPath": "/assets/data/solar/FeII_perline.csv",
       "statusDetail": "arbiter · generated"
@@ -1497,16 +1497,16 @@ window.SOLAR_REPORT = {
       "name": "Lithium",
       "status": "Published",
       "tier": "",
-      "method": "Asplund+2021 line set, 1 lines on kpno_solar_atlas: Li I VIS 0.957 (Li.json v1.42)",
+      "method": "Asplund+2021 line set, 1 lines on kpno_solar_atlas: Li I VIS 0.937 (Li.json v1.60)",
       "asplund": 0.96,
       "measurementNote": "",
       "appendixPath": "/systems/sol/elements/li/",
       "primaryValue": {
-        "value": 0.957,
-        "sigmaTotal": 0.0713,
+        "value": 0.937,
+        "sigmaTotal": 0.0716,
         "lineCount": 1
       },
-      "delta": -0.003,
+      "delta": -0.023,
       "statusDetail": "published · reference grade · rya-587 budget"
     },
     {
@@ -6336,7 +6336,7 @@ window.SOLAR_REPORT = {
     "version": "1.0.0",
     "sourceArtifact": "data/products/solar/Fe_perline.csv",
     "instrument": "Kitt Peak solar atlas + Solar gold v5",
-    "gitCommit": "14e69bb7df7ba8e26489bd3347596fdde5db1f84",
+    "gitCommit": "413779722740628673325e7cc1124cde23afae77",
     "productCommit": "7fdb8035823da14662e6ca185160731183b40f05",
     "goldVersion": "Fe_I=v5",
     "generatedAt": "2026-11-17T01:42:35+00:00"

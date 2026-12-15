@@ -8,15 +8,15 @@
   "metadata": {
     "generator": "scripts/generate_cno_publication.py",
     "version": "1.0.0",
-    "source_commit": "14e69bb7df7ba8e26489bd3347596fdde5db1f84",
-    "source_url": "https://github.com/damienabraxas/exoplanetcodex/blob/14e69bb7df7ba8e26489bd3347596fdde5db1f84",
-    "generated_at": "2026-12-14T07:48:12-07:00",
+    "source_commit": "413779722740628673325e7cc1124cde23afae77",
+    "source_url": "https://github.com/damienabraxas/exoplanetcodex/blob/413779722740628673325e7cc1124cde23afae77",
+    "generated_at": "2026-12-15T10:10:49-07:00",
     "timestamp_basis": "source commit timestamp (deterministic build)",
-    "feed_version": "1.42",
-    "feed_updated_at": "2026-12-14T14:46:52Z",
-    "feed_sha256": "cef5e8695ae1646f727a76d5f652bd877a1b33e9f1d2dcc460fae1e1a7efd35f",
+    "feed_version": "1.60",
+    "feed_updated_at": "2026-12-15T17:01:48Z",
+    "feed_sha256": "09799cc01f12e45da3d1a118b8b5a7a70020f13d876ca0ae2c42f835dee644be",
     "source_sha256": {
-      "data/products/solar/Li.json": "cef5e8695ae1646f727a76d5f652bd877a1b33e9f1d2dcc460fae1e1a7efd35f",
+      "data/products/solar/Li.json": "09799cc01f12e45da3d1a118b8b5a7a70020f13d876ca0ae2c42f835dee644be",
       "data/refs/bibliography.csv": "d5d3befaaf327473349a5930b28db91060cf14ce57570a63fa3f5e67849388d4",
       "data/catalog/holdings_manifest_registry.csv": "4498f11d539efa251eb50be8851ca45de2a96b4e0634f293df55d279c23be13d",
       "data/reference/line_sets/REGISTRY.csv": "14ed4667052bef488e4ae4cc6ea29b97a4f150994a9bed342778750ca7192875",
@@ -26,7 +26,7 @@
       "data/reference/li_wang2021/li_wang2021_solar.csv": "99cb957bddf4ad5c4402c3639747926e4725e3aebac3aa974fea5f28fa844c63",
       "data/reference/solar_nlte_tables.yaml": "9e14585acf25578d29d642bf3c9eacbf80a48a86a6d4ee3810a295f9155b3df8"
     },
-    "generator_sha256": "9771ffb2f4ee72155d02dda3a9d41b865eebd1c4afb088692c6383e336aeb97d",
+    "generator_sha256": "1fcbaff1082f6fd840da61ae1cfd1de23c5b357eb91e91ec7bfc10c41ea1db87",
     "reference_resolver_sha256": "f07fabf56e81ca4948c03692ebb1feface68ac01c5724a96a80e8c658e80e371",
     "reference_supplement_sha256": "0001bf4e51cdfa30a8b457f437d83f5320b7c833756b322cefb2a3fb416a6d73",
     "reference_count": 6,
@@ -37,13 +37,13 @@
     "counts": {
       "products": 18,
       "quarantine": 0,
-      "archive": 24,
+      "archive": 42,
       "superseded": 0
     },
     "visible_products": 18,
     "dispositions": {
       "products": 18,
-      "archive": 24
+      "archive": 42
     },
     "highlight_selectors": [],
     "status": "products",
@@ -60,7 +60,7 @@
       "selector": "SET-LI_AGSS21",
       "treatment": "1D-LTE",
       "display": "Synth · 1D-LTE",
-      "A": 0.99,
+      "A": 0.97,
       "sigma_stat": 0.01,
       "sigma_syst": 0.0013,
       "n_lines": 1,
@@ -79,7 +79,7 @@
           {
             "name": "measurement",
             "state": "MEASURED",
-            "sigma_dex": 0.0470788955160044,
+            "sigma_dex": 0.0483920394679247,
             "source": "Asplund+2021 Sect. 2.1: one or two lines -> statistical error from the goodness of the profile fit; each line's chi2-curvature sigma, rescaled to red_chi2 = 1",
             "evidence": {
               "method": "profile_likelihood",
@@ -284,7 +284,7 @@
         "required_extra": [],
         "covariance": [
           [
-            0.0022164224030068592,
+            0.0023417894838651814,
             0.0,
             0.0,
             0.0,
@@ -360,25 +360,25 @@
         "assumptions": "solar log g and [Fe/H] pinned; Teff allowance 1 K",
         "state": "COMPLETE",
         "holds": [],
-        "sigma_reported": 0.07627655211797961,
-        "sigma_measured_partial": 0.07627655211797961
+        "sigma_reported": 0.07709396528824537,
+        "sigma_measured_partial": 0.07709396528824537
       },
       "uncertainty_indicator_ids": [
         "pk_1eb01ff8488d"
       ],
       "grade": "Reference Grade",
-      "sigma_reported": 0.0762765521179796,
+      "sigma_reported": 0.0770939652882453,
       "provenance": {
         "host": "Mac",
         "path": "/Users/ryanschmitt/codex/rya740/data/results/orchestrator/budget/solar_Li/stage/LiI_4200_6908_harps_solar_harps_molecfit_corrected_SYNTH_SET-LI_AGSS21_products.csv",
         "copied_to": "data/results/orchestrator/budget/solar_Li/stage/LiI_4200_6908_harps_solar_harps_molecfit_corrected_SYNTH_SET-LI_AGSS21_products.csv",
-        "sha256": "0dd0bf7f797638ff4e952a3a862b941cd6d6da02cfd0738788e0d69026f1b4a7",
-        "artifact_mtime": "2026-12-14T14:46:42Z",
-        "ingested_at": "2026-12-14T14:46:52Z"
+        "sha256": "2aab868b9d1aeba47bd38cbf0731a61fd7e982059954a2382f77528fac47d454",
+        "artifact_mtime": "2026-12-15T17:01:32Z",
+        "ingested_at": "2026-12-15T17:01:47Z"
       },
       "star": "solar",
-      "sigma_asplund": 0.08195378211532925,
-      "sigma_asplund_stat": 0.0470788955160044,
+      "sigma_asplund": 0.08271511037207882,
+      "sigma_asplund_stat": 0.0483920394679247,
       "sigma_asplund_syst": 0.0670820393249937,
       "sigma_asplund_basis": "Asplund, Amarsi & Grevesse 2021 Sect. 2.1: statistical (+) half the mean (<3D> - Holweger & Mueller 1974) (+) half the mean (3D - <3D>), per line from Scott+2015 I/II (+) NLTE (half the correction, floor 0.03); molecules: Amarsi+2021 compositional term instead of NLTE, trend term not priced; atomic data and observational terms not included",
       "publication_id": "Li-products-ae1a1b3a1580"
@@ -393,7 +393,7 @@
       "selector": "SET-LI_AGSS21",
       "treatment": "ENGINE-A-3DNLTE",
       "display": "Synth · 3D-NLTE · Amarsi",
-      "A": 0.97,
+      "A": 0.95,
       "sigma_stat": 0.01,
       "sigma_syst": 0.0013,
       "n_lines": 1,
@@ -412,7 +412,7 @@
           {
             "name": "measurement",
             "state": "MEASURED",
-            "sigma_dex": 0.0470788955160044,
+            "sigma_dex": 0.0483920394679247,
             "source": "Asplund+2021 Sect. 2.1: one or two lines -> statistical error from the goodness of the profile fit; each line's chi2-curvature sigma, rescaled to red_chi2 = 1",
             "evidence": {
               "method": "profile_likelihood",
@@ -620,7 +620,7 @@
         "required_extra": [],
         "covariance": [
           [
-            0.0022164224030068592,
+            0.0023417894838651814,
             0.0,
             0.0,
             0.0,
@@ -714,25 +714,25 @@
         "assumptions": "solar log g and [Fe/H] pinned; Teff allowance 1 K",
         "state": "COMPLETE",
         "holds": [],
-        "sigma_reported": 0.08196409215630257,
-        "sigma_measured_partial": 0.08196409215630257
+        "sigma_reported": 0.08272532552891637,
+        "sigma_measured_partial": 0.08272532552891637
       },
       "uncertainty_indicator_ids": [
         "pk_1eb01ff8488d"
       ],
       "grade": "Reference Grade",
-      "sigma_reported": 0.0819640921563025,
+      "sigma_reported": 0.0827253255289163,
       "provenance": {
         "host": "Mac",
         "path": "/Users/ryanschmitt/codex/rya740/data/results/orchestrator/budget/solar_Li/stage/LiI_4200_6908_harps_solar_harps_molecfit_corrected_SYNTH_SET-LI_AGSS21_ENGINE-A-3DNLTE_products.csv",
         "copied_to": "data/results/orchestrator/budget/solar_Li/stage/LiI_4200_6908_harps_solar_harps_molecfit_corrected_SYNTH_SET-LI_AGSS21_ENGINE-A-3DNLTE_products.csv",
-        "sha256": "76e0ec10e0fa22ab2b129dd37ecc357f8f8ade32f27134e5c7bc12b1cc26b7f5",
-        "artifact_mtime": "2026-12-14T14:46:42Z",
-        "ingested_at": "2026-12-14T14:46:52Z"
+        "sha256": "bf26830e3f15ee7eadc25a108cdabe33e72fc28f5c3f12c3cc43a103ac43223a",
+        "artifact_mtime": "2026-12-15T17:01:33Z",
+        "ingested_at": "2026-12-15T17:01:47Z"
       },
       "star": "solar",
-      "sigma_asplund": 0.08195378211532925,
-      "sigma_asplund_stat": 0.0470788955160044,
+      "sigma_asplund": 0.08271511037207882,
+      "sigma_asplund_stat": 0.0483920394679247,
       "sigma_asplund_syst": 0.0670820393249937,
       "sigma_asplund_basis": "Asplund, Amarsi & Grevesse 2021 Sect. 2.1: statistical (+) half the mean (<3D> - Holweger & Mueller 1974) (+) half the mean (3D - <3D>), per line from Scott+2015 I/II (+) NLTE (half the correction, floor 0.03); molecules: Amarsi+2021 compositional term instead of NLTE, trend term not priced; atomic data and observational terms not included",
       "publication_id": "Li-products-7bcf6c7cadf8"
@@ -747,7 +747,7 @@
       "selector": "SET-LI_AGSS21",
       "treatment": "ENGINE-A",
       "display": "Synth · 1D-NLTE · Amarsi",
-      "A": 0.96,
+      "A": 0.94,
       "sigma_stat": 0.01,
       "sigma_syst": 0.0013,
       "n_lines": 1,
@@ -766,7 +766,7 @@
           {
             "name": "measurement",
             "state": "MEASURED",
-            "sigma_dex": 0.0470788955160044,
+            "sigma_dex": 0.0483920394679247,
             "source": "Asplund+2021 Sect. 2.1: one or two lines -> statistical error from the goodness of the profile fit; each line's chi2-curvature sigma, rescaled to red_chi2 = 1",
             "evidence": {
               "method": "profile_likelihood",
@@ -974,7 +974,7 @@
         "required_extra": [],
         "covariance": [
           [
-            0.0022164224030068592,
+            0.0023417894838651814,
             0.0,
             0.0,
             0.0,
@@ -1068,25 +1068,25 @@
         "assumptions": "solar log g and [Fe/H] pinned; Teff allowance 1 K",
         "state": "COMPLETE",
         "holds": [],
-        "sigma_reported": 0.08196409215630257,
-        "sigma_measured_partial": 0.08196409215630257
+        "sigma_reported": 0.08272532552891637,
+        "sigma_measured_partial": 0.08272532552891637
       },
       "uncertainty_indicator_ids": [
         "pk_1eb01ff8488d"
       ],
       "grade": "Reference Grade",
-      "sigma_reported": 0.0819640921563025,
+      "sigma_reported": 0.0827253255289163,
       "provenance": {
         "host": "Mac",
         "path": "/Users/ryanschmitt/codex/rya740/data/results/orchestrator/budget/solar_Li/stage/LiI_4200_6908_harps_solar_harps_molecfit_corrected_SYNTH_SET-LI_AGSS21_ENGINE-A_products.csv",
         "copied_to": "data/results/orchestrator/budget/solar_Li/stage/LiI_4200_6908_harps_solar_harps_molecfit_corrected_SYNTH_SET-LI_AGSS21_ENGINE-A_products.csv",
-        "sha256": "736ea189e50fa454188279d7f9f0a2e88c3b8361c554f64b9b8a7a6eec72142e",
-        "artifact_mtime": "2026-12-14T14:46:43Z",
-        "ingested_at": "2026-12-14T14:46:52Z"
+        "sha256": "a0f8a59fdfba23acd36c923269b7997dbbd150a7ad8d79c8b1a545bcb66bcb71",
+        "artifact_mtime": "2026-12-15T17:01:34Z",
+        "ingested_at": "2026-12-15T17:01:48Z"
       },
       "star": "solar",
-      "sigma_asplund": 0.08195378211532925,
-      "sigma_asplund_stat": 0.0470788955160044,
+      "sigma_asplund": 0.08271511037207882,
+      "sigma_asplund_stat": 0.0483920394679247,
       "sigma_asplund_syst": 0.0670820393249937,
       "sigma_asplund_basis": "Asplund, Amarsi & Grevesse 2021 Sect. 2.1: statistical (+) half the mean (<3D> - Holweger & Mueller 1974) (+) half the mean (3D - <3D>), per line from Scott+2015 I/II (+) NLTE (half the correction, floor 0.03); molecules: Amarsi+2021 compositional term instead of NLTE, trend term not priced; atomic data and observational terms not included",
       "publication_id": "Li-products-da007ddf2653"
@@ -1101,7 +1101,7 @@
       "selector": "GRADED",
       "treatment": "1D-LTE",
       "display": "Synth · 1D-LTE",
-      "A": 0.99,
+      "A": 0.97,
       "sigma_stat": 0.01,
       "sigma_syst": 0.0013,
       "n_lines": 1,
@@ -1120,7 +1120,7 @@
           {
             "name": "measurement",
             "state": "MEASURED",
-            "sigma_dex": 0.0470788955160044,
+            "sigma_dex": 0.0483920394679247,
             "source": "Asplund+2021 Sect. 2.1: one or two lines -> statistical error from the goodness of the profile fit; each line's chi2-curvature sigma, rescaled to red_chi2 = 1",
             "evidence": {
               "method": "profile_likelihood",
@@ -1325,7 +1325,7 @@
         "required_extra": [],
         "covariance": [
           [
-            0.0022164224030068592,
+            0.0023417894838651814,
             0.0,
             0.0,
             0.0,
@@ -1401,25 +1401,25 @@
         "assumptions": "solar log g and [Fe/H] pinned; Teff allowance 1 K",
         "state": "COMPLETE",
         "holds": [],
-        "sigma_reported": 0.07627655211797961,
-        "sigma_measured_partial": 0.07627655211797961
+        "sigma_reported": 0.07709396528824537,
+        "sigma_measured_partial": 0.07709396528824537
       },
       "uncertainty_indicator_ids": [
         "pk_1eb01ff8488d"
       ],
       "grade": "Codex Grade",
-      "sigma_reported": 0.0762765521179796,
+      "sigma_reported": 0.0770939652882453,
       "provenance": {
         "host": "Mac",
         "path": "/Users/ryanschmitt/codex/rya740/data/results/orchestrator/budget/solar_Li/stage/LiI_4200_6908_harps_solar_harps_molecfit_corrected_SYNTH_GRADED_products.csv",
         "copied_to": "data/results/orchestrator/budget/solar_Li/stage/LiI_4200_6908_harps_solar_harps_molecfit_corrected_SYNTH_GRADED_products.csv",
-        "sha256": "2a568d91fae050c9b7485bc27d7415c86139becd7459a906e74ff4854fb5393b",
-        "artifact_mtime": "2026-12-14T14:46:40Z",
-        "ingested_at": "2026-12-14T14:46:51Z"
+        "sha256": "7564bec96c6b665d26e8750868fc501639600376722cf82cd66486fc3d87f57a",
+        "artifact_mtime": "2026-12-15T17:01:30Z",
+        "ingested_at": "2026-12-15T17:01:45Z"
       },
       "star": "solar",
-      "sigma_asplund": 0.08195378211532925,
-      "sigma_asplund_stat": 0.0470788955160044,
+      "sigma_asplund": 0.08271511037207882,
+      "sigma_asplund_stat": 0.0483920394679247,
       "sigma_asplund_syst": 0.0670820393249937,
       "sigma_asplund_basis": "Asplund, Amarsi & Grevesse 2021 Sect. 2.1: statistical (+) half the mean (<3D> - Holweger & Mueller 1974) (+) half the mean (3D - <3D>), per line from Scott+2015 I/II (+) NLTE (half the correction, floor 0.03); molecules: Amarsi+2021 compositional term instead of NLTE, trend term not priced; atomic data and observational terms not included",
       "publication_id": "Li-products-8f95e5e5e699"
@@ -1434,7 +1434,7 @@
       "selector": "GRADED",
       "treatment": "ENGINE-A-3DNLTE",
       "display": "Synth · 3D-NLTE · Amarsi",
-      "A": 0.97,
+      "A": 0.95,
       "sigma_stat": 0.01,
       "sigma_syst": 0.0013,
       "n_lines": 1,
@@ -1453,7 +1453,7 @@
           {
             "name": "measurement",
             "state": "MEASURED",
-            "sigma_dex": 0.0470788955160044,
+            "sigma_dex": 0.0483920394679247,
             "source": "Asplund+2021 Sect. 2.1: one or two lines -> statistical error from the goodness of the profile fit; each line's chi2-curvature sigma, rescaled to red_chi2 = 1",
             "evidence": {
               "method": "profile_likelihood",
@@ -1661,7 +1661,7 @@
         "required_extra": [],
         "covariance": [
           [
-            0.0022164224030068592,
+            0.0023417894838651814,
             0.0,
             0.0,
             0.0,
@@ -1755,25 +1755,25 @@
         "assumptions": "solar log g and [Fe/H] pinned; Teff allowance 1 K",
         "state": "COMPLETE",
         "holds": [],
-        "sigma_reported": 0.08196409215630257,
-        "sigma_measured_partial": 0.08196409215630257
+        "sigma_reported": 0.08272532552891637,
+        "sigma_measured_partial": 0.08272532552891637
       },
       "uncertainty_indicator_ids": [
         "pk_1eb01ff8488d"
       ],
       "grade": "Codex Grade",
-      "sigma_reported": 0.0819640921563025,
+      "sigma_reported": 0.0827253255289163,
       "provenance": {
         "host": "Mac",
         "path": "/Users/ryanschmitt/codex/rya740/data/results/orchestrator/budget/solar_Li/stage/LiI_4200_6908_harps_solar_harps_molecfit_corrected_SYNTH_GRADED_ENGINE-A-3DNLTE_products.csv",
         "copied_to": "data/results/orchestrator/budget/solar_Li/stage/LiI_4200_6908_harps_solar_harps_molecfit_corrected_SYNTH_GRADED_ENGINE-A-3DNLTE_products.csv",
-        "sha256": "5402193b081de9453420a71af1abbb420134b8a7367619e2082b17fad7438e9d",
-        "artifact_mtime": "2026-12-14T14:46:40Z",
-        "ingested_at": "2026-12-14T14:46:51Z"
+        "sha256": "c927b7bf93ad8132d13cfdad9b3387a88d8886d894999bbc48e0db3fa7219436",
+        "artifact_mtime": "2026-12-15T17:01:30Z",
+        "ingested_at": "2026-12-15T17:01:46Z"
       },
       "star": "solar",
-      "sigma_asplund": 0.08195378211532925,
-      "sigma_asplund_stat": 0.0470788955160044,
+      "sigma_asplund": 0.08271511037207882,
+      "sigma_asplund_stat": 0.0483920394679247,
       "sigma_asplund_syst": 0.0670820393249937,
       "sigma_asplund_basis": "Asplund, Amarsi & Grevesse 2021 Sect. 2.1: statistical (+) half the mean (<3D> - Holweger & Mueller 1974) (+) half the mean (3D - <3D>), per line from Scott+2015 I/II (+) NLTE (half the correction, floor 0.03); molecules: Amarsi+2021 compositional term instead of NLTE, trend term not priced; atomic data and observational terms not included",
       "publication_id": "Li-products-6c1201e842a5"
@@ -1788,7 +1788,7 @@
       "selector": "GRADED",
       "treatment": "ENGINE-A",
       "display": "Synth · 1D-NLTE · Amarsi",
-      "A": 0.96,
+      "A": 0.94,
       "sigma_stat": 0.01,
       "sigma_syst": 0.0013,
       "n_lines": 1,
@@ -1807,7 +1807,7 @@
           {
             "name": "measurement",
             "state": "MEASURED",
-            "sigma_dex": 0.0470788955160044,
+            "sigma_dex": 0.0483920394679247,
             "source": "Asplund+2021 Sect. 2.1: one or two lines -> statistical error from the goodness of the profile fit; each line's chi2-curvature sigma, rescaled to red_chi2 = 1",
             "evidence": {
               "method": "profile_likelihood",
@@ -2015,7 +2015,7 @@
         "required_extra": [],
         "covariance": [
           [
-            0.0022164224030068592,
+            0.0023417894838651814,
             0.0,
             0.0,
             0.0,
@@ -2109,25 +2109,25 @@
         "assumptions": "solar log g and [Fe/H] pinned; Teff allowance 1 K",
         "state": "COMPLETE",
         "holds": [],
-        "sigma_reported": 0.08196409215630257,
-        "sigma_measured_partial": 0.08196409215630257
+        "sigma_reported": 0.08272532552891637,
+        "sigma_measured_partial": 0.08272532552891637
       },
       "uncertainty_indicator_ids": [
         "pk_1eb01ff8488d"
       ],
       "grade": "Codex Grade",
-      "sigma_reported": 0.0819640921563025,
+      "sigma_reported": 0.0827253255289163,
       "provenance": {
         "host": "Mac",
         "path": "/Users/ryanschmitt/codex/rya740/data/results/orchestrator/budget/solar_Li/stage/LiI_4200_6908_harps_solar_harps_molecfit_corrected_SYNTH_GRADED_ENGINE-A_products.csv",
         "copied_to": "data/results/orchestrator/budget/solar_Li/stage/LiI_4200_6908_harps_solar_harps_molecfit_corrected_SYNTH_GRADED_ENGINE-A_products.csv",
-        "sha256": "6fc4a48c8e8fe7371150c06305c7d2a9bc7089f0d07ca77b9ce505c60e89f885",
-        "artifact_mtime": "2026-12-14T14:46:41Z",
-        "ingested_at": "2026-12-14T14:46:51Z"
+        "sha256": "4845fa24e10280c9e37ea8c9dd543cf6021529b666063df67414891a50697f06",
+        "artifact_mtime": "2026-12-15T17:01:31Z",
+        "ingested_at": "2026-12-15T17:01:46Z"
       },
       "star": "solar",
-      "sigma_asplund": 0.08195378211532925,
-      "sigma_asplund_stat": 0.0470788955160044,
+      "sigma_asplund": 0.08271511037207882,
+      "sigma_asplund_stat": 0.0483920394679247,
       "sigma_asplund_syst": 0.0670820393249937,
       "sigma_asplund_basis": "Asplund, Amarsi & Grevesse 2021 Sect. 2.1: statistical (+) half the mean (<3D> - Holweger & Mueller 1974) (+) half the mean (3D - <3D>), per line from Scott+2015 I/II (+) NLTE (half the correction, floor 0.03); molecules: Amarsi+2021 compositional term instead of NLTE, trend term not priced; atomic data and observational terms not included",
       "publication_id": "Li-products-8cf0c09fc25e"
@@ -2142,7 +2142,7 @@
       "selector": "SET-LI_AGSS21",
       "treatment": "1D-LTE",
       "display": "Synth · 1D-LTE",
-      "A": 0.974,
+      "A": 0.954,
       "sigma_stat": 0.01,
       "sigma_syst": 0.0013,
       "n_lines": 1,
@@ -2161,7 +2161,7 @@
           {
             "name": "measurement",
             "state": "MEASURED",
-            "sigma_dex": 0.0284636217073531,
+            "sigma_dex": 0.0295528998830322,
             "source": "Asplund+2021 Sect. 2.1: one or two lines -> statistical error from the goodness of the profile fit; each line's chi2-curvature sigma, rescaled to red_chi2 = 1",
             "evidence": {
               "method": "profile_likelihood",
@@ -2366,7 +2366,7 @@
         "required_extra": [],
         "covariance": [
           [
-            0.0008101777606993026,
+            0.0008733738914965246,
             0.0,
             0.0,
             0.0,
@@ -2442,25 +2442,25 @@
         "assumptions": "solar log g and [Fe/H] pinned; Teff allowance 1 K",
         "state": "COMPLETE",
         "holds": [],
-        "sigma_reported": 0.0664218921794562,
-        "sigma_measured_partial": 0.0664218921794562
+        "sigma_reported": 0.06689591834706005,
+        "sigma_measured_partial": 0.06689591834706005
       },
       "uncertainty_indicator_ids": [
         "pk_1eb01ff8488d"
       ],
       "grade": "Reference Grade",
-      "sigma_reported": 0.0664218921794562,
+      "sigma_reported": 0.06689591834706,
       "provenance": {
         "host": "Mac",
         "path": "/Users/ryanschmitt/codex/rya740/data/results/orchestrator/budget/solar_Li/stage/LiI_4200_6910_kpno_solar_atlas_solar_kpno_kurucz2005_corrected_SYNTH_SET-LI_AGSS21_products.csv",
         "copied_to": "data/results/orchestrator/budget/solar_Li/stage/LiI_4200_6910_kpno_solar_atlas_solar_kpno_kurucz2005_corrected_SYNTH_SET-LI_AGSS21_products.csv",
-        "sha256": "76f2630c631ccb8cf8ec238b3372366e67505c80ccd78a62baeed3ca2d497f1e",
-        "artifact_mtime": "2026-12-14T14:46:31Z",
-        "ingested_at": "2026-12-14T14:46:47Z"
+        "sha256": "96dd17111eeed0eb61f642960029639170e105fbc269689b3c59645de5e892f7",
+        "artifact_mtime": "2026-12-15T17:01:18Z",
+        "ingested_at": "2026-12-15T17:01:41Z"
       },
       "star": "solar",
-      "sigma_asplund": 0.0728709665141015,
-      "sigma_asplund_stat": 0.0284636217073531,
+      "sigma_asplund": 0.07330330068623463,
+      "sigma_asplund_stat": 0.0295528998830322,
       "sigma_asplund_syst": 0.0670820393249937,
       "sigma_asplund_basis": "Asplund, Amarsi & Grevesse 2021 Sect. 2.1: statistical (+) half the mean (<3D> - Holweger & Mueller 1974) (+) half the mean (3D - <3D>), per line from Scott+2015 I/II (+) NLTE (half the correction, floor 0.03); molecules: Amarsi+2021 compositional term instead of NLTE, trend term not priced; atomic data and observational terms not included",
       "publication_id": "Li-products-e82819a61a81"
@@ -2475,7 +2475,7 @@
       "selector": "SET-LI_AGSS21",
       "treatment": "ENGINE-A-3DNLTE",
       "display": "Synth · 3D-NLTE · Amarsi",
-      "A": 0.954,
+      "A": 0.934,
       "sigma_stat": 0.01,
       "sigma_syst": 0.0013,
       "n_lines": 1,
@@ -2494,7 +2494,7 @@
           {
             "name": "measurement",
             "state": "MEASURED",
-            "sigma_dex": 0.0284636217073531,
+            "sigma_dex": 0.0295528998830322,
             "source": "Asplund+2021 Sect. 2.1: one or two lines -> statistical error from the goodness of the profile fit; each line's chi2-curvature sigma, rescaled to red_chi2 = 1",
             "evidence": {
               "method": "profile_likelihood",
@@ -2702,7 +2702,7 @@
         "required_extra": [],
         "covariance": [
           [
-            0.0008101777606993026,
+            0.0008733738914965246,
             0.0,
             0.0,
             0.0,
@@ -2796,25 +2796,25 @@
         "assumptions": "solar log g and [Fe/H] pinned; Teff allowance 1 K",
         "state": "COMPLETE",
         "holds": [],
-        "sigma_reported": 0.07288256143069688,
-        "sigma_measured_partial": 0.07288256143069688
+        "sigma_reported": 0.07331482722817073,
+        "sigma_measured_partial": 0.07331482722817073
       },
       "uncertainty_indicator_ids": [
         "pk_1eb01ff8488d"
       ],
       "grade": "Reference Grade",
-      "sigma_reported": 0.0728825614306968,
+      "sigma_reported": 0.0733148272281707,
       "provenance": {
         "host": "Mac",
         "path": "/Users/ryanschmitt/codex/rya740/data/results/orchestrator/budget/solar_Li/stage/LiI_4200_6910_kpno_solar_atlas_solar_kpno_kurucz2005_corrected_SYNTH_SET-LI_AGSS21_ENGINE-A-3DNLTE_products.csv",
         "copied_to": "data/results/orchestrator/budget/solar_Li/stage/LiI_4200_6910_kpno_solar_atlas_solar_kpno_kurucz2005_corrected_SYNTH_SET-LI_AGSS21_ENGINE-A-3DNLTE_products.csv",
-        "sha256": "31f25451fcf996c5cb5880c3065a753f12c37040c92d2d15ee5e387d1a75c673",
-        "artifact_mtime": "2026-12-14T14:46:32Z",
-        "ingested_at": "2026-12-14T14:46:48Z"
+        "sha256": "978dae18ea3165d4dc83e628c9b45cdac0a37a9a17c145c4c7d8f3eac8e3694c",
+        "artifact_mtime": "2026-12-15T17:01:19Z",
+        "ingested_at": "2026-12-15T17:01:41Z"
       },
       "star": "solar",
-      "sigma_asplund": 0.0728709665141015,
-      "sigma_asplund_stat": 0.0284636217073531,
+      "sigma_asplund": 0.07330330068623463,
+      "sigma_asplund_stat": 0.0295528998830322,
       "sigma_asplund_syst": 0.0670820393249937,
       "sigma_asplund_basis": "Asplund, Amarsi & Grevesse 2021 Sect. 2.1: statistical (+) half the mean (<3D> - Holweger & Mueller 1974) (+) half the mean (3D - <3D>), per line from Scott+2015 I/II (+) NLTE (half the correction, floor 0.03); molecules: Amarsi+2021 compositional term instead of NLTE, trend term not priced; atomic data and observational terms not included",
       "publication_id": "Li-products-829332f2db59"
@@ -2829,7 +2829,7 @@
       "selector": "SET-LI_AGSS21",
       "treatment": "ENGINE-A",
       "display": "Synth · 1D-NLTE · Amarsi",
-      "A": 0.944,
+      "A": 0.924,
       "sigma_stat": 0.01,
       "sigma_syst": 0.0013,
       "n_lines": 1,
@@ -2848,7 +2848,7 @@
           {
             "name": "measurement",
             "state": "MEASURED",
-            "sigma_dex": 0.0284636217073531,
+            "sigma_dex": 0.0295528998830322,
             "source": "Asplund+2021 Sect. 2.1: one or two lines -> statistical error from the goodness of the profile fit; each line's chi2-curvature sigma, rescaled to red_chi2 = 1",
             "evidence": {
               "method": "profile_likelihood",
@@ -3056,7 +3056,7 @@
         "required_extra": [],
         "covariance": [
           [
-            0.0008101777606993026,
+            0.0008733738914965246,
             0.0,
             0.0,
             0.0,
@@ -3150,25 +3150,25 @@
         "assumptions": "solar log g and [Fe/H] pinned; Teff allowance 1 K",
         "state": "COMPLETE",
         "holds": [],
-        "sigma_reported": 0.07288256143069688,
-        "sigma_measured_partial": 0.07288256143069688
+        "sigma_reported": 0.07331482722817073,
+        "sigma_measured_partial": 0.07331482722817073
       },
       "uncertainty_indicator_ids": [
         "pk_1eb01ff8488d"
       ],
       "grade": "Reference Grade",
-      "sigma_reported": 0.0728825614306968,
+      "sigma_reported": 0.0733148272281707,
       "provenance": {
         "host": "Mac",
         "path": "/Users/ryanschmitt/codex/rya740/data/results/orchestrator/budget/solar_Li/stage/LiI_4200_6910_kpno_solar_atlas_solar_kpno_kurucz2005_corrected_SYNTH_SET-LI_AGSS21_ENGINE-A_products.csv",
         "copied_to": "data/results/orchestrator/budget/solar_Li/stage/LiI_4200_6910_kpno_solar_atlas_solar_kpno_kurucz2005_corrected_SYNTH_SET-LI_AGSS21_ENGINE-A_products.csv",
-        "sha256": "1e3ea4e0408b4d6bef1aac3d8c34499455472880ef7c81de135cd9e1be402385",
-        "artifact_mtime": "2026-12-14T14:46:33Z",
-        "ingested_at": "2026-12-14T14:46:48Z"
+        "sha256": "2b57eca4645fc4f739a93d07466dbb5fe16f4a4dab7dabd8fffffff673e5865a",
+        "artifact_mtime": "2026-12-15T17:01:20Z",
+        "ingested_at": "2026-12-15T17:01:42Z"
       },
       "star": "solar",
-      "sigma_asplund": 0.0728709665141015,
-      "sigma_asplund_stat": 0.0284636217073531,
+      "sigma_asplund": 0.07330330068623463,
+      "sigma_asplund_stat": 0.0295528998830322,
       "sigma_asplund_syst": 0.0670820393249937,
       "sigma_asplund_basis": "Asplund, Amarsi & Grevesse 2021 Sect. 2.1: statistical (+) half the mean (<3D> - Holweger & Mueller 1974) (+) half the mean (3D - <3D>), per line from Scott+2015 I/II (+) NLTE (half the correction, floor 0.03); molecules: Amarsi+2021 compositional term instead of NLTE, trend term not priced; atomic data and observational terms not included",
       "publication_id": "Li-products-b84c8dea0a04"
@@ -3183,7 +3183,7 @@
       "selector": "GRADED",
       "treatment": "1D-LTE",
       "display": "Synth · 1D-LTE",
-      "A": 0.974,
+      "A": 0.954,
       "sigma_stat": 0.01,
       "sigma_syst": 0.0013,
       "n_lines": 1,
@@ -3202,7 +3202,7 @@
           {
             "name": "measurement",
             "state": "MEASURED",
-            "sigma_dex": 0.0284636217073531,
+            "sigma_dex": 0.0295528998830322,
             "source": "Asplund+2021 Sect. 2.1: one or two lines -> statistical error from the goodness of the profile fit; each line's chi2-curvature sigma, rescaled to red_chi2 = 1",
             "evidence": {
               "method": "profile_likelihood",
@@ -3407,7 +3407,7 @@
         "required_extra": [],
         "covariance": [
           [
-            0.0008101777606993026,
+            0.0008733738914965246,
             0.0,
             0.0,
             0.0,
@@ -3483,25 +3483,25 @@
         "assumptions": "solar log g and [Fe/H] pinned; Teff allowance 1 K",
         "state": "COMPLETE",
         "holds": [],
-        "sigma_reported": 0.0664218921794562,
-        "sigma_measured_partial": 0.0664218921794562
+        "sigma_reported": 0.06689591834706005,
+        "sigma_measured_partial": 0.06689591834706005
       },
       "uncertainty_indicator_ids": [
         "pk_1eb01ff8488d"
       ],
       "grade": "Codex Grade",
-      "sigma_reported": 0.0664218921794562,
+      "sigma_reported": 0.06689591834706,
       "provenance": {
         "host": "Mac",
         "path": "/Users/ryanschmitt/codex/rya740/data/results/orchestrator/budget/solar_Li/stage/LiI_4200_6910_kpno_solar_atlas_solar_kpno_kurucz2005_corrected_SYNTH_GRADED_products.csv",
         "copied_to": "data/results/orchestrator/budget/solar_Li/stage/LiI_4200_6910_kpno_solar_atlas_solar_kpno_kurucz2005_corrected_SYNTH_GRADED_products.csv",
-        "sha256": "5a604d46b80b080450dca2a3c797f3432a8b2062b58bd3ad3040cca45cd6b764",
-        "artifact_mtime": "2026-12-14T14:46:29Z",
-        "ingested_at": "2026-12-14T14:46:47Z"
+        "sha256": "275ffd03e25de8904211c0c296280c13ad1e83ae8eb92626bdbc79496d5366ad",
+        "artifact_mtime": "2026-12-15T17:01:15Z",
+        "ingested_at": "2026-12-15T17:01:40Z"
       },
       "star": "solar",
-      "sigma_asplund": 0.0728709665141015,
-      "sigma_asplund_stat": 0.0284636217073531,
+      "sigma_asplund": 0.07330330068623463,
+      "sigma_asplund_stat": 0.0295528998830322,
       "sigma_asplund_syst": 0.0670820393249937,
       "sigma_asplund_basis": "Asplund, Amarsi & Grevesse 2021 Sect. 2.1: statistical (+) half the mean (<3D> - Holweger & Mueller 1974) (+) half the mean (3D - <3D>), per line from Scott+2015 I/II (+) NLTE (half the correction, floor 0.03); molecules: Amarsi+2021 compositional term instead of NLTE, trend term not priced; atomic data and observational terms not included",
       "publication_id": "Li-products-d3614ccbcdf0"
@@ -3516,7 +3516,7 @@
       "selector": "GRADED",
       "treatment": "ENGINE-A-3DNLTE",
       "display": "Synth · 3D-NLTE · Amarsi",
-      "A": 0.954,
+      "A": 0.934,
       "sigma_stat": 0.01,
       "sigma_syst": 0.0013,
       "n_lines": 1,
@@ -3535,7 +3535,7 @@
           {
             "name": "measurement",
             "state": "MEASURED",
-            "sigma_dex": 0.0284636217073531,
+            "sigma_dex": 0.0295528998830322,
             "source": "Asplund+2021 Sect. 2.1: one or two lines -> statistical error from the goodness of the profile fit; each line's chi2-curvature sigma, rescaled to red_chi2 = 1",
             "evidence": {
               "method": "profile_likelihood",
@@ -3743,7 +3743,7 @@
         "required_extra": [],
         "covariance": [
           [
-            0.0008101777606993026,
+            0.0008733738914965246,
             0.0,
             0.0,
             0.0,
@@ -3837,25 +3837,25 @@
         "assumptions": "solar log g and [Fe/H] pinned; Teff allowance 1 K",
         "state": "COMPLETE",
         "holds": [],
-        "sigma_reported": 0.07288256143069688,
-        "sigma_measured_partial": 0.07288256143069688
+        "sigma_reported": 0.07331482722817073,
+        "sigma_measured_partial": 0.07331482722817073
       },
       "uncertainty_indicator_ids": [
         "pk_1eb01ff8488d"
       ],
       "grade": "Codex Grade",
-      "sigma_reported": 0.0728825614306968,
+      "sigma_reported": 0.0733148272281707,
       "provenance": {
         "host": "Mac",
         "path": "/Users/ryanschmitt/codex/rya740/data/results/orchestrator/budget/solar_Li/stage/LiI_4200_6910_kpno_solar_atlas_solar_kpno_kurucz2005_corrected_SYNTH_GRADED_ENGINE-A-3DNLTE_products.csv",
         "copied_to": "data/results/orchestrator/budget/solar_Li/stage/LiI_4200_6910_kpno_solar_atlas_solar_kpno_kurucz2005_corrected_SYNTH_GRADED_ENGINE-A-3DNLTE_products.csv",
-        "sha256": "8c81a21eb44ffc321f2bce7a97d9771aa37d63b72903a5b8151b32878068d122",
-        "artifact_mtime": "2026-12-14T14:46:29Z",
-        "ingested_at": "2026-12-14T14:46:47Z"
+        "sha256": "d9beaa351b85fb6bc6656824bc3c0b370230719d319623cf0dd5f19f4632711e",
+        "artifact_mtime": "2026-12-15T17:01:15Z",
+        "ingested_at": "2026-12-15T17:01:40Z"
       },
       "star": "solar",
-      "sigma_asplund": 0.0728709665141015,
-      "sigma_asplund_stat": 0.0284636217073531,
+      "sigma_asplund": 0.07330330068623463,
+      "sigma_asplund_stat": 0.0295528998830322,
       "sigma_asplund_syst": 0.0670820393249937,
       "sigma_asplund_basis": "Asplund, Amarsi & Grevesse 2021 Sect. 2.1: statistical (+) half the mean (<3D> - Holweger & Mueller 1974) (+) half the mean (3D - <3D>), per line from Scott+2015 I/II (+) NLTE (half the correction, floor 0.03); molecules: Amarsi+2021 compositional term instead of NLTE, trend term not priced; atomic data and observational terms not included",
       "publication_id": "Li-products-57f14a5080e7"
@@ -3870,7 +3870,7 @@
       "selector": "GRADED",
       "treatment": "ENGINE-A",
       "display": "Synth · 1D-NLTE · Amarsi",
-      "A": 0.944,
+      "A": 0.924,
       "sigma_stat": 0.01,
       "sigma_syst": 0.0013,
       "n_lines": 1,
@@ -3889,7 +3889,7 @@
           {
             "name": "measurement",
             "state": "MEASURED",
-            "sigma_dex": 0.0284636217073531,
+            "sigma_dex": 0.0295528998830322,
             "source": "Asplund+2021 Sect. 2.1: one or two lines -> statistical error from the goodness of the profile fit; each line's chi2-curvature sigma, rescaled to red_chi2 = 1",
             "evidence": {
               "method": "profile_likelihood",
@@ -4097,7 +4097,7 @@
         "required_extra": [],
         "covariance": [
           [
-            0.0008101777606993026,
+            0.0008733738914965246,
             0.0,
             0.0,
             0.0,
@@ -4191,25 +4191,25 @@
         "assumptions": "solar log g and [Fe/H] pinned; Teff allowance 1 K",
         "state": "COMPLETE",
         "holds": [],
-        "sigma_reported": 0.07288256143069688,
-        "sigma_measured_partial": 0.07288256143069688
+        "sigma_reported": 0.07331482722817073,
+        "sigma_measured_partial": 0.07331482722817073
       },
       "uncertainty_indicator_ids": [
         "pk_1eb01ff8488d"
       ],
       "grade": "Codex Grade",
-      "sigma_reported": 0.0728825614306968,
+      "sigma_reported": 0.0733148272281707,
       "provenance": {
         "host": "Mac",
         "path": "/Users/ryanschmitt/codex/rya740/data/results/orchestrator/budget/solar_Li/stage/LiI_4200_6910_kpno_solar_atlas_solar_kpno_kurucz2005_corrected_SYNTH_GRADED_ENGINE-A_products.csv",
         "copied_to": "data/results/orchestrator/budget/solar_Li/stage/LiI_4200_6910_kpno_solar_atlas_solar_kpno_kurucz2005_corrected_SYNTH_GRADED_ENGINE-A_products.csv",
-        "sha256": "917f026f1e0e71ea9c473ba13a311f8e8afcf0637150f6d03db2503c9d53bf2d",
-        "artifact_mtime": "2026-12-14T14:46:30Z",
-        "ingested_at": "2026-12-14T14:46:47Z"
+        "sha256": "0954bc35dba97e3b99eceb8a1a803273c399c0cac5023379c043b337c7f50562",
+        "artifact_mtime": "2026-12-15T17:01:16Z",
+        "ingested_at": "2026-12-15T17:01:40Z"
       },
       "star": "solar",
-      "sigma_asplund": 0.0728709665141015,
-      "sigma_asplund_stat": 0.0284636217073531,
+      "sigma_asplund": 0.07330330068623463,
+      "sigma_asplund_stat": 0.0295528998830322,
       "sigma_asplund_syst": 0.0670820393249937,
       "sigma_asplund_basis": "Asplund, Amarsi & Grevesse 2021 Sect. 2.1: statistical (+) half the mean (<3D> - Holweger & Mueller 1974) (+) half the mean (3D - <3D>), per line from Scott+2015 I/II (+) NLTE (half the correction, floor 0.03); molecules: Amarsi+2021 compositional term instead of NLTE, trend term not priced; atomic data and observational terms not included",
       "publication_id": "Li-products-2dcc560509ea"
@@ -4224,7 +4224,7 @@
       "selector": "SET-LI_AGSS21",
       "treatment": "1D-LTE",
       "display": "Synth · 1D-LTE",
-      "A": 0.977,
+      "A": 0.957,
       "sigma_stat": 0.01,
       "sigma_syst": 0.0013,
       "n_lines": 1,
@@ -4243,7 +4243,7 @@
           {
             "name": "measurement",
             "state": "MEASURED",
-            "sigma_dex": 0.0241456285103096,
+            "sigma_dex": 0.0251026237169986,
             "source": "Asplund+2021 Sect. 2.1: one or two lines -> statistical error from the goodness of the profile fit; each line's chi2-curvature sigma, rescaled to red_chi2 = 1",
             "evidence": {
               "method": "profile_likelihood",
@@ -4448,7 +4448,7 @@
         "required_extra": [],
         "covariance": [
           [
-            0.0005830113761578757,
+            0.0006301417174772206,
             0.0,
             0.0,
             0.0,
@@ -4524,25 +4524,25 @@
         "assumptions": "solar log g and [Fe/H] pinned; Teff allowance 1 K",
         "state": "COMPLETE",
         "holds": [],
-        "sigma_reported": 0.0646892678591888,
-        "sigma_measured_partial": 0.0646892678591888
+        "sigma_reported": 0.06505253044638018,
+        "sigma_measured_partial": 0.06505253044638018
       },
       "uncertainty_indicator_ids": [
         "pk_1eb01ff8488d"
       ],
       "grade": "Reference Grade",
-      "sigma_reported": 0.0646892678591888,
+      "sigma_reported": 0.0650525304463801,
       "provenance": {
         "host": "Mac",
         "path": "/Users/ryanschmitt/codex/rya740/data/results/orchestrator/budget/solar_Li/stage/LiI_4200_6910_kpno_solar_atlas_solar_kpno_molecfit_corrected_SYNTH_SET-LI_AGSS21_products.csv",
         "copied_to": "data/results/orchestrator/budget/solar_Li/stage/LiI_4200_6910_kpno_solar_atlas_solar_kpno_molecfit_corrected_SYNTH_SET-LI_AGSS21_products.csv",
-        "sha256": "680d316660dc2737aae896a5e85a06764a3d31c28bd0edd5a937462d6ed9200c",
-        "artifact_mtime": "2026-12-14T14:46:37Z",
-        "ingested_at": "2026-12-14T14:46:50Z"
+        "sha256": "9a2669e9053e9b2a5e15a2304adbd990cd11c69bc201146dd4afe41f5a271992",
+        "artifact_mtime": "2026-12-15T17:01:26Z",
+        "ingested_at": "2026-12-15T17:01:44Z"
       },
       "star": "solar",
-      "sigma_asplund": 0.07129524090819721,
-      "sigma_asplund_stat": 0.0241456285103096,
+      "sigma_asplund": 0.07162500762636763,
+      "sigma_asplund_stat": 0.0251026237169986,
       "sigma_asplund_syst": 0.0670820393249937,
       "sigma_asplund_basis": "Asplund, Amarsi & Grevesse 2021 Sect. 2.1: statistical (+) half the mean (<3D> - Holweger & Mueller 1974) (+) half the mean (3D - <3D>), per line from Scott+2015 I/II (+) NLTE (half the correction, floor 0.03); molecules: Amarsi+2021 compositional term instead of NLTE, trend term not priced; atomic data and observational terms not included",
       "publication_id": "Li-products-829260bfbdf2"
@@ -4557,7 +4557,7 @@
       "selector": "SET-LI_AGSS21",
       "treatment": "ENGINE-A-3DNLTE",
       "display": "Synth · 3D-NLTE · Amarsi",
-      "A": 0.957,
+      "A": 0.937,
       "sigma_stat": 0.01,
       "sigma_syst": 0.0013,
       "n_lines": 1,
@@ -4576,7 +4576,7 @@
           {
             "name": "measurement",
             "state": "MEASURED",
-            "sigma_dex": 0.0241456285103096,
+            "sigma_dex": 0.0251026237169986,
             "source": "Asplund+2021 Sect. 2.1: one or two lines -> statistical error from the goodness of the profile fit; each line's chi2-curvature sigma, rescaled to red_chi2 = 1",
             "evidence": {
               "method": "profile_likelihood",
@@ -4784,7 +4784,7 @@
         "required_extra": [],
         "covariance": [
           [
-            0.0005830113761578757,
+            0.0006301417174772206,
             0.0,
             0.0,
             0.0,
@@ -4878,25 +4878,25 @@
         "assumptions": "solar log g and [Fe/H] pinned; Teff allowance 1 K",
         "state": "COMPLETE",
         "holds": [],
-        "sigma_reported": 0.07130709204670932,
-        "sigma_measured_partial": 0.07130709204670932
+        "sigma_reported": 0.0716368042103863,
+        "sigma_measured_partial": 0.0716368042103863
       },
       "uncertainty_indicator_ids": [
         "pk_1eb01ff8488d"
       ],
       "grade": "Reference Grade",
-      "sigma_reported": 0.0713070920467093,
+      "sigma_reported": 0.0716368042103863,
       "provenance": {
         "host": "Mac",
         "path": "/Users/ryanschmitt/codex/rya740/data/results/orchestrator/budget/solar_Li/stage/LiI_4200_6910_kpno_solar_atlas_solar_kpno_molecfit_corrected_SYNTH_SET-LI_AGSS21_ENGINE-A-3DNLTE_products.csv",
         "copied_to": "data/results/orchestrator/budget/solar_Li/stage/LiI_4200_6910_kpno_solar_atlas_solar_kpno_molecfit_corrected_SYNTH_SET-LI_AGSS21_ENGINE-A-3DNLTE_products.csv",
-        "sha256": "53237267b31923a537352b001b1bbbe950edf203e1eba1024a9af337af45df38",
-        "artifact_mtime": "2026-12-14T14:46:38Z",
-        "ingested_at": "2026-12-14T14:46:50Z"
+        "sha256": "7ba56c8f03438320f4e8194d4b12a9988414864feef5aeb2bf9057c925c04808",
+        "artifact_mtime": "2026-12-15T17:01:27Z",
+        "ingested_at": "2026-12-15T17:01:44Z"
       },
       "star": "solar",
-      "sigma_asplund": 0.07129524090819721,
-      "sigma_asplund_stat": 0.0241456285103096,
+      "sigma_asplund": 0.07162500762636763,
+      "sigma_asplund_stat": 0.0251026237169986,
       "sigma_asplund_syst": 0.0670820393249937,
       "sigma_asplund_basis": "Asplund, Amarsi & Grevesse 2021 Sect. 2.1: statistical (+) half the mean (<3D> - Holweger & Mueller 1974) (+) half the mean (3D - <3D>), per line from Scott+2015 I/II (+) NLTE (half the correction, floor 0.03); molecules: Amarsi+2021 compositional term instead of NLTE, trend term not priced; atomic data and observational terms not included",
       "publication_id": "Li-products-f90dc612109d"
@@ -4911,7 +4911,7 @@
       "selector": "SET-LI_AGSS21",
       "treatment": "ENGINE-A",
       "display": "Synth · 1D-NLTE · Amarsi",
-      "A": 0.947,
+      "A": 0.927,
       "sigma_stat": 0.01,
       "sigma_syst": 0.0013,
       "n_lines": 1,
@@ -4930,7 +4930,7 @@
           {
             "name": "measurement",
             "state": "MEASURED",
-            "sigma_dex": 0.0241456285103096,
+            "sigma_dex": 0.0251026237169986,
             "source": "Asplund+2021 Sect. 2.1: one or two lines -> statistical error from the goodness of the profile fit; each line's chi2-curvature sigma, rescaled to red_chi2 = 1",
             "evidence": {
               "method": "profile_likelihood",
@@ -5138,7 +5138,7 @@
         "required_extra": [],
         "covariance": [
           [
-            0.0005830113761578757,
+            0.0006301417174772206,
             0.0,
             0.0,
             0.0,
@@ -5232,25 +5232,25 @@
         "assumptions": "solar log g and [Fe/H] pinned; Teff allowance 1 K",
         "state": "COMPLETE",
         "holds": [],
-        "sigma_reported": 0.07130709204670932,
-        "sigma_measured_partial": 0.07130709204670932
+        "sigma_reported": 0.0716368042103863,
+        "sigma_measured_partial": 0.0716368042103863
       },
       "uncertainty_indicator_ids": [
         "pk_1eb01ff8488d"
       ],
       "grade": "Reference Grade",
-      "sigma_reported": 0.0713070920467093,
+      "sigma_reported": 0.0716368042103863,
       "provenance": {
         "host": "Mac",
         "path": "/Users/ryanschmitt/codex/rya740/data/results/orchestrator/budget/solar_Li/stage/LiI_4200_6910_kpno_solar_atlas_solar_kpno_molecfit_corrected_SYNTH_SET-LI_AGSS21_ENGINE-A_products.csv",
         "copied_to": "data/results/orchestrator/budget/solar_Li/stage/LiI_4200_6910_kpno_solar_atlas_solar_kpno_molecfit_corrected_SYNTH_SET-LI_AGSS21_ENGINE-A_products.csv",
-        "sha256": "a367b14cf827ea867a09a6532a3924e7a6827f872d4dcdfa63a04e593beb1b9e",
-        "artifact_mtime": "2026-12-14T14:46:38Z",
-        "ingested_at": "2026-12-14T14:46:50Z"
+        "sha256": "5eac0524f8ad47880c07e0f3f6924790abb49e673ca15087a2d4d0ca027d557d",
+        "artifact_mtime": "2026-12-15T17:01:28Z",
+        "ingested_at": "2026-12-15T17:01:45Z"
       },
       "star": "solar",
-      "sigma_asplund": 0.07129524090819721,
-      "sigma_asplund_stat": 0.0241456285103096,
+      "sigma_asplund": 0.07162500762636763,
+      "sigma_asplund_stat": 0.0251026237169986,
       "sigma_asplund_syst": 0.0670820393249937,
       "sigma_asplund_basis": "Asplund, Amarsi & Grevesse 2021 Sect. 2.1: statistical (+) half the mean (<3D> - Holweger & Mueller 1974) (+) half the mean (3D - <3D>), per line from Scott+2015 I/II (+) NLTE (half the correction, floor 0.03); molecules: Amarsi+2021 compositional term instead of NLTE, trend term not priced; atomic data and observational terms not included",
       "publication_id": "Li-products-68c5c5933048"
@@ -5265,7 +5265,7 @@
       "selector": "GRADED",
       "treatment": "1D-LTE",
       "display": "Synth · 1D-LTE",
-      "A": 0.977,
+      "A": 0.957,
       "sigma_stat": 0.01,
       "sigma_syst": 0.0013,
       "n_lines": 1,
@@ -5284,7 +5284,7 @@
           {
             "name": "measurement",
             "state": "MEASURED",
-            "sigma_dex": 0.0241456285103096,
+            "sigma_dex": 0.0251026237169986,
             "source": "Asplund+2021 Sect. 2.1: one or two lines -> statistical error from the goodness of the profile fit; each line's chi2-curvature sigma, rescaled to red_chi2 = 1",
             "evidence": {
               "method": "profile_likelihood",
@@ -5489,7 +5489,7 @@
         "required_extra": [],
         "covariance": [
           [
-            0.0005830113761578757,
+            0.0006301417174772206,
             0.0,
             0.0,
             0.0,
@@ -5565,25 +5565,25 @@
         "assumptions": "solar log g and [Fe/H] pinned; Teff allowance 1 K",
         "state": "COMPLETE",
         "holds": [],
-        "sigma_reported": 0.0646892678591888,
-        "sigma_measured_partial": 0.0646892678591888
+        "sigma_reported": 0.06505253044638018,
+        "sigma_measured_partial": 0.06505253044638018
       },
       "uncertainty_indicator_ids": [
         "pk_1eb01ff8488d"
       ],
       "grade": "Codex Grade",
-      "sigma_reported": 0.0646892678591888,
+      "sigma_reported": 0.0650525304463801,
       "provenance": {
         "host": "Mac",
         "path": "/Users/ryanschmitt/codex/rya740/data/results/orchestrator/budget/solar_Li/stage/LiI_4200_6910_kpno_solar_atlas_solar_kpno_molecfit_corrected_SYNTH_GRADED_products.csv",
         "copied_to": "data/results/orchestrator/budget/solar_Li/stage/LiI_4200_6910_kpno_solar_atlas_solar_kpno_molecfit_corrected_SYNTH_GRADED_products.csv",
-        "sha256": "fff03d01e6c75dc5b44044ef74b44c1d8efc46bfa1da5430aaabe7c3d1000d5a",
-        "artifact_mtime": "2026-12-14T14:46:34Z",
-        "ingested_at": "2026-12-14T14:46:49Z"
+        "sha256": "80f71bcff08f348abbac13091b786d8b0728d109392a9c7df1f64dd3264db069",
+        "artifact_mtime": "2026-12-15T17:01:22Z",
+        "ingested_at": "2026-12-15T17:01:42Z"
       },
       "star": "solar",
-      "sigma_asplund": 0.07129524090819721,
-      "sigma_asplund_stat": 0.0241456285103096,
+      "sigma_asplund": 0.07162500762636763,
+      "sigma_asplund_stat": 0.0251026237169986,
       "sigma_asplund_syst": 0.0670820393249937,
       "sigma_asplund_basis": "Asplund, Amarsi & Grevesse 2021 Sect. 2.1: statistical (+) half the mean (<3D> - Holweger & Mueller 1974) (+) half the mean (3D - <3D>), per line from Scott+2015 I/II (+) NLTE (half the correction, floor 0.03); molecules: Amarsi+2021 compositional term instead of NLTE, trend term not priced; atomic data and observational terms not included",
       "publication_id": "Li-products-8d91e9a23ce6"
@@ -5598,7 +5598,7 @@
       "selector": "GRADED",
       "treatment": "ENGINE-A-3DNLTE",
       "display": "Synth · 3D-NLTE · Amarsi",
-      "A": 0.957,
+      "A": 0.937,
       "sigma_stat": 0.01,
       "sigma_syst": 0.0013,
       "n_lines": 1,
@@ -5617,7 +5617,7 @@
           {
             "name": "measurement",
             "state": "MEASURED",
-            "sigma_dex": 0.0241456285103096,
+            "sigma_dex": 0.0251026237169986,
             "source": "Asplund+2021 Sect. 2.1: one or two lines -> statistical error from the goodness of the profile fit; each line's chi2-curvature sigma, rescaled to red_chi2 = 1",
             "evidence": {
               "method": "profile_likelihood",
@@ -5825,7 +5825,7 @@
         "required_extra": [],
         "covariance": [
           [
-            0.0005830113761578757,
+            0.0006301417174772206,
             0.0,
             0.0,
             0.0,
@@ -5919,25 +5919,25 @@
         "assumptions": "solar log g and [Fe/H] pinned; Teff allowance 1 K",
         "state": "COMPLETE",
         "holds": [],
-        "sigma_reported": 0.07130709204670932,
-        "sigma_measured_partial": 0.07130709204670932
+        "sigma_reported": 0.0716368042103863,
+        "sigma_measured_partial": 0.0716368042103863
       },
       "uncertainty_indicator_ids": [
         "pk_1eb01ff8488d"
       ],
       "grade": "Codex Grade",
-      "sigma_reported": 0.0713070920467093,
+      "sigma_reported": 0.0716368042103863,
       "provenance": {
         "host": "Mac",
         "path": "/Users/ryanschmitt/codex/rya740/data/results/orchestrator/budget/solar_Li/stage/LiI_4200_6910_kpno_solar_atlas_solar_kpno_molecfit_corrected_SYNTH_GRADED_ENGINE-A-3DNLTE_products.csv",
         "copied_to": "data/results/orchestrator/budget/solar_Li/stage/LiI_4200_6910_kpno_solar_atlas_solar_kpno_molecfit_corrected_SYNTH_GRADED_ENGINE-A-3DNLTE_products.csv",
-        "sha256": "67f9fe6fed32ef5f82e66a3e9be1d6e9db8b1a23c438e4521fda96cfc41dee32",
-        "artifact_mtime": "2026-12-14T14:46:35Z",
-        "ingested_at": "2026-12-14T14:46:49Z"
+        "sha256": "c08f353585a353d21bdc4d4bd7530923fcd8ca055c578892fdbbce22df95d0a5",
+        "artifact_mtime": "2026-12-15T17:01:23Z",
+        "ingested_at": "2026-12-15T17:01:43Z"
       },
       "star": "solar",
-      "sigma_asplund": 0.07129524090819721,
-      "sigma_asplund_stat": 0.0241456285103096,
+      "sigma_asplund": 0.07162500762636763,
+      "sigma_asplund_stat": 0.0251026237169986,
       "sigma_asplund_syst": 0.0670820393249937,
       "sigma_asplund_basis": "Asplund, Amarsi & Grevesse 2021 Sect. 2.1: statistical (+) half the mean (<3D> - Holweger & Mueller 1974) (+) half the mean (3D - <3D>), per line from Scott+2015 I/II (+) NLTE (half the correction, floor 0.03); molecules: Amarsi+2021 compositional term instead of NLTE, trend term not priced; atomic data and observational terms not included",
       "publication_id": "Li-products-0807902637ab"
@@ -5952,7 +5952,7 @@
       "selector": "GRADED",
       "treatment": "ENGINE-A",
       "display": "Synth · 1D-NLTE · Amarsi",
-      "A": 0.947,
+      "A": 0.927,
       "sigma_stat": 0.01,
       "sigma_syst": 0.0013,
       "n_lines": 1,
@@ -5971,7 +5971,7 @@
           {
             "name": "measurement",
             "state": "MEASURED",
-            "sigma_dex": 0.0241456285103096,
+            "sigma_dex": 0.0251026237169986,
             "source": "Asplund+2021 Sect. 2.1: one or two lines -> statistical error from the goodness of the profile fit; each line's chi2-curvature sigma, rescaled to red_chi2 = 1",
             "evidence": {
               "method": "profile_likelihood",
@@ -6179,7 +6179,7 @@
         "required_extra": [],
         "covariance": [
           [
-            0.0005830113761578757,
+            0.0006301417174772206,
             0.0,
             0.0,
             0.0,
@@ -6273,31 +6273,31 @@
         "assumptions": "solar log g and [Fe/H] pinned; Teff allowance 1 K",
         "state": "COMPLETE",
         "holds": [],
-        "sigma_reported": 0.07130709204670932,
-        "sigma_measured_partial": 0.07130709204670932
+        "sigma_reported": 0.0716368042103863,
+        "sigma_measured_partial": 0.0716368042103863
       },
       "uncertainty_indicator_ids": [
         "pk_1eb01ff8488d"
       ],
       "grade": "Codex Grade",
-      "sigma_reported": 0.0713070920467093,
+      "sigma_reported": 0.0716368042103863,
       "provenance": {
         "host": "Mac",
         "path": "/Users/ryanschmitt/codex/rya740/data/results/orchestrator/budget/solar_Li/stage/LiI_4200_6910_kpno_solar_atlas_solar_kpno_molecfit_corrected_SYNTH_GRADED_ENGINE-A_products.csv",
         "copied_to": "data/results/orchestrator/budget/solar_Li/stage/LiI_4200_6910_kpno_solar_atlas_solar_kpno_molecfit_corrected_SYNTH_GRADED_ENGINE-A_products.csv",
-        "sha256": "5d7a4a3c5004573f921d0b98b6e62c7929ebc6593808604df18fe33af3e29bd9",
-        "artifact_mtime": "2026-12-14T14:46:35Z",
-        "ingested_at": "2026-12-14T14:46:49Z"
+        "sha256": "0b0e012abab9ae59ec6b41d5e197be797e3eb3a2a6d458d14e4fbbca1ae205b8",
+        "artifact_mtime": "2026-12-15T17:01:24Z",
+        "ingested_at": "2026-12-15T17:01:43Z"
       },
       "star": "solar",
-      "sigma_asplund": 0.07129524090819721,
-      "sigma_asplund_stat": 0.0241456285103096,
+      "sigma_asplund": 0.07162500762636763,
+      "sigma_asplund_stat": 0.0251026237169986,
       "sigma_asplund_syst": 0.0670820393249937,
       "sigma_asplund_basis": "Asplund, Amarsi & Grevesse 2021 Sect. 2.1: statistical (+) half the mean (<3D> - Holweger & Mueller 1974) (+) half the mean (3D - <3D>), per line from Scott+2015 I/II (+) NLTE (half the correction, floor 0.03); molecules: Amarsi+2021 compositional term instead of NLTE, trend term not priced; atomic data and observational terms not included",
       "publication_id": "Li-products-153ce191f5ae"
     }
   ],
-  "body_html": "<p class=\"fe-anchor\">Solar lithium: 0.957 &plusmn; 0.071</p><p class=\"fe-anchor-reference\">Asplund, Amarsi &amp; Grevesse 2021: 0.96 &plusmn; 0.06 &nbsp;&middot;&nbsp; this measurement -0.003 dex</p><p>Measured the way Asplund, Amarsi &amp; Grevesse (2021) measure it: the Asplund et al. 2021 line set (Wang et al. 2021: the Li I 6707 doublet), one line measured on one spectrum.</p><ul class=\"fe-anchor-families\"><li>Li I: 0.957 &plusmn; 0.071 &middot; Kitt Peak (1984, molecfit) &middot; VIS &middot; Li I · Asplund et al. 2021 line · 3D NLTE (Amarsi)</li></ul><section class=\"fe-section\"><h2>Highlighted Products</h2><div class=\"fe-highlights\"><article class=\"fe-highlight-visible\" data-highlight-product=\"Li-products-f90dc612109d\"><h3>VIS</h3><strong>0.957 ± 0.071</strong><p>Li I · Asplund et al. 2021 line · 3D NLTE (Amarsi) · Kitt Peak (1984, molecfit) · Reference Grade</p></article></div></section><section class=\"fe-section\"><h2>Line grades</h2><p class=\"product-section-intro\">Every product is measured on one of three grades of spectral lines and the grades are never mixed in one number.</p><div class=\"appendix-table-panel appendix-table-panel--grades\"><p class=\"appendix-table-hint\" id=\"grades-table-hint\">Scroll horizontally to read all columns &middot; focus the table and use the arrow keys</p><div class=\"appendix-table-scroll\" role=\"region\" tabindex=\"0\" aria-label=\"Line grades\" aria-describedby=\"grades-table-hint\"><table class=\"appendix-table appendix-table--grades\"><caption>Line grades</caption><thead><tr><th scope=\"col\">Grade</th><th scope=\"col\">What it means</th><th scope=\"col\">This element</th></tr></thead><tbody><tr data-grade=\"reference\"><th scope=\"row\">Reference Grade</th><td>lines from a published solar line set (Asplund et al. 2021 and similar), measured with the oscillator strengths the authors used</td><td>9 products -- Li I · Asplund et al. 2021 line</td></tr><tr data-grade=\"codex\"><th scope=\"row\">Codex Grade</th><td>lines chosen by the Codex whose oscillator strength carries a published uncertainty (laboratory measurement, NIST accuracy class A-C, or the paper's own stated error), between 5% and 60% deep</td><td>9 products -- Li I · Codex-graded lines</td></tr><tr data-grade=\"deep\"><th scope=\"row\">Deep Grade</th><td>the same oscillator-strength rule on lines deeper than 60% -- stronger lines, more sensitive to damping and the model atmosphere</td><td>none for the Sun: every line in this grade is excluded as saturated or an outlier (see Excluded lines)</td></tr></tbody></table></div></div></section><section class=\"product-section\"><h2>Error-bar Forest Plot</h2><div class=\"product-forest\"><div class=\"product-forest-inner\"><div class=\"forest-band\">VIS</div><div class=\"forest-instrument\">HARPS</div><div class=\"forest\" data-product-id=\"Li-products-ae1a1b3a1580\" data-selector=\"SET-LI_AGSS21\" data-line-set=\"\"><span class=\"forest-label\">Li I · Asplund et al. 2021 line · 1D LTE<small>Reference Grade · 1 line</small></span><span class=\"track\"><i class=\"ref\" style=\"left:18.462316%;width:37.632777%\"></i><i class=\"refline\" style=\"left:37.278705%\"></i><i class=\"cmpband\" title=\"Lodders, Bergemann &amp; Palme 2025\" style=\"left:34.142640%;width:56.449166%\"></i><i class=\"cmp\" style=\"left:62.367223%\"></i><i class=\"bar\" style=\"left:20.985662%;width:51.402474%\"></i><i class=\"dot\" style=\"left:46.686899%\"></i></span><span class=\"forest-value\">0.990<small>±0.082</small></span></div><div class=\"forest\" data-product-id=\"Li-products-7bcf6c7cadf8\" data-selector=\"SET-LI_AGSS21\" data-line-set=\"\"><span class=\"forest-label\">Li I · Asplund et al. 2021 line · 3D NLTE (Amarsi)<small>Reference Grade · 1 line</small></span><span class=\"track\"><i class=\"ref\" style=\"left:18.462316%;width:37.632777%\"></i><i class=\"refline\" style=\"left:37.278705%\"></i><i class=\"cmpband\" title=\"Lodders, Bergemann &amp; Palme 2025\" style=\"left:34.142640%;width:56.449166%\"></i><i class=\"cmp\" style=\"left:62.367223%\"></i><i class=\"bar\" style=\"left:14.713533%;width:51.402474%\"></i><i class=\"dot\" style=\"left:40.414770%\"></i></span><span class=\"forest-value\">0.970<small>±0.082</small></span></div><div class=\"forest\" data-product-id=\"Li-products-da007ddf2653\" data-selector=\"SET-LI_AGSS21\" data-line-set=\"\"><span class=\"forest-label\">Li I · Asplund et al. 2021 line · 1D NLTE (Amarsi)<small>Reference Grade · 1 line</small></span><span class=\"track\"><i class=\"ref\" style=\"left:18.462316%;width:37.632777%\"></i><i class=\"refline\" style=\"left:37.278705%\"></i><i class=\"cmpband\" title=\"Lodders, Bergemann &amp; Palme 2025\" style=\"left:34.142640%;width:56.449166%\"></i><i class=\"cmp\" style=\"left:62.367223%\"></i><i class=\"bar\" style=\"left:11.577468%;width:51.402474%\"></i><i class=\"dot\" style=\"left:37.278705%\"></i></span><span class=\"forest-value\">0.960<small>±0.082</small></span></div><div class=\"forest\" data-product-id=\"Li-products-8f95e5e5e699\" data-selector=\"GRADED\" data-line-set=\"\"><span class=\"forest-label\">Li I · Codex-graded lines · 1D LTE<small>Codex Grade · 1 line</small></span><span class=\"track\"><i class=\"ref\" style=\"left:18.462316%;width:37.632777%\"></i><i class=\"refline\" style=\"left:37.278705%\"></i><i class=\"cmpband\" title=\"Lodders, Bergemann &amp; Palme 2025\" style=\"left:34.142640%;width:56.449166%\"></i><i class=\"cmp\" style=\"left:62.367223%\"></i><i class=\"bar\" style=\"left:20.985662%;width:51.402474%\"></i><i class=\"dot\" style=\"left:46.686899%\"></i></span><span class=\"forest-value\">0.990<small>±0.082</small></span></div><div class=\"forest\" data-product-id=\"Li-products-6c1201e842a5\" data-selector=\"GRADED\" data-line-set=\"\"><span class=\"forest-label\">Li I · Codex-graded lines · 3D NLTE (Amarsi)<small>Codex Grade · 1 line</small></span><span class=\"track\"><i class=\"ref\" style=\"left:18.462316%;width:37.632777%\"></i><i class=\"refline\" style=\"left:37.278705%\"></i><i class=\"cmpband\" title=\"Lodders, Bergemann &amp; Palme 2025\" style=\"left:34.142640%;width:56.449166%\"></i><i class=\"cmp\" style=\"left:62.367223%\"></i><i class=\"bar\" style=\"left:14.713533%;width:51.402474%\"></i><i class=\"dot\" style=\"left:40.414770%\"></i></span><span class=\"forest-value\">0.970<small>±0.082</small></span></div><div class=\"forest\" data-product-id=\"Li-products-8cf0c09fc25e\" data-selector=\"GRADED\" data-line-set=\"\"><span class=\"forest-label\">Li I · Codex-graded lines · 1D NLTE (Amarsi)<small>Codex Grade · 1 line</small></span><span class=\"track\"><i class=\"ref\" style=\"left:18.462316%;width:37.632777%\"></i><i class=\"refline\" style=\"left:37.278705%\"></i><i class=\"cmpband\" title=\"Lodders, Bergemann &amp; Palme 2025\" style=\"left:34.142640%;width:56.449166%\"></i><i class=\"cmp\" style=\"left:62.367223%\"></i><i class=\"bar\" style=\"left:11.577468%;width:51.402474%\"></i><i class=\"dot\" style=\"left:37.278705%\"></i></span><span class=\"forest-value\">0.960<small>±0.082</small></span></div><div class=\"forest-instrument\">Kitt Peak (Kurucz 2005)</div><div class=\"forest\" data-product-id=\"Li-products-e82819a61a81\" data-selector=\"SET-LI_AGSS21\" data-line-set=\"\"><span class=\"forest-label\">Li I · Asplund et al. 2021 line · 1D LTE<small>Reference Grade · 1 line</small></span><span class=\"track\"><i class=\"ref\" style=\"left:18.462316%;width:37.632777%\"></i><i class=\"refline\" style=\"left:37.278705%\"></i><i class=\"cmpband\" title=\"Lodders, Bergemann &amp; Palme 2025\" style=\"left:34.142640%;width:56.449166%\"></i><i class=\"cmp\" style=\"left:62.367223%\"></i><i class=\"bar\" style=\"left:18.816389%;width:45.705614%\"></i><i class=\"dot\" style=\"left:41.669196%\"></i></span><span class=\"forest-value\">0.974<small>±0.073</small></span></div><div class=\"forest\" data-product-id=\"Li-products-829332f2db59\" data-selector=\"SET-LI_AGSS21\" data-line-set=\"\"><span class=\"forest-label\">Li I · Asplund et al. 2021 line · 3D NLTE (Amarsi)<small>Reference Grade · 1 line</small></span><span class=\"track\"><i class=\"ref\" style=\"left:18.462316%;width:37.632777%\"></i><i class=\"refline\" style=\"left:37.278705%\"></i><i class=\"cmpband\" title=\"Lodders, Bergemann &amp; Palme 2025\" style=\"left:34.142640%;width:56.449166%\"></i><i class=\"cmp\" style=\"left:62.367223%\"></i><i class=\"bar\" style=\"left:12.544259%;width:45.705614%\"></i><i class=\"dot\" style=\"left:35.397066%\"></i></span><span class=\"forest-value\">0.954<small>±0.073</small></span></div><div class=\"forest\" data-product-id=\"Li-products-b84c8dea0a04\" data-selector=\"SET-LI_AGSS21\" data-line-set=\"\"><span class=\"forest-label\">Li I · Asplund et al. 2021 line · 1D NLTE (Amarsi)<small>Reference Grade · 1 line</small></span><span class=\"track\"><i class=\"ref\" style=\"left:18.462316%;width:37.632777%\"></i><i class=\"refline\" style=\"left:37.278705%\"></i><i class=\"cmpband\" title=\"Lodders, Bergemann &amp; Palme 2025\" style=\"left:34.142640%;width:56.449166%\"></i><i class=\"cmp\" style=\"left:62.367223%\"></i><i class=\"bar\" style=\"left:9.408194%;width:45.705614%\"></i><i class=\"dot\" style=\"left:32.261001%\"></i></span><span class=\"forest-value\">0.944<small>±0.073</small></span></div><div class=\"forest\" data-product-id=\"Li-products-d3614ccbcdf0\" data-selector=\"GRADED\" data-line-set=\"\"><span class=\"forest-label\">Li I · Codex-graded lines · 1D LTE<small>Codex Grade · 1 line</small></span><span class=\"track\"><i class=\"ref\" style=\"left:18.462316%;width:37.632777%\"></i><i class=\"refline\" style=\"left:37.278705%\"></i><i class=\"cmpband\" title=\"Lodders, Bergemann &amp; Palme 2025\" style=\"left:34.142640%;width:56.449166%\"></i><i class=\"cmp\" style=\"left:62.367223%\"></i><i class=\"bar\" style=\"left:18.816389%;width:45.705614%\"></i><i class=\"dot\" style=\"left:41.669196%\"></i></span><span class=\"forest-value\">0.974<small>±0.073</small></span></div><div class=\"forest\" data-product-id=\"Li-products-57f14a5080e7\" data-selector=\"GRADED\" data-line-set=\"\"><span class=\"forest-label\">Li I · Codex-graded lines · 3D NLTE (Amarsi)<small>Codex Grade · 1 line</small></span><span class=\"track\"><i class=\"ref\" style=\"left:18.462316%;width:37.632777%\"></i><i class=\"refline\" style=\"left:37.278705%\"></i><i class=\"cmpband\" title=\"Lodders, Bergemann &amp; Palme 2025\" style=\"left:34.142640%;width:56.449166%\"></i><i class=\"cmp\" style=\"left:62.367223%\"></i><i class=\"bar\" style=\"left:12.544259%;width:45.705614%\"></i><i class=\"dot\" style=\"left:35.397066%\"></i></span><span class=\"forest-value\">0.954<small>±0.073</small></span></div><div class=\"forest\" data-product-id=\"Li-products-2dcc560509ea\" data-selector=\"GRADED\" data-line-set=\"\"><span class=\"forest-label\">Li I · Codex-graded lines · 1D NLTE (Amarsi)<small>Codex Grade · 1 line</small></span><span class=\"track\"><i class=\"ref\" style=\"left:18.462316%;width:37.632777%\"></i><i class=\"refline\" style=\"left:37.278705%\"></i><i class=\"cmpband\" title=\"Lodders, Bergemann &amp; Palme 2025\" style=\"left:34.142640%;width:56.449166%\"></i><i class=\"cmp\" style=\"left:62.367223%\"></i><i class=\"bar\" style=\"left:9.408194%;width:45.705614%\"></i><i class=\"dot\" style=\"left:32.261001%\"></i></span><span class=\"forest-value\">0.944<small>±0.073</small></span></div><div class=\"forest-instrument\">Kitt Peak (1984, molecfit)</div><div class=\"forest\" data-product-id=\"Li-products-829260bfbdf2\" data-selector=\"SET-LI_AGSS21\" data-line-set=\"\"><span class=\"forest-label\">Li I · Asplund et al. 2021 line · 1D LTE<small>Reference Grade · 1 line</small></span><span class=\"track\"><i class=\"ref\" style=\"left:18.462316%;width:37.632777%\"></i><i class=\"refline\" style=\"left:37.278705%\"></i><i class=\"cmpband\" title=\"Lodders, Bergemann &amp; Palme 2025\" style=\"left:34.142640%;width:56.449166%\"></i><i class=\"cmp\" style=\"left:62.367223%\"></i><i class=\"bar\" style=\"left:20.251366%;width:44.717298%\"></i><i class=\"dot\" style=\"left:42.610015%\"></i></span><span class=\"forest-value\">0.977<small>±0.071</small></span></div><div class=\"forest\" data-product-id=\"Li-products-f90dc612109d\" data-selector=\"SET-LI_AGSS21\" data-line-set=\"\"><span class=\"forest-label\">Li I · Asplund et al. 2021 line · 3D NLTE (Amarsi)<small>Reference Grade · 1 line</small></span><span class=\"track\"><i class=\"ref\" style=\"left:18.462316%;width:37.632777%\"></i><i class=\"refline\" style=\"left:37.278705%\"></i><i class=\"cmpband\" title=\"Lodders, Bergemann &amp; Palme 2025\" style=\"left:34.142640%;width:56.449166%\"></i><i class=\"cmp\" style=\"left:62.367223%\"></i><i class=\"bar\" style=\"left:13.979236%;width:44.717298%\"></i><i class=\"dot\" style=\"left:36.337885%\"></i></span><span class=\"forest-value\">0.957<small>±0.071</small></span></div><div class=\"forest\" data-product-id=\"Li-products-68c5c5933048\" data-selector=\"SET-LI_AGSS21\" data-line-set=\"\"><span class=\"forest-label\">Li I · Asplund et al. 2021 line · 1D NLTE (Amarsi)<small>Reference Grade · 1 line</small></span><span class=\"track\"><i class=\"ref\" style=\"left:18.462316%;width:37.632777%\"></i><i class=\"refline\" style=\"left:37.278705%\"></i><i class=\"cmpband\" title=\"Lodders, Bergemann &amp; Palme 2025\" style=\"left:34.142640%;width:56.449166%\"></i><i class=\"cmp\" style=\"left:62.367223%\"></i><i class=\"bar\" style=\"left:10.843171%;width:44.717298%\"></i><i class=\"dot\" style=\"left:33.201821%\"></i></span><span class=\"forest-value\">0.947<small>±0.071</small></span></div><div class=\"forest\" data-product-id=\"Li-products-8d91e9a23ce6\" data-selector=\"GRADED\" data-line-set=\"\"><span class=\"forest-label\">Li I · Codex-graded lines · 1D LTE<small>Codex Grade · 1 line</small></span><span class=\"track\"><i class=\"ref\" style=\"left:18.462316%;width:37.632777%\"></i><i class=\"refline\" style=\"left:37.278705%\"></i><i class=\"cmpband\" title=\"Lodders, Bergemann &amp; Palme 2025\" style=\"left:34.142640%;width:56.449166%\"></i><i class=\"cmp\" style=\"left:62.367223%\"></i><i class=\"bar\" style=\"left:20.251366%;width:44.717298%\"></i><i class=\"dot\" style=\"left:42.610015%\"></i></span><span class=\"forest-value\">0.977<small>±0.071</small></span></div><div class=\"forest\" data-product-id=\"Li-products-0807902637ab\" data-selector=\"GRADED\" data-line-set=\"\"><span class=\"forest-label\">Li I · Codex-graded lines · 3D NLTE (Amarsi)<small>Codex Grade · 1 line</small></span><span class=\"track\"><i class=\"ref\" style=\"left:18.462316%;width:37.632777%\"></i><i class=\"refline\" style=\"left:37.278705%\"></i><i class=\"cmpband\" title=\"Lodders, Bergemann &amp; Palme 2025\" style=\"left:34.142640%;width:56.449166%\"></i><i class=\"cmp\" style=\"left:62.367223%\"></i><i class=\"bar\" style=\"left:13.979236%;width:44.717298%\"></i><i class=\"dot\" style=\"left:36.337885%\"></i></span><span class=\"forest-value\">0.957<small>±0.071</small></span></div><div class=\"forest\" data-product-id=\"Li-products-153ce191f5ae\" data-selector=\"GRADED\" data-line-set=\"\"><span class=\"forest-label\">Li I · Codex-graded lines · 1D NLTE (Amarsi)<small>Codex Grade · 1 line</small></span><span class=\"track\"><i class=\"ref\" style=\"left:18.462316%;width:37.632777%\"></i><i class=\"refline\" style=\"left:37.278705%\"></i><i class=\"cmpband\" title=\"Lodders, Bergemann &amp; Palme 2025\" style=\"left:34.142640%;width:56.449166%\"></i><i class=\"cmp\" style=\"left:62.367223%\"></i><i class=\"bar\" style=\"left:10.843171%;width:44.717298%\"></i><i class=\"dot\" style=\"left:33.201821%\"></i></span><span class=\"forest-value\">0.947<small>±0.071</small></span></div><p class=\"forest-reference-note\">Green band: Asplund, Amarsi &amp; Grevesse 2021 photospheric reference, A(Li) = 0.96 &plusmn; 0.06, drawn behind every row. Yellow band: Lodders, Bergemann &amp; Palme 2025, 1.04 &plusmn; 0.09 (photosphere).</p><div class=\"axis\"><span></span><span class=\"ticks\"><span class=\"tick\" style=\"left:0%\">0.84</span><span class=\"tick\" style=\"left:25%\">0.92</span><span class=\"tick\" style=\"left:50%\">1.00</span><span class=\"tick\" style=\"left:75%\">1.08</span><span class=\"tick\" style=\"left:100%\">1.16</span></span><span class=\"forest-value\">A(Li) dex</span></div></div></div><p class=\"product-section-intro\"><strong>How to read this forest.</strong> Each row is one independent product, preserving its band, holding, engine, indicator and line set. Engines and indicator families are never averaged. Each bar is the uncertainty as Asplund et al. 2021 quote it: line-to-line scatter, the 3D-model term and the NLTE term (at least 0.03 dex). For a molecule the NLTE term is replaced by its dependence on the other element, and the 3D term comes from the 3D-to-1D difference Amarsi et al. 2021 publish for the same band. Atomic-data and observational terms are not in the bar, as in Asplund; they stay in the full error budget attached to the row. Grades describe the supplied line-pool provenance, not engine quality; evaluated theoretical CNO oscillator strengths are not relabelled as laboratory evidence. Quarantined, failed and unconstrained fits have no abundance mark. Experimental products remain explicitly not adopted. Literature references provide context, never tuning targets.</p></section><section class=\"fe-section\"><h2>How this was measured</h2><p class=\"product-section-intro\">Every lithium value on this page comes from fitting synthetic spectra to the observed solar spectrum, line by line or band by band, with the lithium abundance as the free parameter. The synthesis includes the atomic lines and the molecular opacity in every window, so blended absorption is modelled rather than attributed to the line being measured. The continuum is placed locally around every line by comparing the observation with the synthesis on its own highest pixels, and ground-based spectra are telluric-corrected across their full range.</p><p class=\"product-section-intro\">Each indicator is measured independently on each solar spectrum and reported separately; nothing is averaged across indicators or instruments. Where a 3D or NLTE correction is published for the lines, it is applied as its own product (1D-LTE, 1D-NLTE and 3D-NLTE are separate rows). Every value carries a full uncertainty budget: fit, line strengths, microturbulence, continuum, fit window, model atmosphere, telluric residual, and the spread between spectra, each measured by refitting with that one input changed. The headline at the top is the Asplund-grade product: a published line set, the most complete treatment, then the most lines.</p><div class=\"appendix-table-panel appendix-table-panel--measurement\"><p class=\"appendix-table-hint\" id=\"measurement-table-hint\">Scroll horizontally to read all columns &middot; focus the table and use the arrow keys</p><div class=\"appendix-table-scroll\" role=\"region\" tabindex=\"0\" aria-label=\"Measurement summary\" aria-describedby=\"measurement-table-hint\"><table class=\"appendix-table appendix-table--measurement\"><caption>Measurement summary</caption><thead><tr><th scope=\"col\">Band</th><th scope=\"col\">What was measured</th><th scope=\"col\">Solar spectra</th><th scope=\"col\">Treatments</th><th scope=\"col\">Lines</th><th scope=\"col\">Result A(Li)</th><th scope=\"col\">Largest uncertainty terms (dex)</th></tr></thead><tbody><tr><th scope=\"row\">VIS</th><td>Li I · Codex-graded lines</td><td>HARPS, Kitt Peak (1984, molecfit), Kitt Peak (Kurucz 2005)</td><td>1D-LTE, 1D-NLTE, 3D-NLTE</td><td class=\"num\">1</td><td class=\"num\">0.954–0.970 <small>(3D-NLTE)</small></td><td>model atmosphere 0.06, NLTE / 3D correction 0.03</td></tr><tr><th scope=\"row\">VIS</th><td>Li I · Asplund et al. 2021 line</td><td>HARPS, Kitt Peak (1984, molecfit), Kitt Peak (Kurucz 2005)</td><td>1D-LTE, 1D-NLTE, 3D-NLTE</td><td class=\"num\">1</td><td class=\"num\">0.954–0.970 <small>(3D-NLTE)</small></td><td>model atmosphere 0.06, NLTE / 3D correction 0.03</td></tr></tbody></table></div></div></section><section class=\"fe-section\"><h2>Solar lithium context</h2><p>Lithium is measured from a single feature: the neutral Li I resonance doublet at 6707.8 Å. It is very weak in the Sun, only about 1 percent deep, because the Sun has destroyed most of its original lithium; the abundance in meteorites is about 200 times higher, and the two are not compared here. The feature sits on top of several weak lines of other elements, mostly iron, so it is measured by fitting a full synthetic spectrum of the region rather than by measuring its width. The oscillator strengths of the two doublet components come from laboratory and theoretical work with very small uncertainties (NIST grade AAA). We tested whether the line is really there by fitting the same spectra with no lithium at all; the fit gets clearly worse on every spectrum, so this is a measured value and not an upper limit. The 1D non-LTE values come from the Amarsi et al. 2020 lithium departure grid run through PySME: for this line in the Sun it lowers the abundance by 0.03 dex, close to the 0.04 dex Wang et al. 2021 find. An older model atom (Lind et al. 2009) gives a small correction of the opposite sign; Wang et al. trace the difference to an opacity source the older atom left out. The 3D non-LTE values add the correction Wang et al. 2021 published for this line in the Sun (-0.02 dex); lithium has no model atom in our own 3D engines yet. A different family of 3D solar models (CO5BOLD, Harutyunyan et al. 2018) gives +0.10 dex for the same step, and nobody has yet shown which is right. Following Asplund et al. 2021, we count half of that 0.12 dex disagreement in the uncertainty, which is why the error bar is 0.07 dex. Every published study of this line also adjusts the weak lines that overlap it, so we did the same with our own engine: we let the iron, carbon, nitrogen, oxygen, silicon and vanadium abundances float while fitting lithium, without changing any line strengths. Lithium moved by less than 0.01 dex on the Kitt Peak spectra (0.03 dex on HARPS), much as Harutyunyan et al. found, so the value stands. The blend lists other authors used lower it by 0.04 to 0.06 dex, almost all through one silicon line at 6708.0 Å that is in their lists but not in ours, and whose identification is itself in doubt. Treating all the lithium as the heavier isotope lowers it by 0.02 dex. We also fitted every other lithium line listed by NIST, 28 of them from 4600 Å to 2.4 microns, on every solar spectrum we hold, including all six CRIRES+ infrared settings. None of them is detected. The best of them only shows that the abundance is below 2.4 (the line at 6104 Å); in the infrared the best limit is 4.4, far above the real value. A few infrared fits did find something, but at lithium abundances a thousand times too high: they had fitted leftover absorption from the Earth's atmosphere or other lines, and they are excluded. So the 6707 Å doublet is the only lithium line that carries information in the Sun.</p><p><a href=\"https://github.com/damienabraxas/exoplanetcodex/blob/14e69bb7df7ba8e26489bd3347596fdde5db1f84/data/reference/line_sets/REGISTRY.csv\">Published line sets</a> · <a href=\"https://github.com/damienabraxas/exoplanetcodex/blob/14e69bb7df7ba8e26489bd3347596fdde5db1f84/data/reference/gf_error_model.csv\">gf uncertainty model</a> · <a href=\"/method/\">Methodology</a></p></section><section class=\"fe-section\"><h2>Download the evidence</h2><p><a download href=\"/assets/docs/appendices/solar_li_appendix.pdf\">Download PDF — Solar Li appendix</a></p><ul><li><a download href=\"/assets/data/cno-publication/Li/Li.json\">Source feed — includes quarantined fit outputs, not adopted abundances</a></li><li><a download href=\"/assets/data/cno-publication/Li/visibility.json\">Complete product visibility audit</a></li><li><a download href=\"/assets/data/cno-publication/Li/report.json\">Shared website/PDF report</a></li><li><a download href=\"/assets/data/cno-publication/Li/manifest.json\">Reproducibility manifest</a></li><li><a download href=\"/assets/data/cno-publication/Li/references.json\">Complete references and product-to-source bindings</a></li></ul></section><section class=\"fe-section\"><h2>Reproducibility</h2><p>Generated from the pinned science snapshot. Source commit <code>14e69bb7df7ba8e26489bd3347596fdde5db1f84</code><br>Feed Li.json v1.42 · updated 2026-12-14T14:46:52Z<br>Generated 2026-12-14T07:48:12-07:00 (source commit timestamp)<br>Feed SHA-256 <code>cef5e8695ae1646f727a76d5f652bd877a1b33e9f1d2dcc460fae1e1a7efd35f</code><br>Generator scripts/generate_cno_publication.py v1.0.0</p><p><a href=\"https://github.com/damienabraxas/exoplanetcodex/blob/14e69bb7df7ba8e26489bd3347596fdde5db1f84/data/products/solar/Li.json\">Pinned scientific source</a></p></section><section class=\"fe-section\"><h2>References / Data &amp; Model Sources</h2><p>Sources are separated by their role. Registered grid lineage and quarantined diagnostics do not imply an adopted abundance or an applied correction.</p><p>See the source notes for the distinction between reference lineage and the treatment actually recorded in each feed entry.</p><details><summary>Science and provenance source notes</summary><p><strong>Solar abundance and indicator analyses.</strong> Solar Li comparison literature; not an adopted Codex abundance. Sources: <a href=\"#ref-asplund2021\">[1]</a>, <a href=\"#ref-lodders2025\">[2]</a>.</p><p><strong>Solar abundance and indicator analyses.</strong> Published line set LI_AGSS21 (the line selection). Sources: <a href=\"#ref-wang2021_li\">[3]</a>.</p><p><strong>Atomic data and gf authorities.</strong> Li I oscillator strengths of this pool, as the product&#x27;s own uncertainty budget records them (with their lineage). Sources: <a href=\"#ref-nist_asd\">[4]</a>.</p><p><strong>Model and grid sources.</strong> Feed treatment: 1D-LTE synthesis (Turbospectrum); no NLTE/3D correction claimed. Sources: <a href=\"#ref-gerber2023\">[5]</a>.</p><p><strong>Model and grid sources.</strong> Cited solar abundance differences from the published model columns, applied additively to our LTE fits; not a new in-transfer 3D calculation. Baseline atmosphere: A_1d_lte Sources: <a href=\"#ref-wang2021_li\">[3]</a>.</p><p><strong>Model and grid sources.</strong> Feed treatment: 1D NLTE, per-line correction from the Amarsi 2020 GALAH departure grid via PySME (data/nlte_grids/Li_Amarsi2020_PySME.csv). Sources: <a href=\"#ref-amarsi2020_galah\">[6]</a>.</p></details><details><summary>Product-to-source index</summary><ul><li>VIS · HARPS · Li I · Asplund et al. 2021 line · 1D LTE · <a href=\"#ref-asplund2021\">[1]</a>, <a href=\"#ref-lodders2025\">[2]</a>, <a href=\"#ref-wang2021_li\">[3]</a>, <a href=\"#ref-nist_asd\">[4]</a>, <a href=\"#ref-gerber2023\">[5]</a> <small><code>Li-products-ae1a1b3a1580</code></small></li><li>VIS · HARPS · Li I · Asplund et al. 2021 line · 3D NLTE (Amarsi) · <a href=\"#ref-asplund2021\">[1]</a>, <a href=\"#ref-lodders2025\">[2]</a>, <a href=\"#ref-wang2021_li\">[3]</a>, <a href=\"#ref-nist_asd\">[4]</a> <small><code>Li-products-7bcf6c7cadf8</code></small></li><li>VIS · HARPS · Li I · Asplund et al. 2021 line · 1D NLTE (Amarsi) · <a href=\"#ref-asplund2021\">[1]</a>, <a href=\"#ref-lodders2025\">[2]</a>, <a href=\"#ref-wang2021_li\">[3]</a>, <a href=\"#ref-nist_asd\">[4]</a>, <a href=\"#ref-amarsi2020_galah\">[6]</a> <small><code>Li-products-da007ddf2653</code></small></li><li>VIS · HARPS · Li I · Codex-graded lines · 1D LTE · <a href=\"#ref-asplund2021\">[1]</a>, <a href=\"#ref-lodders2025\">[2]</a>, <a href=\"#ref-nist_asd\">[4]</a>, <a href=\"#ref-gerber2023\">[5]</a> <small><code>Li-products-8f95e5e5e699</code></small></li><li>VIS · HARPS · Li I · Codex-graded lines · 3D NLTE (Amarsi) · <a href=\"#ref-asplund2021\">[1]</a>, <a href=\"#ref-lodders2025\">[2]</a>, <a href=\"#ref-nist_asd\">[4]</a>, <a href=\"#ref-wang2021_li\">[3]</a> <small><code>Li-products-6c1201e842a5</code></small></li><li>VIS · HARPS · Li I · Codex-graded lines · 1D NLTE (Amarsi) · <a href=\"#ref-asplund2021\">[1]</a>, <a href=\"#ref-lodders2025\">[2]</a>, <a href=\"#ref-nist_asd\">[4]</a>, <a href=\"#ref-amarsi2020_galah\">[6]</a> <small><code>Li-products-8cf0c09fc25e</code></small></li><li>VIS · Kitt Peak (Kurucz 2005) · Li I · Asplund et al. 2021 line · 1D LTE · <a href=\"#ref-asplund2021\">[1]</a>, <a href=\"#ref-lodders2025\">[2]</a>, <a href=\"#ref-wang2021_li\">[3]</a>, <a href=\"#ref-nist_asd\">[4]</a>, <a href=\"#ref-gerber2023\">[5]</a> <small><code>Li-products-e82819a61a81</code></small></li><li>VIS · Kitt Peak (Kurucz 2005) · Li I · Asplund et al. 2021 line · 3D NLTE (Amarsi) · <a href=\"#ref-asplund2021\">[1]</a>, <a href=\"#ref-lodders2025\">[2]</a>, <a href=\"#ref-wang2021_li\">[3]</a>, <a href=\"#ref-nist_asd\">[4]</a> <small><code>Li-products-829332f2db59</code></small></li><li>VIS · Kitt Peak (Kurucz 2005) · Li I · Asplund et al. 2021 line · 1D NLTE (Amarsi) · <a href=\"#ref-asplund2021\">[1]</a>, <a href=\"#ref-lodders2025\">[2]</a>, <a href=\"#ref-wang2021_li\">[3]</a>, <a href=\"#ref-nist_asd\">[4]</a>, <a href=\"#ref-amarsi2020_galah\">[6]</a> <small><code>Li-products-b84c8dea0a04</code></small></li><li>VIS · Kitt Peak (Kurucz 2005) · Li I · Codex-graded lines · 1D LTE · <a href=\"#ref-asplund2021\">[1]</a>, <a href=\"#ref-lodders2025\">[2]</a>, <a href=\"#ref-nist_asd\">[4]</a>, <a href=\"#ref-gerber2023\">[5]</a> <small><code>Li-products-d3614ccbcdf0</code></small></li><li>VIS · Kitt Peak (Kurucz 2005) · Li I · Codex-graded lines · 3D NLTE (Amarsi) · <a href=\"#ref-asplund2021\">[1]</a>, <a href=\"#ref-lodders2025\">[2]</a>, <a href=\"#ref-nist_asd\">[4]</a>, <a href=\"#ref-wang2021_li\">[3]</a> <small><code>Li-products-57f14a5080e7</code></small></li><li>VIS · Kitt Peak (Kurucz 2005) · Li I · Codex-graded lines · 1D NLTE (Amarsi) · <a href=\"#ref-asplund2021\">[1]</a>, <a href=\"#ref-lodders2025\">[2]</a>, <a href=\"#ref-nist_asd\">[4]</a>, <a href=\"#ref-amarsi2020_galah\">[6]</a> <small><code>Li-products-2dcc560509ea</code></small></li><li>VIS · Kitt Peak (1984, molecfit) · Li I · Asplund et al. 2021 line · 1D LTE · <a href=\"#ref-asplund2021\">[1]</a>, <a href=\"#ref-lodders2025\">[2]</a>, <a href=\"#ref-wang2021_li\">[3]</a>, <a href=\"#ref-nist_asd\">[4]</a>, <a href=\"#ref-gerber2023\">[5]</a> <small><code>Li-products-829260bfbdf2</code></small></li><li>VIS · Kitt Peak (1984, molecfit) · Li I · Asplund et al. 2021 line · 3D NLTE (Amarsi) · <a href=\"#ref-asplund2021\">[1]</a>, <a href=\"#ref-lodders2025\">[2]</a>, <a href=\"#ref-wang2021_li\">[3]</a>, <a href=\"#ref-nist_asd\">[4]</a> <small><code>Li-products-f90dc612109d</code></small></li><li>VIS · Kitt Peak (1984, molecfit) · Li I · Asplund et al. 2021 line · 1D NLTE (Amarsi) · <a href=\"#ref-asplund2021\">[1]</a>, <a href=\"#ref-lodders2025\">[2]</a>, <a href=\"#ref-wang2021_li\">[3]</a>, <a href=\"#ref-nist_asd\">[4]</a>, <a href=\"#ref-amarsi2020_galah\">[6]</a> <small><code>Li-products-68c5c5933048</code></small></li><li>VIS · Kitt Peak (1984, molecfit) · Li I · Codex-graded lines · 1D LTE · <a href=\"#ref-asplund2021\">[1]</a>, <a href=\"#ref-lodders2025\">[2]</a>, <a href=\"#ref-nist_asd\">[4]</a>, <a href=\"#ref-gerber2023\">[5]</a> <small><code>Li-products-8d91e9a23ce6</code></small></li><li>VIS · Kitt Peak (1984, molecfit) · Li I · Codex-graded lines · 3D NLTE (Amarsi) · <a href=\"#ref-asplund2021\">[1]</a>, <a href=\"#ref-lodders2025\">[2]</a>, <a href=\"#ref-nist_asd\">[4]</a>, <a href=\"#ref-wang2021_li\">[3]</a> <small><code>Li-products-0807902637ab</code></small></li><li>VIS · Kitt Peak (1984, molecfit) · Li I · Codex-graded lines · 1D NLTE (Amarsi) · <a href=\"#ref-asplund2021\">[1]</a>, <a href=\"#ref-lodders2025\">[2]</a>, <a href=\"#ref-nist_asd\">[4]</a>, <a href=\"#ref-amarsi2020_galah\">[6]</a> <small><code>Li-products-153ce191f5ae</code></small></li></ul></details><details open><summary>Complete applicable bibliography</summary><h3>Solar abundance and indicator analyses</h3><ul><li id=\"ref-asplund2021\"><strong>[1]</strong> — <a href=\"https://doi.org/10.1051/0004-6361/202140445\">Asplund, M.; Amarsi, A. M.; Grevesse, N. (2021). The chemical make-up of the Sun: A 2020 vision. A&amp;A 653, A141</a> DOI: 10.1051/0004-6361/202140445. <a href=\"https://github.com/damienabraxas/exoplanetcodex/blob/14e69bb7df7ba8e26489bd3347596fdde5db1f84/data/refs/bibliography.csv\">source record</a></li><li id=\"ref-lodders2025\"><strong>[2]</strong> — <a href=\"https://doi.org/10.1007/s11214-025-01146-w\">Lodders, K.; Bergemann, M.; Palme, H. (2025). Solar System Elemental Abundances from the Solar Photosphere and CI-Chondrites. Space Science Reviews 221</a> DOI: 10.1007/s11214-025-01146-w. <a href=\"https://github.com/damienabraxas/exoplanetcodex/blob/14e69bb7df7ba8e26489bd3347596fdde5db1f84/data/refs/bibliography.csv\">source record</a></li><li id=\"ref-wang2021_li\"><strong>[3]</strong> — <a href=\"https://doi.org/10.1093/mnras/staa3381\">Wang, E. X.; Nordlander, T.; Asplund, M.; Amarsi, A. M.; Lind, K.; Zhou, Y. (2021). 3D NLTE spectral line formation of lithium in late-type stars. MNRAS 500, 2159</a> DOI: 10.1093/mnras/staa3381. <a href=\"https://github.com/damienabraxas/exoplanetcodex/blob/14e69bb7df7ba8e26489bd3347596fdde5db1f84/data/refs/bibliography.csv\">source record</a></li></ul><h3>Atomic data and gf authorities</h3><ul><li id=\"ref-nist_asd\"><strong>[4]</strong> — <a href=\"https://doi.org/10.18434/T4W30F\">Kramida, A.; Ralchenko, Yu.; Reader, J.; NIST ASD Team (2024). NIST Atomic Spectra Database (version 5.11/5.12). National Institute of Standards and Technology, Gaithersburg, MD</a> DOI: 10.18434/T4W30F. <a href=\"https://github.com/damienabraxas/exoplanetcodex/blob/14e69bb7df7ba8e26489bd3347596fdde5db1f84/data/refs/bibliography.csv\">source record</a></li></ul><h3>Model and grid sources</h3><ul><li id=\"ref-gerber2023\"><strong>[5]</strong> — <a href=\"https://doi.org/10.1051/0004-6361/202243673\">Gerber, J. M.; Magg, E.; Plez, B.; Bergemann, M.; Heiter, U.; Olander, T.; Hoppe, R. (2023). Non-LTE radiative transfer with Turbospectrum. A&amp;A 669, A43</a> DOI: 10.1051/0004-6361/202243673. <a href=\"https://github.com/damienabraxas/exoplanetcodex/blob/14e69bb7df7ba8e26489bd3347596fdde5db1f84/data/refs/bibliography.csv\">source record</a></li><li id=\"ref-amarsi2020_galah\"><strong>[6]</strong> — <a href=\"https://www.aanda.org/articles/aa/abs/2020/10/aa38650-20/aa38650-20.html\">Amarsi, A. M.; Lind, K.; Osorio, Y.; Nordlander, T.; Bergemann, M.; et al. (2020). The GALAH Survey: non-LTE departure coefficients for large spectroscopic surveys. A&amp;A 642, A62</a> DOI: 10.1051/0004-6361/202038650. <a href=\"https://github.com/damienabraxas/exoplanetcodex/blob/14e69bb7df7ba8e26489bd3347596fdde5db1f84/data/refs/bibliography.csv\">source record</a></li></ul></details></section>",
+  "body_html": "<p class=\"fe-anchor\">Solar lithium: 0.937 &plusmn; 0.072</p><p class=\"fe-anchor-reference\">Asplund, Amarsi &amp; Grevesse 2021: 0.96 &plusmn; 0.06 &nbsp;&middot;&nbsp; this measurement -0.023 dex</p><p>Measured the way Asplund, Amarsi &amp; Grevesse (2021) measure it: the Asplund et al. 2021 line set (Wang et al. 2021: the Li I 6707 doublet), one line measured on one spectrum.</p><ul class=\"fe-anchor-families\"><li>Li I: 0.937 &plusmn; 0.072 &middot; Kitt Peak (1984, molecfit) &middot; VIS &middot; Li I · Asplund et al. 2021 line · 3D NLTE (Amarsi)</li></ul><section class=\"fe-section\"><h2>Highlighted Products</h2><div class=\"fe-highlights\"><article class=\"fe-highlight-visible\" data-highlight-product=\"Li-products-f90dc612109d\"><h3>VIS</h3><strong>0.937 ± 0.072</strong><p>Li I · Asplund et al. 2021 line · 3D NLTE (Amarsi) · Kitt Peak (1984, molecfit) · Reference Grade</p></article></div></section><section class=\"fe-section\"><h2>Line grades</h2><p class=\"product-section-intro\">Every product is measured on one of three grades of spectral lines and the grades are never mixed in one number.</p><div class=\"appendix-table-panel appendix-table-panel--grades\"><p class=\"appendix-table-hint\" id=\"grades-table-hint\">Scroll horizontally to read all columns &middot; focus the table and use the arrow keys</p><div class=\"appendix-table-scroll\" role=\"region\" tabindex=\"0\" aria-label=\"Line grades\" aria-describedby=\"grades-table-hint\"><table class=\"appendix-table appendix-table--grades\"><caption>Line grades</caption><thead><tr><th scope=\"col\">Grade</th><th scope=\"col\">What it means</th><th scope=\"col\">This element</th></tr></thead><tbody><tr data-grade=\"reference\"><th scope=\"row\">Reference Grade</th><td>lines from a published solar line set (Asplund et al. 2021 and similar), measured with the oscillator strengths the authors used</td><td>9 products -- Li I · Asplund et al. 2021 line</td></tr><tr data-grade=\"codex\"><th scope=\"row\">Codex Grade</th><td>lines chosen by the Codex whose oscillator strength carries a published uncertainty (laboratory measurement, NIST accuracy class A-C, or the paper's own stated error), between 5% and 60% deep</td><td>9 products -- Li I · Codex-graded lines</td></tr><tr data-grade=\"deep\"><th scope=\"row\">Deep Grade</th><td>the same oscillator-strength rule on lines deeper than 60% -- stronger lines, more sensitive to damping and the model atmosphere</td><td>none for the Sun: every line in this grade is excluded as saturated or an outlier (see Excluded lines)</td></tr></tbody></table></div></div></section><section class=\"product-section\"><h2>Error-bar Forest Plot</h2><div class=\"product-forest\"><div class=\"product-forest-inner\"><div class=\"forest-band\">VIS</div><div class=\"forest-instrument\">HARPS</div><div class=\"forest\" data-product-id=\"Li-products-ae1a1b3a1580\" data-selector=\"SET-LI_AGSS21\" data-line-set=\"\"><span class=\"forest-label\">Li I · Asplund et al. 2021 line · 1D LTE<small>Reference Grade · 1 line</small></span><span class=\"track\"><i class=\"ref\" style=\"left:23.372393%;width:35.366588%\"></i><i class=\"refline\" style=\"left:41.055687%\"></i><i class=\"cmpband\" title=\"Lodders, Bergemann &amp; Palme 2025\" style=\"left:38.108471%;width:53.049882%\"></i><i class=\"cmp\" style=\"left:64.633412%\"></i><i class=\"bar\" style=\"left:19.624976%;width:48.755854%\"></i><i class=\"dot\" style=\"left:44.002903%\"></i></span><span class=\"forest-value\">0.970<small>±0.083</small></span></div><div class=\"forest\" data-product-id=\"Li-products-7bcf6c7cadf8\" data-selector=\"SET-LI_AGSS21\" data-line-set=\"\"><span class=\"forest-label\">Li I · Asplund et al. 2021 line · 3D NLTE (Amarsi)<small>Reference Grade · 1 line</small></span><span class=\"track\"><i class=\"ref\" style=\"left:23.372393%;width:35.366588%\"></i><i class=\"refline\" style=\"left:41.055687%\"></i><i class=\"cmpband\" title=\"Lodders, Bergemann &amp; Palme 2025\" style=\"left:38.108471%;width:53.049882%\"></i><i class=\"cmp\" style=\"left:64.633412%\"></i><i class=\"bar\" style=\"left:13.730544%;width:48.755854%\"></i><i class=\"dot\" style=\"left:38.108471%\"></i></span><span class=\"forest-value\">0.950<small>±0.083</small></span></div><div class=\"forest\" data-product-id=\"Li-products-da007ddf2653\" data-selector=\"SET-LI_AGSS21\" data-line-set=\"\"><span class=\"forest-label\">Li I · Asplund et al. 2021 line · 1D NLTE (Amarsi)<small>Reference Grade · 1 line</small></span><span class=\"track\"><i class=\"ref\" style=\"left:23.372393%;width:35.366588%\"></i><i class=\"refline\" style=\"left:41.055687%\"></i><i class=\"cmpband\" title=\"Lodders, Bergemann &amp; Palme 2025\" style=\"left:38.108471%;width:53.049882%\"></i><i class=\"cmp\" style=\"left:64.633412%\"></i><i class=\"bar\" style=\"left:10.783329%;width:48.755854%\"></i><i class=\"dot\" style=\"left:35.161256%\"></i></span><span class=\"forest-value\">0.940<small>±0.083</small></span></div><div class=\"forest\" data-product-id=\"Li-products-8f95e5e5e699\" data-selector=\"GRADED\" data-line-set=\"\"><span class=\"forest-label\">Li I · Codex-graded lines · 1D LTE<small>Codex Grade · 1 line</small></span><span class=\"track\"><i class=\"ref\" style=\"left:23.372393%;width:35.366588%\"></i><i class=\"refline\" style=\"left:41.055687%\"></i><i class=\"cmpband\" title=\"Lodders, Bergemann &amp; Palme 2025\" style=\"left:38.108471%;width:53.049882%\"></i><i class=\"cmp\" style=\"left:64.633412%\"></i><i class=\"bar\" style=\"left:19.624976%;width:48.755854%\"></i><i class=\"dot\" style=\"left:44.002903%\"></i></span><span class=\"forest-value\">0.970<small>±0.083</small></span></div><div class=\"forest\" data-product-id=\"Li-products-6c1201e842a5\" data-selector=\"GRADED\" data-line-set=\"\"><span class=\"forest-label\">Li I · Codex-graded lines · 3D NLTE (Amarsi)<small>Codex Grade · 1 line</small></span><span class=\"track\"><i class=\"ref\" style=\"left:23.372393%;width:35.366588%\"></i><i class=\"refline\" style=\"left:41.055687%\"></i><i class=\"cmpband\" title=\"Lodders, Bergemann &amp; Palme 2025\" style=\"left:38.108471%;width:53.049882%\"></i><i class=\"cmp\" style=\"left:64.633412%\"></i><i class=\"bar\" style=\"left:13.730544%;width:48.755854%\"></i><i class=\"dot\" style=\"left:38.108471%\"></i></span><span class=\"forest-value\">0.950<small>±0.083</small></span></div><div class=\"forest\" data-product-id=\"Li-products-8cf0c09fc25e\" data-selector=\"GRADED\" data-line-set=\"\"><span class=\"forest-label\">Li I · Codex-graded lines · 1D NLTE (Amarsi)<small>Codex Grade · 1 line</small></span><span class=\"track\"><i class=\"ref\" style=\"left:23.372393%;width:35.366588%\"></i><i class=\"refline\" style=\"left:41.055687%\"></i><i class=\"cmpband\" title=\"Lodders, Bergemann &amp; Palme 2025\" style=\"left:38.108471%;width:53.049882%\"></i><i class=\"cmp\" style=\"left:64.633412%\"></i><i class=\"bar\" style=\"left:10.783329%;width:48.755854%\"></i><i class=\"dot\" style=\"left:35.161256%\"></i></span><span class=\"forest-value\">0.940<small>±0.083</small></span></div><div class=\"forest-instrument\">Kitt Peak (Kurucz 2005)</div><div class=\"forest\" data-product-id=\"Li-products-e82819a61a81\" data-selector=\"SET-LI_AGSS21\" data-line-set=\"\"><span class=\"forest-label\">Li I · Asplund et al. 2021 line · 1D LTE<small>Reference Grade · 1 line</small></span><span class=\"track\"><i class=\"ref\" style=\"left:23.372393%;width:35.366588%\"></i><i class=\"refline\" style=\"left:41.055687%\"></i><i class=\"cmpband\" title=\"Lodders, Bergemann &amp; Palme 2025\" style=\"left:38.108471%;width:53.049882%\"></i><i class=\"cmp\" style=\"left:64.633412%\"></i><i class=\"bar\" style=\"left:17.683294%;width:43.208127%\"></i><i class=\"dot\" style=\"left:39.287357%\"></i></span><span class=\"forest-value\">0.954<small>±0.073</small></span></div><div class=\"forest\" data-product-id=\"Li-products-829332f2db59\" data-selector=\"SET-LI_AGSS21\" data-line-set=\"\"><span class=\"forest-label\">Li I · Asplund et al. 2021 line · 3D NLTE (Amarsi)<small>Reference Grade · 1 line</small></span><span class=\"track\"><i class=\"ref\" style=\"left:23.372393%;width:35.366588%\"></i><i class=\"refline\" style=\"left:41.055687%\"></i><i class=\"cmpband\" title=\"Lodders, Bergemann &amp; Palme 2025\" style=\"left:38.108471%;width:53.049882%\"></i><i class=\"cmp\" style=\"left:64.633412%\"></i><i class=\"bar\" style=\"left:11.788863%;width:43.208127%\"></i><i class=\"dot\" style=\"left:33.392926%\"></i></span><span class=\"forest-value\">0.934<small>±0.073</small></span></div><div class=\"forest\" data-product-id=\"Li-products-b84c8dea0a04\" data-selector=\"SET-LI_AGSS21\" data-line-set=\"\"><span class=\"forest-label\">Li I · Asplund et al. 2021 line · 1D NLTE (Amarsi)<small>Reference Grade · 1 line</small></span><span class=\"track\"><i class=\"ref\" style=\"left:23.372393%;width:35.366588%\"></i><i class=\"refline\" style=\"left:41.055687%\"></i><i class=\"cmpband\" title=\"Lodders, Bergemann &amp; Palme 2025\" style=\"left:38.108471%;width:53.049882%\"></i><i class=\"cmp\" style=\"left:64.633412%\"></i><i class=\"bar\" style=\"left:8.841647%;width:43.208127%\"></i><i class=\"dot\" style=\"left:30.445711%\"></i></span><span class=\"forest-value\">0.924<small>±0.073</small></span></div><div class=\"forest\" data-product-id=\"Li-products-d3614ccbcdf0\" data-selector=\"GRADED\" data-line-set=\"\"><span class=\"forest-label\">Li I · Codex-graded lines · 1D LTE<small>Codex Grade · 1 line</small></span><span class=\"track\"><i class=\"ref\" style=\"left:23.372393%;width:35.366588%\"></i><i class=\"refline\" style=\"left:41.055687%\"></i><i class=\"cmpband\" title=\"Lodders, Bergemann &amp; Palme 2025\" style=\"left:38.108471%;width:53.049882%\"></i><i class=\"cmp\" style=\"left:64.633412%\"></i><i class=\"bar\" style=\"left:17.683294%;width:43.208127%\"></i><i class=\"dot\" style=\"left:39.287357%\"></i></span><span class=\"forest-value\">0.954<small>±0.073</small></span></div><div class=\"forest\" data-product-id=\"Li-products-57f14a5080e7\" data-selector=\"GRADED\" data-line-set=\"\"><span class=\"forest-label\">Li I · Codex-graded lines · 3D NLTE (Amarsi)<small>Codex Grade · 1 line</small></span><span class=\"track\"><i class=\"ref\" style=\"left:23.372393%;width:35.366588%\"></i><i class=\"refline\" style=\"left:41.055687%\"></i><i class=\"cmpband\" title=\"Lodders, Bergemann &amp; Palme 2025\" style=\"left:38.108471%;width:53.049882%\"></i><i class=\"cmp\" style=\"left:64.633412%\"></i><i class=\"bar\" style=\"left:11.788863%;width:43.208127%\"></i><i class=\"dot\" style=\"left:33.392926%\"></i></span><span class=\"forest-value\">0.934<small>±0.073</small></span></div><div class=\"forest\" data-product-id=\"Li-products-2dcc560509ea\" data-selector=\"GRADED\" data-line-set=\"\"><span class=\"forest-label\">Li I · Codex-graded lines · 1D NLTE (Amarsi)<small>Codex Grade · 1 line</small></span><span class=\"track\"><i class=\"ref\" style=\"left:23.372393%;width:35.366588%\"></i><i class=\"refline\" style=\"left:41.055687%\"></i><i class=\"cmpband\" title=\"Lodders, Bergemann &amp; Palme 2025\" style=\"left:38.108471%;width:53.049882%\"></i><i class=\"cmp\" style=\"left:64.633412%\"></i><i class=\"bar\" style=\"left:8.841647%;width:43.208127%\"></i><i class=\"dot\" style=\"left:30.445711%\"></i></span><span class=\"forest-value\">0.924<small>±0.073</small></span></div><div class=\"forest-instrument\">Kitt Peak (1984, molecfit)</div><div class=\"forest\" data-product-id=\"Li-products-829260bfbdf2\" data-selector=\"SET-LI_AGSS21\" data-line-set=\"\"><span class=\"forest-label\">Li I · Asplund et al. 2021 line · 1D LTE<small>Reference Grade · 1 line</small></span><span class=\"track\"><i class=\"ref\" style=\"left:23.372393%;width:35.366588%\"></i><i class=\"refline\" style=\"left:41.055687%\"></i><i class=\"cmpband\" title=\"Lodders, Bergemann &amp; Palme 2025\" style=\"left:38.108471%;width:53.049882%\"></i><i class=\"cmp\" style=\"left:64.633412%\"></i><i class=\"bar\" style=\"left:19.062088%;width:42.218869%\"></i><i class=\"dot\" style=\"left:40.171522%\"></i></span><span class=\"forest-value\">0.957<small>±0.072</small></span></div><div class=\"forest\" data-product-id=\"Li-products-f90dc612109d\" data-selector=\"SET-LI_AGSS21\" data-line-set=\"\"><span class=\"forest-label\">Li I · Asplund et al. 2021 line · 3D NLTE (Amarsi)<small>Reference Grade · 1 line</small></span><span class=\"track\"><i class=\"ref\" style=\"left:23.372393%;width:35.366588%\"></i><i class=\"refline\" style=\"left:41.055687%\"></i><i class=\"cmpband\" title=\"Lodders, Bergemann &amp; Palme 2025\" style=\"left:38.108471%;width:53.049882%\"></i><i class=\"cmp\" style=\"left:64.633412%\"></i><i class=\"bar\" style=\"left:13.167656%;width:42.218869%\"></i><i class=\"dot\" style=\"left:34.277091%\"></i></span><span class=\"forest-value\">0.937<small>±0.072</small></span></div><div class=\"forest\" data-product-id=\"Li-products-68c5c5933048\" data-selector=\"SET-LI_AGSS21\" data-line-set=\"\"><span class=\"forest-label\">Li I · Asplund et al. 2021 line · 1D NLTE (Amarsi)<small>Reference Grade · 1 line</small></span><span class=\"track\"><i class=\"ref\" style=\"left:23.372393%;width:35.366588%\"></i><i class=\"refline\" style=\"left:41.055687%\"></i><i class=\"cmpband\" title=\"Lodders, Bergemann &amp; Palme 2025\" style=\"left:38.108471%;width:53.049882%\"></i><i class=\"cmp\" style=\"left:64.633412%\"></i><i class=\"bar\" style=\"left:10.220441%;width:42.218869%\"></i><i class=\"dot\" style=\"left:31.329875%\"></i></span><span class=\"forest-value\">0.927<small>±0.072</small></span></div><div class=\"forest\" data-product-id=\"Li-products-8d91e9a23ce6\" data-selector=\"GRADED\" data-line-set=\"\"><span class=\"forest-label\">Li I · Codex-graded lines · 1D LTE<small>Codex Grade · 1 line</small></span><span class=\"track\"><i class=\"ref\" style=\"left:23.372393%;width:35.366588%\"></i><i class=\"refline\" style=\"left:41.055687%\"></i><i class=\"cmpband\" title=\"Lodders, Bergemann &amp; Palme 2025\" style=\"left:38.108471%;width:53.049882%\"></i><i class=\"cmp\" style=\"left:64.633412%\"></i><i class=\"bar\" style=\"left:19.062088%;width:42.218869%\"></i><i class=\"dot\" style=\"left:40.171522%\"></i></span><span class=\"forest-value\">0.957<small>±0.072</small></span></div><div class=\"forest\" data-product-id=\"Li-products-0807902637ab\" data-selector=\"GRADED\" data-line-set=\"\"><span class=\"forest-label\">Li I · Codex-graded lines · 3D NLTE (Amarsi)<small>Codex Grade · 1 line</small></span><span class=\"track\"><i class=\"ref\" style=\"left:23.372393%;width:35.366588%\"></i><i class=\"refline\" style=\"left:41.055687%\"></i><i class=\"cmpband\" title=\"Lodders, Bergemann &amp; Palme 2025\" style=\"left:38.108471%;width:53.049882%\"></i><i class=\"cmp\" style=\"left:64.633412%\"></i><i class=\"bar\" style=\"left:13.167656%;width:42.218869%\"></i><i class=\"dot\" style=\"left:34.277091%\"></i></span><span class=\"forest-value\">0.937<small>±0.072</small></span></div><div class=\"forest\" data-product-id=\"Li-products-153ce191f5ae\" data-selector=\"GRADED\" data-line-set=\"\"><span class=\"forest-label\">Li I · Codex-graded lines · 1D NLTE (Amarsi)<small>Codex Grade · 1 line</small></span><span class=\"track\"><i class=\"ref\" style=\"left:23.372393%;width:35.366588%\"></i><i class=\"refline\" style=\"left:41.055687%\"></i><i class=\"cmpband\" title=\"Lodders, Bergemann &amp; Palme 2025\" style=\"left:38.108471%;width:53.049882%\"></i><i class=\"cmp\" style=\"left:64.633412%\"></i><i class=\"bar\" style=\"left:10.220441%;width:42.218869%\"></i><i class=\"dot\" style=\"left:31.329875%\"></i></span><span class=\"forest-value\">0.927<small>±0.072</small></span></div><p class=\"forest-reference-note\">Green band: Asplund, Amarsi &amp; Grevesse 2021 photospheric reference, A(Li) = 0.96 &plusmn; 0.06, drawn behind every row. Yellow band: Lodders, Bergemann &amp; Palme 2025, 1.04 &plusmn; 0.09 (photosphere).</p><div class=\"axis\"><span></span><span class=\"ticks\"><span class=\"tick\" style=\"left:0%\">0.82</span><span class=\"tick\" style=\"left:25%\">0.91</span><span class=\"tick\" style=\"left:50%\">0.99</span><span class=\"tick\" style=\"left:75%\">1.08</span><span class=\"tick\" style=\"left:100%\">1.16</span></span><span class=\"forest-value\">A(Li) dex</span></div></div></div><p class=\"product-section-intro\"><strong>How to read this forest.</strong> Each row is one independent product, preserving its band, holding, engine, indicator and line set. Engines and indicator families are never averaged. Each bar is the uncertainty as Asplund et al. 2021 quote it: line-to-line scatter, the 3D-model term and the NLTE term (at least 0.03 dex). For a molecule the NLTE term is replaced by its dependence on the other element, and the 3D term comes from the 3D-to-1D difference Amarsi et al. 2021 publish for the same band. Atomic-data and observational terms are not in the bar, as in Asplund; they stay in the full error budget attached to the row. Grades describe the supplied line-pool provenance, not engine quality; evaluated theoretical CNO oscillator strengths are not relabelled as laboratory evidence. Quarantined, failed and unconstrained fits have no abundance mark. Experimental products remain explicitly not adopted. Literature references provide context, never tuning targets.</p></section><section class=\"fe-section\"><h2>How this was measured</h2><p class=\"product-section-intro\">Every lithium value on this page comes from fitting synthetic spectra to the observed solar spectrum, line by line or band by band, with the lithium abundance as the free parameter. The synthesis includes the atomic lines and the molecular opacity in every window, so blended absorption is modelled rather than attributed to the line being measured. The continuum is placed locally around every line by comparing the observation with the synthesis on its own highest pixels, and ground-based spectra are telluric-corrected across their full range.</p><p class=\"product-section-intro\">Each indicator is measured independently on each solar spectrum and reported separately; nothing is averaged across indicators or instruments. Where a 3D or NLTE correction is published for the lines, it is applied as its own product (1D-LTE, 1D-NLTE and 3D-NLTE are separate rows). Every value carries a full uncertainty budget: fit, line strengths, microturbulence, continuum, fit window, model atmosphere, telluric residual, and the spread between spectra, each measured by refitting with that one input changed. The headline at the top is the Asplund-grade product: a published line set, the most complete treatment, then the most lines.</p><div class=\"appendix-table-panel appendix-table-panel--measurement\"><p class=\"appendix-table-hint\" id=\"measurement-table-hint\">Scroll horizontally to read all columns &middot; focus the table and use the arrow keys</p><div class=\"appendix-table-scroll\" role=\"region\" tabindex=\"0\" aria-label=\"Measurement summary\" aria-describedby=\"measurement-table-hint\"><table class=\"appendix-table appendix-table--measurement\"><caption>Measurement summary</caption><thead><tr><th scope=\"col\">Band</th><th scope=\"col\">What was measured</th><th scope=\"col\">Solar spectra</th><th scope=\"col\">Treatments</th><th scope=\"col\">Lines</th><th scope=\"col\">Result A(Li)</th><th scope=\"col\">Largest uncertainty terms (dex)</th></tr></thead><tbody><tr><th scope=\"row\">VIS</th><td>Li I · Codex-graded lines</td><td>HARPS, Kitt Peak (1984, molecfit), Kitt Peak (Kurucz 2005)</td><td>1D-LTE, 1D-NLTE, 3D-NLTE</td><td class=\"num\">1</td><td class=\"num\">0.934–0.950 <small>(3D-NLTE)</small></td><td>model atmosphere 0.06, NLTE / 3D correction 0.03</td></tr><tr><th scope=\"row\">VIS</th><td>Li I · Asplund et al. 2021 line</td><td>HARPS, Kitt Peak (1984, molecfit), Kitt Peak (Kurucz 2005)</td><td>1D-LTE, 1D-NLTE, 3D-NLTE</td><td class=\"num\">1</td><td class=\"num\">0.934–0.950 <small>(3D-NLTE)</small></td><td>model atmosphere 0.06, NLTE / 3D correction 0.03</td></tr></tbody></table></div></div></section><section class=\"fe-section\"><h2>Solar lithium context</h2><p>Lithium is measured from a single feature: the neutral Li I resonance doublet at 6707.8 Å. It is very weak in the Sun, only about 1 percent deep, because the Sun has destroyed most of its original lithium; the abundance in meteorites is about 200 times higher, and the two are not compared here. The feature sits on top of several weak lines of other elements, mostly iron, so it is measured by fitting a full synthetic spectrum of the region rather than by measuring its width. The oscillator strengths of the two doublet components come from laboratory and theoretical work with very small uncertainties (NIST grade AAA). We tested whether the line is really there by fitting the same spectra with no lithium at all; the fit gets clearly worse on every spectrum, so this is a measured value and not an upper limit. The 1D non-LTE values come from the Amarsi et al. 2020 lithium departure grid run through PySME: for this line in the Sun it lowers the abundance by 0.03 dex, close to the 0.04 dex Wang et al. 2021 find. An older model atom (Lind et al. 2009) gives a small correction of the opposite sign; Wang et al. trace the difference to an opacity source the older atom left out. The 3D non-LTE values add the correction Wang et al. 2021 published for this line in the Sun (-0.02 dex); lithium has no model atom in our own 3D engines yet. A different family of 3D solar models (CO5BOLD, Harutyunyan et al. 2018) gives +0.10 dex for the same step, and nobody has yet shown which is right. Following Asplund et al. 2021, we count half of that 0.12 dex disagreement in the uncertainty, which is why the error bar is 0.07 dex. Every published study of this line also adjusts the weak lines that overlap it, so we did the same with our own engine: we let the iron, carbon, nitrogen, oxygen, silicon and vanadium abundances float while fitting lithium, without changing any line strengths. Lithium moved by less than 0.01 dex on the Kitt Peak spectra (0.03 dex on HARPS), much as Harutyunyan et al. found, so the value stands. Lithium has two isotopes, 6Li and 7Li. The Sun has destroyed its 6Li, so the spectrum is computed with 7Li only, as Wang et al. 2021 do; the Earth mix would give a value 0.02 dex higher. We also fitted every other lithium line listed by NIST, 28 of them from 4600 Å to 2.4 microns, on every solar spectrum we hold, including all six CRIRES+ infrared settings. None of them is detected. The best of them only shows that the abundance is below 2.4 (the line at 6104 Å); in the infrared the best limit is 4.4, far above the real value. A few infrared fits did find something, but at lithium abundances a thousand times too high: they had fitted leftover absorption from the Earth's atmosphere or other lines, and they are excluded. So the 6707 Å doublet is the only lithium line that carries information in the Sun.</p><p><a href=\"https://github.com/damienabraxas/exoplanetcodex/blob/413779722740628673325e7cc1124cde23afae77/data/reference/line_sets/REGISTRY.csv\">Published line sets</a> · <a href=\"https://github.com/damienabraxas/exoplanetcodex/blob/413779722740628673325e7cc1124cde23afae77/data/reference/gf_error_model.csv\">gf uncertainty model</a> · <a href=\"/method/\">Methodology</a></p></section><section class=\"fe-section\"><h2>Download the evidence</h2><p><a download href=\"/assets/docs/appendices/solar_li_appendix.pdf\">Download PDF — Solar Li appendix</a></p><ul><li><a download href=\"/assets/data/cno-publication/Li/Li.json\">Source feed — includes quarantined fit outputs, not adopted abundances</a></li><li><a download href=\"/assets/data/cno-publication/Li/visibility.json\">Complete product visibility audit</a></li><li><a download href=\"/assets/data/cno-publication/Li/report.json\">Shared website/PDF report</a></li><li><a download href=\"/assets/data/cno-publication/Li/manifest.json\">Reproducibility manifest</a></li><li><a download href=\"/assets/data/cno-publication/Li/references.json\">Complete references and product-to-source bindings</a></li></ul></section><section class=\"fe-section\"><h2>Reproducibility</h2><p>Generated from the pinned science snapshot. Source commit <code>413779722740628673325e7cc1124cde23afae77</code><br>Feed Li.json v1.60 · updated 2026-12-15T17:01:48Z<br>Generated 2026-12-15T10:10:49-07:00 (source commit timestamp)<br>Feed SHA-256 <code>09799cc01f12e45da3d1a118b8b5a7a70020f13d876ca0ae2c42f835dee644be</code><br>Generator scripts/generate_cno_publication.py v1.0.0</p><p><a href=\"https://github.com/damienabraxas/exoplanetcodex/blob/413779722740628673325e7cc1124cde23afae77/data/products/solar/Li.json\">Pinned scientific source</a></p></section><section class=\"fe-section\"><h2>References / Data &amp; Model Sources</h2><p>Sources are separated by their role. Registered grid lineage and quarantined diagnostics do not imply an adopted abundance or an applied correction.</p><p>See the source notes for the distinction between reference lineage and the treatment actually recorded in each feed entry.</p><details><summary>Science and provenance source notes</summary><p><strong>Solar abundance and indicator analyses.</strong> Solar Li comparison literature; not an adopted Codex abundance. Sources: <a href=\"#ref-asplund2021\">[1]</a>, <a href=\"#ref-lodders2025\">[2]</a>.</p><p><strong>Solar abundance and indicator analyses.</strong> Published line set LI_AGSS21 (the line selection). Sources: <a href=\"#ref-wang2021_li\">[3]</a>.</p><p><strong>Atomic data and gf authorities.</strong> Li I oscillator strengths of this pool, as the product&#x27;s own uncertainty budget records them (with their lineage). Sources: <a href=\"#ref-nist_asd\">[4]</a>.</p><p><strong>Model and grid sources.</strong> Feed treatment: 1D-LTE synthesis (Turbospectrum); no NLTE/3D correction claimed. Sources: <a href=\"#ref-gerber2023\">[5]</a>.</p><p><strong>Model and grid sources.</strong> Cited solar abundance differences from the published model columns, applied additively to our LTE fits; not a new in-transfer 3D calculation. Baseline atmosphere: A_1d_lte Sources: <a href=\"#ref-wang2021_li\">[3]</a>.</p><p><strong>Model and grid sources.</strong> Feed treatment: 1D NLTE, per-line correction from the Amarsi 2020 GALAH departure grid via PySME (data/nlte_grids/Li_Amarsi2020_PySME.csv). Sources: <a href=\"#ref-amarsi2020_galah\">[6]</a>.</p></details><details><summary>Product-to-source index</summary><ul><li>VIS · HARPS · Li I · Asplund et al. 2021 line · 1D LTE · <a href=\"#ref-asplund2021\">[1]</a>, <a href=\"#ref-lodders2025\">[2]</a>, <a href=\"#ref-wang2021_li\">[3]</a>, <a href=\"#ref-nist_asd\">[4]</a>, <a href=\"#ref-gerber2023\">[5]</a> <small><code>Li-products-ae1a1b3a1580</code></small></li><li>VIS · HARPS · Li I · Asplund et al. 2021 line · 3D NLTE (Amarsi) · <a href=\"#ref-asplund2021\">[1]</a>, <a href=\"#ref-lodders2025\">[2]</a>, <a href=\"#ref-wang2021_li\">[3]</a>, <a href=\"#ref-nist_asd\">[4]</a> <small><code>Li-products-7bcf6c7cadf8</code></small></li><li>VIS · HARPS · Li I · Asplund et al. 2021 line · 1D NLTE (Amarsi) · <a href=\"#ref-asplund2021\">[1]</a>, <a href=\"#ref-lodders2025\">[2]</a>, <a href=\"#ref-wang2021_li\">[3]</a>, <a href=\"#ref-nist_asd\">[4]</a>, <a href=\"#ref-amarsi2020_galah\">[6]</a> <small><code>Li-products-da007ddf2653</code></small></li><li>VIS · HARPS · Li I · Codex-graded lines · 1D LTE · <a href=\"#ref-asplund2021\">[1]</a>, <a href=\"#ref-lodders2025\">[2]</a>, <a href=\"#ref-nist_asd\">[4]</a>, <a href=\"#ref-gerber2023\">[5]</a> <small><code>Li-products-8f95e5e5e699</code></small></li><li>VIS · HARPS · Li I · Codex-graded lines · 3D NLTE (Amarsi) · <a href=\"#ref-asplund2021\">[1]</a>, <a href=\"#ref-lodders2025\">[2]</a>, <a href=\"#ref-nist_asd\">[4]</a>, <a href=\"#ref-wang2021_li\">[3]</a> <small><code>Li-products-6c1201e842a5</code></small></li><li>VIS · HARPS · Li I · Codex-graded lines · 1D NLTE (Amarsi) · <a href=\"#ref-asplund2021\">[1]</a>, <a href=\"#ref-lodders2025\">[2]</a>, <a href=\"#ref-nist_asd\">[4]</a>, <a href=\"#ref-amarsi2020_galah\">[6]</a> <small><code>Li-products-8cf0c09fc25e</code></small></li><li>VIS · Kitt Peak (Kurucz 2005) · Li I · Asplund et al. 2021 line · 1D LTE · <a href=\"#ref-asplund2021\">[1]</a>, <a href=\"#ref-lodders2025\">[2]</a>, <a href=\"#ref-wang2021_li\">[3]</a>, <a href=\"#ref-nist_asd\">[4]</a>, <a href=\"#ref-gerber2023\">[5]</a> <small><code>Li-products-e82819a61a81</code></small></li><li>VIS · Kitt Peak (Kurucz 2005) · Li I · Asplund et al. 2021 line · 3D NLTE (Amarsi) · <a href=\"#ref-asplund2021\">[1]</a>, <a href=\"#ref-lodders2025\">[2]</a>, <a href=\"#ref-wang2021_li\">[3]</a>, <a href=\"#ref-nist_asd\">[4]</a> <small><code>Li-products-829332f2db59</code></small></li><li>VIS · Kitt Peak (Kurucz 2005) · Li I · Asplund et al. 2021 line · 1D NLTE (Amarsi) · <a href=\"#ref-asplund2021\">[1]</a>, <a href=\"#ref-lodders2025\">[2]</a>, <a href=\"#ref-wang2021_li\">[3]</a>, <a href=\"#ref-nist_asd\">[4]</a>, <a href=\"#ref-amarsi2020_galah\">[6]</a> <small><code>Li-products-b84c8dea0a04</code></small></li><li>VIS · Kitt Peak (Kurucz 2005) · Li I · Codex-graded lines · 1D LTE · <a href=\"#ref-asplund2021\">[1]</a>, <a href=\"#ref-lodders2025\">[2]</a>, <a href=\"#ref-nist_asd\">[4]</a>, <a href=\"#ref-gerber2023\">[5]</a> <small><code>Li-products-d3614ccbcdf0</code></small></li><li>VIS · Kitt Peak (Kurucz 2005) · Li I · Codex-graded lines · 3D NLTE (Amarsi) · <a href=\"#ref-asplund2021\">[1]</a>, <a href=\"#ref-lodders2025\">[2]</a>, <a href=\"#ref-nist_asd\">[4]</a>, <a href=\"#ref-wang2021_li\">[3]</a> <small><code>Li-products-57f14a5080e7</code></small></li><li>VIS · Kitt Peak (Kurucz 2005) · Li I · Codex-graded lines · 1D NLTE (Amarsi) · <a href=\"#ref-asplund2021\">[1]</a>, <a href=\"#ref-lodders2025\">[2]</a>, <a href=\"#ref-nist_asd\">[4]</a>, <a href=\"#ref-amarsi2020_galah\">[6]</a> <small><code>Li-products-2dcc560509ea</code></small></li><li>VIS · Kitt Peak (1984, molecfit) · Li I · Asplund et al. 2021 line · 1D LTE · <a href=\"#ref-asplund2021\">[1]</a>, <a href=\"#ref-lodders2025\">[2]</a>, <a href=\"#ref-wang2021_li\">[3]</a>, <a href=\"#ref-nist_asd\">[4]</a>, <a href=\"#ref-gerber2023\">[5]</a> <small><code>Li-products-829260bfbdf2</code></small></li><li>VIS · Kitt Peak (1984, molecfit) · Li I · Asplund et al. 2021 line · 3D NLTE (Amarsi) · <a href=\"#ref-asplund2021\">[1]</a>, <a href=\"#ref-lodders2025\">[2]</a>, <a href=\"#ref-wang2021_li\">[3]</a>, <a href=\"#ref-nist_asd\">[4]</a> <small><code>Li-products-f90dc612109d</code></small></li><li>VIS · Kitt Peak (1984, molecfit) · Li I · Asplund et al. 2021 line · 1D NLTE (Amarsi) · <a href=\"#ref-asplund2021\">[1]</a>, <a href=\"#ref-lodders2025\">[2]</a>, <a href=\"#ref-wang2021_li\">[3]</a>, <a href=\"#ref-nist_asd\">[4]</a>, <a href=\"#ref-amarsi2020_galah\">[6]</a> <small><code>Li-products-68c5c5933048</code></small></li><li>VIS · Kitt Peak (1984, molecfit) · Li I · Codex-graded lines · 1D LTE · <a href=\"#ref-asplund2021\">[1]</a>, <a href=\"#ref-lodders2025\">[2]</a>, <a href=\"#ref-nist_asd\">[4]</a>, <a href=\"#ref-gerber2023\">[5]</a> <small><code>Li-products-8d91e9a23ce6</code></small></li><li>VIS · Kitt Peak (1984, molecfit) · Li I · Codex-graded lines · 3D NLTE (Amarsi) · <a href=\"#ref-asplund2021\">[1]</a>, <a href=\"#ref-lodders2025\">[2]</a>, <a href=\"#ref-nist_asd\">[4]</a>, <a href=\"#ref-wang2021_li\">[3]</a> <small><code>Li-products-0807902637ab</code></small></li><li>VIS · Kitt Peak (1984, molecfit) · Li I · Codex-graded lines · 1D NLTE (Amarsi) · <a href=\"#ref-asplund2021\">[1]</a>, <a href=\"#ref-lodders2025\">[2]</a>, <a href=\"#ref-nist_asd\">[4]</a>, <a href=\"#ref-amarsi2020_galah\">[6]</a> <small><code>Li-products-153ce191f5ae</code></small></li></ul></details><details open><summary>Complete applicable bibliography</summary><h3>Solar abundance and indicator analyses</h3><ul><li id=\"ref-asplund2021\"><strong>[1]</strong> — <a href=\"https://doi.org/10.1051/0004-6361/202140445\">Asplund, M.; Amarsi, A. M.; Grevesse, N. (2021). The chemical make-up of the Sun: A 2020 vision. A&amp;A 653, A141</a> DOI: 10.1051/0004-6361/202140445. <a href=\"https://github.com/damienabraxas/exoplanetcodex/blob/413779722740628673325e7cc1124cde23afae77/data/refs/bibliography.csv\">source record</a></li><li id=\"ref-lodders2025\"><strong>[2]</strong> — <a href=\"https://doi.org/10.1007/s11214-025-01146-w\">Lodders, K.; Bergemann, M.; Palme, H. (2025). Solar System Elemental Abundances from the Solar Photosphere and CI-Chondrites. Space Science Reviews 221</a> DOI: 10.1007/s11214-025-01146-w. <a href=\"https://github.com/damienabraxas/exoplanetcodex/blob/413779722740628673325e7cc1124cde23afae77/data/refs/bibliography.csv\">source record</a></li><li id=\"ref-wang2021_li\"><strong>[3]</strong> — <a href=\"https://doi.org/10.1093/mnras/staa3381\">Wang, E. X.; Nordlander, T.; Asplund, M.; Amarsi, A. M.; Lind, K.; Zhou, Y. (2021). 3D NLTE spectral line formation of lithium in late-type stars. MNRAS 500, 2159</a> DOI: 10.1093/mnras/staa3381. <a href=\"https://github.com/damienabraxas/exoplanetcodex/blob/413779722740628673325e7cc1124cde23afae77/data/refs/bibliography.csv\">source record</a></li></ul><h3>Atomic data and gf authorities</h3><ul><li id=\"ref-nist_asd\"><strong>[4]</strong> — <a href=\"https://doi.org/10.18434/T4W30F\">Kramida, A.; Ralchenko, Yu.; Reader, J.; NIST ASD Team (2024). NIST Atomic Spectra Database (version 5.11/5.12). National Institute of Standards and Technology, Gaithersburg, MD</a> DOI: 10.18434/T4W30F. <a href=\"https://github.com/damienabraxas/exoplanetcodex/blob/413779722740628673325e7cc1124cde23afae77/data/refs/bibliography.csv\">source record</a></li></ul><h3>Model and grid sources</h3><ul><li id=\"ref-gerber2023\"><strong>[5]</strong> — <a href=\"https://doi.org/10.1051/0004-6361/202243673\">Gerber, J. M.; Magg, E.; Plez, B.; Bergemann, M.; Heiter, U.; Olander, T.; Hoppe, R. (2023). Non-LTE radiative transfer with Turbospectrum. A&amp;A 669, A43</a> DOI: 10.1051/0004-6361/202243673. <a href=\"https://github.com/damienabraxas/exoplanetcodex/blob/413779722740628673325e7cc1124cde23afae77/data/refs/bibliography.csv\">source record</a></li><li id=\"ref-amarsi2020_galah\"><strong>[6]</strong> — <a href=\"https://www.aanda.org/articles/aa/abs/2020/10/aa38650-20/aa38650-20.html\">Amarsi, A. M.; Lind, K.; Osorio, Y.; Nordlander, T.; Bergemann, M.; et al. (2020). The GALAH Survey: non-LTE departure coefficients for large spectroscopic surveys. A&amp;A 642, A62</a> DOI: 10.1051/0004-6361/202038650. <a href=\"https://github.com/damienabraxas/exoplanetcodex/blob/413779722740628673325e7cc1124cde23afae77/data/refs/bibliography.csv\">source record</a></li></ul></details></section>",
   "references": [
     {
       "id": "asplund2021",
@@ -8290,6 +8290,402 @@
       "publication_id": "Li-archive-9087b88b2ad2",
       "source_bucket": "archive",
       "source_index": 23,
+      "identity": {
+        "element": "Li",
+        "ion": "I",
+        "band": "VIS",
+        "instrument": "harps",
+        "holding": "solar_harps_molecfit_corrected",
+        "tier": "ALL",
+        "selector": "SET-LI_AGSS21",
+        "route": "SYNTH",
+        "treatment": "ENGINE-A",
+        "line_set": null,
+        "indicator": null
+      },
+      "disposition": "archive",
+      "quarantine_codes": [],
+      "visible": false,
+      "omission_reason": "archive: not a current admitted product"
+    },
+    {
+      "publication_id": "Li-archive-2ff901021302",
+      "source_bucket": "archive",
+      "source_index": 24,
+      "identity": {
+        "element": "Li",
+        "ion": "I",
+        "band": "VIS",
+        "instrument": "kpno_solar_atlas",
+        "holding": "solar_kpno_kurucz2005_corrected",
+        "tier": "GRADED",
+        "selector": "GRADED",
+        "route": "SYNTH",
+        "treatment": "1D-LTE",
+        "line_set": null,
+        "indicator": null
+      },
+      "disposition": "archive",
+      "quarantine_codes": [],
+      "visible": false,
+      "omission_reason": "archive: not a current admitted product"
+    },
+    {
+      "publication_id": "Li-archive-c46f4ddfe23d",
+      "source_bucket": "archive",
+      "source_index": 25,
+      "identity": {
+        "element": "Li",
+        "ion": "I",
+        "band": "VIS",
+        "instrument": "kpno_solar_atlas",
+        "holding": "solar_kpno_kurucz2005_corrected",
+        "tier": "GRADED",
+        "selector": "GRADED",
+        "route": "SYNTH",
+        "treatment": "ENGINE-A-3DNLTE",
+        "line_set": null,
+        "indicator": null
+      },
+      "disposition": "archive",
+      "quarantine_codes": [],
+      "visible": false,
+      "omission_reason": "archive: not a current admitted product"
+    },
+    {
+      "publication_id": "Li-archive-9bd3f011a2b2",
+      "source_bucket": "archive",
+      "source_index": 26,
+      "identity": {
+        "element": "Li",
+        "ion": "I",
+        "band": "VIS",
+        "instrument": "kpno_solar_atlas",
+        "holding": "solar_kpno_kurucz2005_corrected",
+        "tier": "GRADED",
+        "selector": "GRADED",
+        "route": "SYNTH",
+        "treatment": "ENGINE-A",
+        "line_set": null,
+        "indicator": null
+      },
+      "disposition": "archive",
+      "quarantine_codes": [],
+      "visible": false,
+      "omission_reason": "archive: not a current admitted product"
+    },
+    {
+      "publication_id": "Li-archive-de222dcf2a15",
+      "source_bucket": "archive",
+      "source_index": 27,
+      "identity": {
+        "element": "Li",
+        "ion": "I",
+        "band": "VIS",
+        "instrument": "kpno_solar_atlas",
+        "holding": "solar_kpno_kurucz2005_corrected",
+        "tier": "ALL",
+        "selector": "SET-LI_AGSS21",
+        "route": "SYNTH",
+        "treatment": "1D-LTE",
+        "line_set": null,
+        "indicator": null
+      },
+      "disposition": "archive",
+      "quarantine_codes": [],
+      "visible": false,
+      "omission_reason": "archive: not a current admitted product"
+    },
+    {
+      "publication_id": "Li-archive-7c027c3636fc",
+      "source_bucket": "archive",
+      "source_index": 28,
+      "identity": {
+        "element": "Li",
+        "ion": "I",
+        "band": "VIS",
+        "instrument": "kpno_solar_atlas",
+        "holding": "solar_kpno_kurucz2005_corrected",
+        "tier": "ALL",
+        "selector": "SET-LI_AGSS21",
+        "route": "SYNTH",
+        "treatment": "ENGINE-A-3DNLTE",
+        "line_set": null,
+        "indicator": null
+      },
+      "disposition": "archive",
+      "quarantine_codes": [],
+      "visible": false,
+      "omission_reason": "archive: not a current admitted product"
+    },
+    {
+      "publication_id": "Li-archive-bc4d26e23752",
+      "source_bucket": "archive",
+      "source_index": 29,
+      "identity": {
+        "element": "Li",
+        "ion": "I",
+        "band": "VIS",
+        "instrument": "kpno_solar_atlas",
+        "holding": "solar_kpno_kurucz2005_corrected",
+        "tier": "ALL",
+        "selector": "SET-LI_AGSS21",
+        "route": "SYNTH",
+        "treatment": "ENGINE-A",
+        "line_set": null,
+        "indicator": null
+      },
+      "disposition": "archive",
+      "quarantine_codes": [],
+      "visible": false,
+      "omission_reason": "archive: not a current admitted product"
+    },
+    {
+      "publication_id": "Li-archive-74eb9161d213",
+      "source_bucket": "archive",
+      "source_index": 30,
+      "identity": {
+        "element": "Li",
+        "ion": "I",
+        "band": "VIS",
+        "instrument": "kpno_solar_atlas",
+        "holding": "solar_kpno_molecfit_corrected",
+        "tier": "GRADED",
+        "selector": "GRADED",
+        "route": "SYNTH",
+        "treatment": "1D-LTE",
+        "line_set": null,
+        "indicator": null
+      },
+      "disposition": "archive",
+      "quarantine_codes": [],
+      "visible": false,
+      "omission_reason": "archive: not a current admitted product"
+    },
+    {
+      "publication_id": "Li-archive-1151aacc7682",
+      "source_bucket": "archive",
+      "source_index": 31,
+      "identity": {
+        "element": "Li",
+        "ion": "I",
+        "band": "VIS",
+        "instrument": "kpno_solar_atlas",
+        "holding": "solar_kpno_molecfit_corrected",
+        "tier": "GRADED",
+        "selector": "GRADED",
+        "route": "SYNTH",
+        "treatment": "ENGINE-A-3DNLTE",
+        "line_set": null,
+        "indicator": null
+      },
+      "disposition": "archive",
+      "quarantine_codes": [],
+      "visible": false,
+      "omission_reason": "archive: not a current admitted product"
+    },
+    {
+      "publication_id": "Li-archive-342a4bbd1d16",
+      "source_bucket": "archive",
+      "source_index": 32,
+      "identity": {
+        "element": "Li",
+        "ion": "I",
+        "band": "VIS",
+        "instrument": "kpno_solar_atlas",
+        "holding": "solar_kpno_molecfit_corrected",
+        "tier": "GRADED",
+        "selector": "GRADED",
+        "route": "SYNTH",
+        "treatment": "ENGINE-A",
+        "line_set": null,
+        "indicator": null
+      },
+      "disposition": "archive",
+      "quarantine_codes": [],
+      "visible": false,
+      "omission_reason": "archive: not a current admitted product"
+    },
+    {
+      "publication_id": "Li-archive-c91df3f2cf7e",
+      "source_bucket": "archive",
+      "source_index": 33,
+      "identity": {
+        "element": "Li",
+        "ion": "I",
+        "band": "VIS",
+        "instrument": "kpno_solar_atlas",
+        "holding": "solar_kpno_molecfit_corrected",
+        "tier": "ALL",
+        "selector": "SET-LI_AGSS21",
+        "route": "SYNTH",
+        "treatment": "1D-LTE",
+        "line_set": null,
+        "indicator": null
+      },
+      "disposition": "archive",
+      "quarantine_codes": [],
+      "visible": false,
+      "omission_reason": "archive: not a current admitted product"
+    },
+    {
+      "publication_id": "Li-archive-2ffc27fe55cb",
+      "source_bucket": "archive",
+      "source_index": 34,
+      "identity": {
+        "element": "Li",
+        "ion": "I",
+        "band": "VIS",
+        "instrument": "kpno_solar_atlas",
+        "holding": "solar_kpno_molecfit_corrected",
+        "tier": "ALL",
+        "selector": "SET-LI_AGSS21",
+        "route": "SYNTH",
+        "treatment": "ENGINE-A-3DNLTE",
+        "line_set": null,
+        "indicator": null
+      },
+      "disposition": "archive",
+      "quarantine_codes": [],
+      "visible": false,
+      "omission_reason": "archive: not a current admitted product"
+    },
+    {
+      "publication_id": "Li-archive-e0f9e982d0a2",
+      "source_bucket": "archive",
+      "source_index": 35,
+      "identity": {
+        "element": "Li",
+        "ion": "I",
+        "band": "VIS",
+        "instrument": "kpno_solar_atlas",
+        "holding": "solar_kpno_molecfit_corrected",
+        "tier": "ALL",
+        "selector": "SET-LI_AGSS21",
+        "route": "SYNTH",
+        "treatment": "ENGINE-A",
+        "line_set": null,
+        "indicator": null
+      },
+      "disposition": "archive",
+      "quarantine_codes": [],
+      "visible": false,
+      "omission_reason": "archive: not a current admitted product"
+    },
+    {
+      "publication_id": "Li-archive-ad8a32059630",
+      "source_bucket": "archive",
+      "source_index": 36,
+      "identity": {
+        "element": "Li",
+        "ion": "I",
+        "band": "VIS",
+        "instrument": "harps",
+        "holding": "solar_harps_molecfit_corrected",
+        "tier": "GRADED",
+        "selector": "GRADED",
+        "route": "SYNTH",
+        "treatment": "1D-LTE",
+        "line_set": null,
+        "indicator": null
+      },
+      "disposition": "archive",
+      "quarantine_codes": [],
+      "visible": false,
+      "omission_reason": "archive: not a current admitted product"
+    },
+    {
+      "publication_id": "Li-archive-f8f1179036c2",
+      "source_bucket": "archive",
+      "source_index": 37,
+      "identity": {
+        "element": "Li",
+        "ion": "I",
+        "band": "VIS",
+        "instrument": "harps",
+        "holding": "solar_harps_molecfit_corrected",
+        "tier": "GRADED",
+        "selector": "GRADED",
+        "route": "SYNTH",
+        "treatment": "ENGINE-A-3DNLTE",
+        "line_set": null,
+        "indicator": null
+      },
+      "disposition": "archive",
+      "quarantine_codes": [],
+      "visible": false,
+      "omission_reason": "archive: not a current admitted product"
+    },
+    {
+      "publication_id": "Li-archive-b5080a2693aa",
+      "source_bucket": "archive",
+      "source_index": 38,
+      "identity": {
+        "element": "Li",
+        "ion": "I",
+        "band": "VIS",
+        "instrument": "harps",
+        "holding": "solar_harps_molecfit_corrected",
+        "tier": "GRADED",
+        "selector": "GRADED",
+        "route": "SYNTH",
+        "treatment": "ENGINE-A",
+        "line_set": null,
+        "indicator": null
+      },
+      "disposition": "archive",
+      "quarantine_codes": [],
+      "visible": false,
+      "omission_reason": "archive: not a current admitted product"
+    },
+    {
+      "publication_id": "Li-archive-7f7e0362edae",
+      "source_bucket": "archive",
+      "source_index": 39,
+      "identity": {
+        "element": "Li",
+        "ion": "I",
+        "band": "VIS",
+        "instrument": "harps",
+        "holding": "solar_harps_molecfit_corrected",
+        "tier": "ALL",
+        "selector": "SET-LI_AGSS21",
+        "route": "SYNTH",
+        "treatment": "1D-LTE",
+        "line_set": null,
+        "indicator": null
+      },
+      "disposition": "archive",
+      "quarantine_codes": [],
+      "visible": false,
+      "omission_reason": "archive: not a current admitted product"
+    },
+    {
+      "publication_id": "Li-archive-a57df9c937bd",
+      "source_bucket": "archive",
+      "source_index": 40,
+      "identity": {
+        "element": "Li",
+        "ion": "I",
+        "band": "VIS",
+        "instrument": "harps",
+        "holding": "solar_harps_molecfit_corrected",
+        "tier": "ALL",
+        "selector": "SET-LI_AGSS21",
+        "route": "SYNTH",
+        "treatment": "ENGINE-A-3DNLTE",
+        "line_set": null,
+        "indicator": null
+      },
+      "disposition": "archive",
+      "quarantine_codes": [],
+      "visible": false,
+      "omission_reason": "archive: not a current admitted product"
+    },
+    {
+      "publication_id": "Li-archive-0b24e6047a08",
+      "source_bucket": "archive",
+      "source_index": 41,
       "identity": {
         "element": "Li",
         "ion": "I",

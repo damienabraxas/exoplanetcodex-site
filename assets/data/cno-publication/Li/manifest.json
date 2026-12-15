@@ -1,15 +1,15 @@
 {
   "generator": "scripts/generate_cno_publication.py",
   "version": "1.0.0",
-  "source_commit": "14e69bb7df7ba8e26489bd3347596fdde5db1f84",
-  "source_url": "https://github.com/damienabraxas/exoplanetcodex/blob/14e69bb7df7ba8e26489bd3347596fdde5db1f84",
-  "generated_at": "2026-12-14T07:48:12-07:00",
+  "source_commit": "413779722740628673325e7cc1124cde23afae77",
+  "source_url": "https://github.com/damienabraxas/exoplanetcodex/blob/413779722740628673325e7cc1124cde23afae77",
+  "generated_at": "2026-12-15T10:10:49-07:00",
   "timestamp_basis": "source commit timestamp (deterministic build)",
-  "feed_version": "1.42",
-  "feed_updated_at": "2026-12-14T14:46:52Z",
-  "feed_sha256": "cef5e8695ae1646f727a76d5f652bd877a1b33e9f1d2dcc460fae1e1a7efd35f",
+  "feed_version": "1.60",
+  "feed_updated_at": "2026-12-15T17:01:48Z",
+  "feed_sha256": "09799cc01f12e45da3d1a118b8b5a7a70020f13d876ca0ae2c42f835dee644be",
   "source_sha256": {
-    "data/products/solar/Li.json": "cef5e8695ae1646f727a76d5f652bd877a1b33e9f1d2dcc460fae1e1a7efd35f",
+    "data/products/solar/Li.json": "09799cc01f12e45da3d1a118b8b5a7a70020f13d876ca0ae2c42f835dee644be",
     "data/refs/bibliography.csv": "d5d3befaaf327473349a5930b28db91060cf14ce57570a63fa3f5e67849388d4",
     "data/catalog/holdings_manifest_registry.csv": "4498f11d539efa251eb50be8851ca45de2a96b4e0634f293df55d279c23be13d",
     "data/reference/line_sets/REGISTRY.csv": "14ed4667052bef488e4ae4cc6ea29b97a4f150994a9bed342778750ca7192875",
@@ -19,7 +19,7 @@
     "data/reference/li_wang2021/li_wang2021_solar.csv": "99cb957bddf4ad5c4402c3639747926e4725e3aebac3aa974fea5f28fa844c63",
     "data/reference/solar_nlte_tables.yaml": "9e14585acf25578d29d642bf3c9eacbf80a48a86a6d4ee3810a295f9155b3df8"
   },
-  "generator_sha256": "9771ffb2f4ee72155d02dda3a9d41b865eebd1c4afb088692c6383e336aeb97d",
+  "generator_sha256": "1fcbaff1082f6fd840da61ae1cfd1de23c5b357eb91e91ec7bfc10c41ea1db87",
   "reference_resolver_sha256": "f07fabf56e81ca4948c03692ebb1feface68ac01c5724a96a80e8c658e80e371",
   "reference_supplement_sha256": "0001bf4e51cdfa30a8b457f437d83f5320b7c833756b322cefb2a3fb416a6d73",
   "reference_count": 6,
@@ -30,13 +30,13 @@
   "counts": {
     "products": 18,
     "quarantine": 0,
-    "archive": 24,
+    "archive": 42,
     "superseded": 0
   },
   "visible_products": 18,
   "dispositions": {
     "products": 18,
-    "archive": 24
+    "archive": 42
   },
   "highlight_selectors": [],
   "status": "products",
