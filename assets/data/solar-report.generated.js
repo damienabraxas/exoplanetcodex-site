@@ -1483,9 +1483,9 @@ window.SOLAR_REPORT = {
         "registry": "data/registry/problem_children.csv",
         "instrument": "NSO Kitt Peak solar flux atlas · 3800–6910 Å",
         "bandProductCommit": "74c1750a5856a19152b5e004f3eb7fc1614bcba1",
-        "registryCommit": "8af4b81c00f01b41b092f2208fe8fb94b4f49e6f",
-        "scienceGit": "413779722740628673325e7cc1124cde23afae77",
-        "generatedAt": "2026-12-15T17:11:33+00:00"
+        "registryCommit": "348fba4d70b93565454ceb136cee9b3babaf7467",
+        "scienceGit": "2135b08dc8963630030b56edbcf2bb9f0ee438e1",
+        "generatedAt": "2026-12-16T21:06:10+00:00"
       },
       "downloadPath": "/assets/data/solar/FeII_perline.csv",
       "statusDetail": "arbiter · generated"
@@ -1685,18 +1685,19 @@ window.SOLAR_REPORT = {
       "symbol": "K",
       "ion": "I",
       "name": "Potassium",
-      "status": "Pending",
+      "status": "Published",
       "tier": "",
-      "method": "kittpeak: K I 7699 (clean; 7665 in the telluric O2 A-band) — NLTE-wired",
+      "method": "Asplund+2021 line set, 3 lines on kpno_solar_atlas: K I red-optical 5.096, K I NIR 5.271 (K.json v1.57)",
       "asplund": 5.07,
       "measurementNote": "",
+      "appendixPath": "/systems/sol/elements/k/",
       "primaryValue": {
-        "value": 5.099,
-        "sigmaTotal": null,
-        "lineCount": 1.0
+        "value": 5.2171,
+        "sigmaTotal": 0.0476,
+        "lineCount": 3
       },
-      "delta": 0.029,
-      "statusDetail": "pass"
+      "delta": 0.1471,
+      "statusDetail": "published · reference grade · rya-587 budget"
     },
     {
       "atomicNumber": 20,
@@ -6336,7 +6337,7 @@ window.SOLAR_REPORT = {
     "version": "1.0.0",
     "sourceArtifact": "data/products/solar/Fe_perline.csv",
     "instrument": "Kitt Peak solar atlas + Solar gold v5",
-    "gitCommit": "413779722740628673325e7cc1124cde23afae77",
+    "gitCommit": "2135b08dc8963630030b56edbcf2bb9f0ee438e1",
     "productCommit": "7fdb8035823da14662e6ca185160731183b40f05",
     "goldVersion": "Fe_I=v5",
     "generatedAt": "2026-11-17T01:42:35+00:00"
