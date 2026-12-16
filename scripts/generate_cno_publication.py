@@ -26,7 +26,7 @@ ROOT = Path(__file__).resolve().parents[1]
 OUT = Path('assets/data/cno-publication')
 AUDIT = 'data/audit/rya1214_cno_products/'
 IDENTITY = ('element', 'ion', 'band', 'instrument', 'holding', 'tier', 'selector', 'route', 'treatment', 'line_set', 'indicator')
-NAMES = dict(C='Carbon', N='Nitrogen', O='Oxygen', Si='Silicon', Al='Aluminium', Mg='Magnesium', Na='Sodium', Ca='Calcium', Ti='Titanium', Cr='Chromium', V='Vanadium', Ni='Nickel', P='Phosphorus', S='Sulfur', Li='Lithium')
+NAMES = dict(C='Carbon', N='Nitrogen', O='Oxygen', Si='Silicon', Al='Aluminium', Mg='Magnesium', Na='Sodium', Ca='Calcium', Ti='Titanium', Cr='Chromium', V='Vanadium', Ni='Nickel', P='Phosphorus', S='Sulfur', Li='Lithium', K='Potassium')
 #: Elements measured on molecular indicators too; the rest are atomic-only (RYA-1233).
 CNO = ('C', 'N', 'O')
 #: Reader-facing instrument names. Unknown ids fall through unchanged rather than raising.
@@ -53,6 +53,18 @@ CONTEXT = {
           'weak lines (9790 and 10769 \u00c5) read high on every spectrum, and the two products they '
           'disturb most are held back. Every infrared spectrum used here has been corrected for '
           'absorption by the Earth\'s atmosphere, and the lines were checked against it one by one.'),
+    'K': ('Potassium is measured from neutral K I lines in the red and the near-infrared. The two '
+          'strongest lines, the resonance pair at 7665 and 7699 \u00c5, are badly placed: 7665 sits inside a '
+          'band of oxygen absorption from the Earth\'s atmosphere, and on three corrected spectra it gave three '
+          'answers 1 dex apart, so it is measured and shown but never averaged in. 7699 is clean but forms high '
+          'in the atmosphere, where the non-LTE correction is large (about -0.3 dex). The reference lines are '
+          'the three Asplund et al. 2021 used: 6938.8 \u00c5 in the red and 11769.6 and 12522.1 \u00c5 in the '
+          'infrared. No single spectrum we hold at disk centre reaches the infrared, so these are flux values. '
+          'The oscillator strengths are NIST values; for twelve lines NIST lists two fine-structure '
+          'components at one wavelength, and we use their sum. Four weaker lines (8503, 8505, 11690 and '
+          '11773 \u00c5) read high on every spectrum for a reason we have not found; they are kept and '
+          'flagged. The 1D non-LTE values come from our own run on the Amarsi et al. 2020 grid; the 3D '
+          'non-LTE values add the corrections Asplund et al. 2021 published for each line.'),
     'Li': ('Lithium is measured from a single feature: the neutral Li I resonance doublet at 6707.8 \u00c5. '
            'It is very weak in the Sun, only about 1 percent deep, because the Sun has destroyed most of its '
            'original lithium; the abundance in meteorites is about 200 times higher, and the two are not '
@@ -271,6 +283,7 @@ INDICATOR_NAMES = {
     'SET-P_NAHAR2025': '{el} · 1.711 micron line (Nahar & Shafique 2025 calculated gf)',
     'SET-S_AGSS21': '{el} · Asplund et al. 2021 lines',
     'SET-LI_AGSS21': '{el} · Asplund et al. 2021 line',
+    'SET-K_AGSS21': '{el} · Asplund et al. 2021 lines',
     'SET-S_AMARSI2025': '{el} · Amarsi et al. 2025 lines',
 }
 HOLDING_NAMES = {
