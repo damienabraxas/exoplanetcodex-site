@@ -1485,7 +1485,7 @@ window.SOLAR_REPORT = {
         "bandProductCommit": "74c1750a5856a19152b5e004f3eb7fc1614bcba1",
         "registryCommit": "348fba4d70b93565454ceb136cee9b3babaf7467",
         "scienceGit": "bddb30a9a94d0be02ccedf411bd1a35b72ccd6e9",
-        "generatedAt": "2026-12-24T11:39:00+00:00"
+        "generatedAt": "2026-12-24T16:32:56+00:00"
       },
       "downloadPath": "/assets/data/solar/FeII_perline.csv",
       "statusDetail": "arbiter · generated"
@@ -1800,16 +1800,16 @@ window.SOLAR_REPORT = {
       "name": "Manganese",
       "status": "Published",
       "tier": "",
-      "method": "Asplund+2021 line set, 13 lines on kpno_solar_atlas: Mn I violet 5.631, Mn I VIS 5.412 (Mn.json v1.1099)",
+      "method": "Asplund+2021 line set, 12 lines on kpno_solar_atlas: Mn I VIS 5.412 (Mn.json v1.1099)",
       "asplund": 5.42,
       "measurementNote": "",
       "appendixPath": "/systems/sol/elements/mn/",
       "primaryValue": {
-        "value": 5.477,
-        "sigmaTotal": 0.0512,
-        "lineCount": 13
+        "value": 5.412,
+        "sigmaTotal": 0.047,
+        "lineCount": 12
       },
-      "delta": 0.057,
+      "delta": -0.008,
       "statusDetail": "published · reference grade · rya-587 budget"
     },
     {

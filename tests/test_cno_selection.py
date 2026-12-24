@@ -117,6 +117,17 @@ if __name__ == '__main__':
     unittest.main()
 
 
+class LineSetBandTests(unittest.TestCase):
+    def test_mn_headline_is_the_visible_value_and_leaves_the_violet_line_out(self):
+        kw = dict(element='Mn', selector='SET-MN_AGSS21', display='3D-NLTE')
+        vis = p(band='VIS', A=5.412, n_lines=12, **kw)
+        violet = p(band='violet', A=5.631, n_lines=1, **kw)
+        mark = literature_headline([vis, violet], 'Mn')
+        self.assertAlmostEqual(mark['A'], 5.412)
+        self.assertEqual(mark['n_lines'], 12)
+        self.assertIsNone(literature_headline([violet], 'Mn'))
+
+
 class IonCombinationTests(unittest.TestCase):
     def mg(self, ion='I', **kw):
         return p(element='Mg', selector='SET-MG_AGSS21', ion=ion,
