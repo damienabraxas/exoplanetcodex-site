@@ -26,7 +26,7 @@ ROOT = Path(__file__).resolve().parents[1]
 OUT = Path('assets/data/cno-publication')
 AUDIT = 'data/audit/rya1214_cno_products/'
 IDENTITY = ('element', 'ion', 'band', 'instrument', 'holding', 'tier', 'selector', 'route', 'treatment', 'line_set', 'indicator')
-NAMES = dict(C='Carbon', N='Nitrogen', O='Oxygen', Si='Silicon', Al='Aluminium', Mg='Magnesium', Na='Sodium', Ca='Calcium', Ti='Titanium', Cr='Chromium', V='Vanadium', Ni='Nickel', P='Phosphorus', S='Sulfur', Li='Lithium', K='Potassium')
+NAMES = dict(C='Carbon', N='Nitrogen', O='Oxygen', Si='Silicon', Al='Aluminium', Mg='Magnesium', Na='Sodium', Ca='Calcium', Ti='Titanium', Cr='Chromium', V='Vanadium', Ni='Nickel', P='Phosphorus', S='Sulfur', Li='Lithium', K='Potassium', Mn='Manganese')
 #: Elements measured on molecular indicators too; the rest are atomic-only (RYA-1233).
 CNO = ('C', 'N', 'O')
 #: Reader-facing instrument names. Unknown ids fall through unchanged rather than raising.
@@ -53,6 +53,18 @@ CONTEXT = {
           'weak lines (9790 and 10769 \u00c5) read high on every spectrum, and the two products they '
           'disturb most are held back. Every infrared spectrum used here has been corrected for '
           'absorption by the Earth\'s atmosphere, and the lines were checked against it one by one.'),
+    'Mn': ('Manganese is measured from neutral Mn I and ionized Mn II lines, from the near-ultraviolet to '
+           'the K band. Every manganese line is split into several close components by the spin of the '
+           'nucleus. Leaving that out makes a strong line look far too abundant, so the splitting is '
+           'included wherever it has been measured. The best results come from the visible lines, where three '
+           'spectra and nine analyses agree. Departures from LTE raise the value by about 0.03 to 0.05 dex and '
+           'the 3D atmosphere by about 0.1 dex. The bluest lines, below 4200 \u00c5, read high because the '
+           'spectrum there is crowded with other lines, and HARPS reads highest of all. The infrared rests on '
+           'two to four lines with good oscillator strengths and reads slightly high. '
+           'The Theoretical Codex products use calculated oscillator strengths. They are shown so that no '
+           'line is skipped, but the ionized lines among them mostly read far too high and should not be taken as a '
+           'manganese abundance. A single weak line at 9332 \u00c5 on the IAG spectrum gave an impossible value '
+           'and was withdrawn.'),
     'K': ('Potassium is measured from neutral K I lines in the red and the near-infrared. The two '
           'strongest lines, the resonance pair at 7665 and 7699 \u00c5, are badly placed: 7665 sits inside a '
           'band of oxygen absorption from the Earth\'s atmosphere, and on three corrected spectra it gave three '
@@ -284,6 +296,9 @@ INDICATOR_NAMES = {
     'SET-S_AGSS21': '{el} · Asplund et al. 2021 lines',
     'SET-LI_AGSS21': '{el} · Asplund et al. 2021 line',
     'SET-K_AGSS21': '{el} · Asplund et al. 2021 lines',
+    'SET-MN_AGSS21': '{el} · Asplund et al. 2021 lines',
+    'SET-MN_GRADED_ALL': '{el} · every line with a graded oscillator strength',
+    'SET-MN_THEORETICAL': '{el} · lines with calculated oscillator strengths',
     'SET-S_AMARSI2025': '{el} · Amarsi et al. 2025 lines',
 }
 HOLDING_NAMES = {
@@ -580,6 +595,9 @@ POOL_NAMES = {'GRADED': '{el} · Codex-graded lines', 'DEEPGRADED': '{el} · Dee
 def lines_name(p):
     sel = str(p.get('selector') or p.get('indicator') or '')
     el = f'{p["element"]} {p["ion"]}'
+    if sel.endswith('-FREECONT'):
+        # The same lines fitted a second time with the continuum left free (infrared).
+        return lines_name({**p, 'selector': sel.removesuffix('-FREECONT')}) + ' (continuum fitted)'
     if sel in INDICATOR_NAMES:
         return INDICATOR_NAMES[sel].replace('{el}', el)
     if sel in POOL_NAMES:
@@ -941,7 +959,7 @@ def build(science, element, selectors, site=ROOT):
             body += f'<p>{esc(PRELIMINARY[element])}</p>'
     cards = []
     for p in band_highlights(products):
-        spectrum = 'uv' if p['band']=='near-UV' else 'visible' if p['band'] in ('VIS','red-optical') else 'ir'
+        spectrum = 'uv' if p['band'] in ('near-UV','violet') else 'visible' if p['band'] in ('VIS','red-optical') else 'ir'
         cards.append(f'<article class="fe-highlight-{spectrum}" data-highlight-product="{p["publication_id"]}"><h3>{esc(p["band"])}</h3>'
                      f'<strong>{p["A"]:.3f} ± {total_sigma(p):.3f}</strong>'
                      f'<p>{esc(product_label(p))} · {esc(holding_name(p))} · {esc(p["grade"])}</p></article>')
