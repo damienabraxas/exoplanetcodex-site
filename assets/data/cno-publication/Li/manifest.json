@@ -1,25 +1,25 @@
 {
   "generator": "scripts/generate_cno_publication.py",
   "version": "1.0.0",
-  "source_commit": "413779722740628673325e7cc1124cde23afae77",
-  "source_url": "https://github.com/damienabraxas/exoplanetcodex/blob/413779722740628673325e7cc1124cde23afae77",
-  "generated_at": "2026-12-15T10:10:49-07:00",
+  "source_commit": "ea44e74ffc86082a5807d9418a24c2adaf771c48",
+  "source_url": "https://github.com/damienabraxas/exoplanetcodex/blob/ea44e74ffc86082a5807d9418a24c2adaf771c48",
+  "generated_at": "2026-12-24T13:39:07-07:00",
   "timestamp_basis": "source commit timestamp (deterministic build)",
-  "feed_version": "1.60",
-  "feed_updated_at": "2026-12-15T17:01:48Z",
-  "feed_sha256": "09799cc01f12e45da3d1a118b8b5a7a70020f13d876ca0ae2c42f835dee644be",
+  "feed_version": "1.66",
+  "feed_updated_at": "2026-12-23T06:44:46Z",
+  "feed_sha256": "57b006fef59c91419ae434bdaf3ddbda3b2185961e8e31c4226e45c7d8569b47",
   "source_sha256": {
-    "data/products/solar/Li.json": "09799cc01f12e45da3d1a118b8b5a7a70020f13d876ca0ae2c42f835dee644be",
-    "data/refs/bibliography.csv": "d5d3befaaf327473349a5930b28db91060cf14ce57570a63fa3f5e67849388d4",
+    "data/products/solar/Li.json": "57b006fef59c91419ae434bdaf3ddbda3b2185961e8e31c4226e45c7d8569b47",
+    "data/refs/bibliography.csv": "feed5bee7122341c8d87a3b5758b7e07e3e04f803294198766b3c0db67f8010a",
     "data/catalog/holdings_manifest_registry.csv": "4498f11d539efa251eb50be8851ca45de2a96b4e0634f293df55d279c23be13d",
-    "data/reference/line_sets/REGISTRY.csv": "14ed4667052bef488e4ae4cc6ea29b97a4f150994a9bed342778750ca7192875",
-    "data/reference/gf_error_model.csv": "00fa7a66ab23de8ba17ed42d5e89789b54e8a051afb9f31d511e0d01b3e41743",
-    "data/reference/litscan/Li.yaml": "1726b252fb84651a02d196215f8b8a5fb7324c99a39b4083d09e56f018441ab0",
-    "data/nlte_grids/Li_Amarsi2020_PySME.prov.json": "143d2383325aca23e2b83f286b08660e531b9a4f1d1303b2b73f8b33b2cd8275",
+    "data/reference/line_sets/REGISTRY.csv": "d1207d7c69c9a2e18d6be3d93d915f753e7962919566b54c5792a4ad8aa54071",
+    "data/reference/gf_error_model.csv": "8a9a0f92b65fc8f9024be8ab04bb1ad750fa5338f73a5d0d7955e967a1d5038d",
+    "data/reference/litscan/Li.yaml": "9bc9556f0720cffaeffa82f175209f7872f92523eb84e263ebc284d519d0be83",
+    "data/nlte_grids/Li_Amarsi2020_PySME.prov.json": "ac52dfe7f67d04faf448ed6e26217582b0819e1821fdab74de497c2d682b1802",
     "data/reference/li_wang2021/li_wang2021_solar.csv": "99cb957bddf4ad5c4402c3639747926e4725e3aebac3aa974fea5f28fa844c63",
-    "data/reference/solar_nlte_tables.yaml": "9e14585acf25578d29d642bf3c9eacbf80a48a86a6d4ee3810a295f9155b3df8"
+    "data/reference/solar_nlte_tables.yaml": "a5adc888f3f4e2ec42daec42304ae2c3e3feee75420ec8dfeabaaa2c48a8b035"
   },
-  "generator_sha256": "1fcbaff1082f6fd840da61ae1cfd1de23c5b357eb91e91ec7bfc10c41ea1db87",
+  "generator_sha256": "60216c3b95086b6d4be3a4d61b6435ca045070cd4ab24315fbe065265b9f19b0",
   "reference_resolver_sha256": "f07fabf56e81ca4948c03692ebb1feface68ac01c5724a96a80e8c658e80e371",
   "reference_supplement_sha256": "0001bf4e51cdfa30a8b457f437d83f5320b7c833756b322cefb2a3fb416a6d73",
   "reference_count": 6,
@@ -30,13 +30,13 @@
   "counts": {
     "products": 18,
     "quarantine": 0,
-    "archive": 42,
+    "archive": 48,
     "superseded": 0
   },
   "visible_products": 18,
   "dispositions": {
     "products": 18,
-    "archive": 42
+    "archive": 48
   },
   "highlight_selectors": [],
   "status": "products",
