@@ -1484,8 +1484,8 @@ window.SOLAR_REPORT = {
         "instrument": "NSO Kitt Peak solar flux atlas · 3800–6910 Å",
         "bandProductCommit": "74c1750a5856a19152b5e004f3eb7fc1614bcba1",
         "registryCommit": "348fba4d70b93565454ceb136cee9b3babaf7467",
-        "scienceGit": "2135b08dc8963630030b56edbcf2bb9f0ee438e1",
-        "generatedAt": "2026-12-16T21:06:10+00:00"
+        "scienceGit": "bddb30a9a94d0be02ccedf411bd1a35b72ccd6e9",
+        "generatedAt": "2026-12-24T16:32:56+00:00"
       },
       "downloadPath": "/assets/data/solar/FeII_perline.csv",
       "statusDetail": "arbiter · generated"
@@ -1798,18 +1798,19 @@ window.SOLAR_REPORT = {
       "symbol": "Mn",
       "ion": "I",
       "name": "Manganese",
-      "status": "Pending",
+      "status": "Published",
       "tier": "",
-      "method": "HFS synthesis: Mn I 3 lines (6013/6016/6021, Den Hartog e6S→z6P), gf=Den Hartog+2011 (MED), NLTE live Amarsi HFS-resolved",
+      "method": "Asplund+2021 line set, 12 lines on kpno_solar_atlas: Mn I VIS 5.412 (Mn.json v1.1099)",
       "asplund": 5.42,
       "measurementNote": "",
+      "appendixPath": "/systems/sol/elements/mn/",
       "primaryValue": {
-        "value": 5.466,
-        "sigmaTotal": 0.154,
-        "lineCount": 3.0
+        "value": 5.412,
+        "sigmaTotal": 0.047,
+        "lineCount": 12
       },
-      "delta": 0.046,
-      "statusDetail": "pass"
+      "delta": -0.008,
+      "statusDetail": "published · reference grade · rya-587 budget"
     },
     {
       "atomicNumber": 27,
@@ -6337,7 +6338,7 @@ window.SOLAR_REPORT = {
     "version": "1.0.0",
     "sourceArtifact": "data/products/solar/Fe_perline.csv",
     "instrument": "Kitt Peak solar atlas + Solar gold v5",
-    "gitCommit": "2135b08dc8963630030b56edbcf2bb9f0ee438e1",
+    "gitCommit": "bddb30a9a94d0be02ccedf411bd1a35b72ccd6e9",
     "productCommit": "7fdb8035823da14662e6ca185160731183b40f05",
     "goldVersion": "Fe_I=v5",
     "generatedAt": "2026-11-17T01:42:35+00:00"

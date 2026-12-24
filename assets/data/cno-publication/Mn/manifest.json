@@ -1,0 +1,47 @@
+{
+  "generator": "scripts/generate_cno_publication.py",
+  "version": "1.0.0",
+  "source_commit": "bddb30a9a94d0be02ccedf411bd1a35b72ccd6e9",
+  "source_url": "https://github.com/damienabraxas/exoplanetcodex/blob/bddb30a9a94d0be02ccedf411bd1a35b72ccd6e9",
+  "generated_at": "2026-12-24T04:38:25-07:00",
+  "timestamp_basis": "source commit timestamp (deterministic build)",
+  "feed_version": "1.1099",
+  "feed_updated_at": "2026-12-24T11:19:17Z",
+  "feed_sha256": "46112ea1c688addb670373be6bc6a45476f55fac3c2588648cacbfc371a36360",
+  "source_sha256": {
+    "data/products/solar/Mn.json": "46112ea1c688addb670373be6bc6a45476f55fac3c2588648cacbfc371a36360",
+    "data/refs/bibliography.csv": "feed5bee7122341c8d87a3b5758b7e07e3e04f803294198766b3c0db67f8010a",
+    "data/catalog/holdings_manifest_registry.csv": "4498f11d539efa251eb50be8851ca45de2a96b4e0634f293df55d279c23be13d",
+    "data/reference/line_sets/REGISTRY.csv": "d1207d7c69c9a2e18d6be3d93d915f753e7962919566b54c5792a4ad8aa54071",
+    "data/reference/gf_error_model.csv": "8a9a0f92b65fc8f9024be8ab04bb1ad750fa5338f73a5d0d7955e967a1d5038d",
+    "data/reference/litscan/Mn.yaml": "bc52a0b2f952e96d7a2142519cbf8875bdb39d7aa2dd7cafbaac0191adad1ad0",
+    "data/nlte_grids/Mn_Amarsi2020_PySME.prov.json": "9f11a10e21c0c17f7f8dfd9d1e4ebf412ada59fb8f447347e32270cf67703c3c",
+    "data/reference/mn_scott2015/mn_scott2015_lines.csv": "dd14c2f6e904dab6d3ca332e02f27fb972a4a1c69a313e83a8c38b7167b8236a",
+    "data/reference/solar_nlte_tables.yaml": "a5adc888f3f4e2ec42daec42304ae2c3e3feee75420ec8dfeabaaa2c48a8b035",
+    "pipeline/openmulti3d_nlte.py": "dcb202050d1e8eb71e83945c613202540c3ed964e65e2ce7c8bf336a47a18cf0"
+  },
+  "generator_sha256": "60216c3b95086b6d4be3a4d61b6435ca045070cd4ab24315fbe065265b9f19b0",
+  "reference_resolver_sha256": "f07fabf56e81ca4948c03692ebb1feface68ac01c5724a96a80e8c658e80e371",
+  "reference_supplement_sha256": "0001bf4e51cdfa30a8b457f437d83f5320b7c833756b322cefb2a3fb416a6d73",
+  "reference_count": 15,
+  "template_sha256": "7cb6f1d962ceb2614cfca73e6c3b449a783adc30d1b8890e089845f3f9ba840b",
+  "highlight_selectors_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "pdf_generator_sha256": "be948cb041d498234ccead8280b5bdbe2526b4f776540f4e50093b985d9c5a22",
+  "pdf_brand_sha256": "b8b854fc4bde7855b967369d62ac71a06e7580aa581a58c22832e43fe3ebb7f6",
+  "counts": {
+    "products": 818,
+    "quarantine": 28,
+    "archive": 249,
+    "superseded": 0
+  },
+  "visible_products": 818,
+  "dispositions": {
+    "products": 618,
+    "EXPERIMENTAL-NOT-ADOPTED": 200,
+    "quarantine": 28,
+    "archive": 249
+  },
+  "highlight_selectors": [],
+  "status": "products",
+  "table_renderer_sha256": "23390d60a313b8edad8a906411f1dadee8448dc64acf18e35a49b287c163d349"
+}

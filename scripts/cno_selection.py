@@ -37,7 +37,7 @@ REJECTED_SELECTORS = ('MOL-CN_red', 'MOL-NH_AX')
 #: not literature practice. Until it is resolved, only the validated indicator headlines.
 PRIMARY_SELECTORS = {'N': ('MOL-CN_AX_IR',)}
 
-BAND_ORDER = ['near-UV', 'VIS', 'red-optical', 'NIR', 'H', 'J', 'K']
+BAND_ORDER = ['near-UV', 'violet', 'VIS', 'red-optical', 'NIR', 'H', 'J', 'K']
 
 
 def _budget(p):
@@ -363,22 +363,33 @@ def asplund_headline(products, element):
 # tightest. Splitting the set across spectra would average holdings as if independent.
 LINE_SET_SELECTORS = {'Si': 'SET-SI_AGSS21', 'Al': 'SET-AL_AGSS21', 'Na': 'SET-NA_AGSS21',
                       'P': 'SET-P_AGSS21', 'S': 'SET-S_AGSS21',
-                      'Li': 'SET-LI_AGSS21', 'K': 'SET-K_AGSS21'}
+                      'Li': 'SET-LI_AGSS21', 'K': 'SET-K_AGSS21',
+                      'Mn': 'SET-MN_AGSS21'}
 LINE_SET_SOURCE = {'Si': 'Amarsi & Asplund 2017: nine Si I and one Si II line',
                    'Al': 'Nordlander & Lind 2017: the Al I lines of their Table A.1',
                    'Na': 'the five Na I lines of their Table A.1',
                    'P': 'Scott et al. 2015: eight P I lines',
                    'S': 'Scott et al. 2015: eight S I lines',
                    'Li': 'Wang et al. 2021: the Li I 6707 doublet',
-                   'K': 'the three K I lines of their Table A.1'}
+                   'K': 'the three K I lines of their Table A.1',
+                   'Mn': 'Scott et al. 2015: the visible Mn I lines'}
+#: Bands the line-set headline is limited to (Ryan 2026-12-24: the Mn headline is the visible
+#: 3D value, as the literature quotes it). The one violet line of the Mn set, 4082.94 A, stays
+#: published in its own band: our spectra disagree on it by 0.5 dex.
+LINE_SET_BANDS = {'Mn': ('VIS',)}
+LINE_SET_BANDS_NOTE = {'Mn': 'one spectrum. The set\'s one violet line, 4082.94 Å, is listed under its '
+                             'own band and left out here because our spectra disagree on it by 0.5 dex'}
 
 
 def asplund_line_set(products, element):
     sel = LINE_SET_SELECTORS.get(element)
     if sel is None:
         return None
+    bands = LINE_SET_BANDS.get(element)
     by_holding = {}
     for p in products:
+        if bands and p.get('band') not in bands:
+            continue
         if headline_candidate(p) and str(p.get('selector') or '') == sel and total_sigma(p):
             by_holding.setdefault(p.get('holding'), []).append(p)
     best = None
@@ -399,7 +410,9 @@ def asplund_line_set(products, element):
     _, a, s, n, rep = best
     return {'element': element, 'A': a, 'sigma': s, 'n_lines': n, 'kind': 'line_set',
             'rule': (f'the Asplund et al. 2021 line set ({LINE_SET_SOURCE[element]}), '
-                     + (f'{n} lines measured on one spectrum, each part weighted by its uncertainty'
+                     + (f'{n} lines measured on '
+                        + (LINE_SET_BANDS_NOTE[element] if bands else
+                           'one spectrum, each part weighted by its uncertainty')
                         if n != 1 else 'one line measured on one spectrum')),
             'families': [{'family': f'{element} {str(p.get("ion") or "I").strip()}',
                           'A': float(p['A']), 'sigma': float(total_sigma(p)), 'product': p}

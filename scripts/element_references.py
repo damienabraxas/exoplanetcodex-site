@@ -175,6 +175,15 @@ def reconcile_atomic(science, element, feed, audit):
             if key is None and str(s).strip() in ('VALD3', 'BSB', '1997A&A...326..412B') and \
                     sel.removesuffix('-FREECONT') == 'SET-P_BERZINSH1997' and element == 'P':
                 key = 'berzinsh1997_p'
+            # RYA-730, Mn: the theoretical pool takes its calculated gf from VALD extracts (cited to
+            # the VALD paper as the delivery; the set itself is cited to Kurucz) and from Kurucz's
+            # own files. BXPNL is VALD's code for Blackwell-Whitehead et al. 2005.
+            if key is None and element == 'Mn':
+                _s = str(s).strip()
+                key = ('ryabchikova2015' if _s == 'VALD3' or _s.startswith('VALD3 hfs-on extract') else
+                       'kurucz_online' if _s == 'K09' or _s.startswith('Kurucz K07/K16') else
+                       'denhartog2011' if _s.startswith('Den Hartog Lawler Sobeck Sneden Cowan 2011') else
+                       'blackwellwhitehead2005_mn1' if _s == 'BXPNL' else None)
             # Huber & Sandeman 1980 (A&A 86, 95) has no DOI; the Ni I near-UV Reference Grade
             # budget names it by citation ('Huber & Sandeman 1980 (A&A 86, 95), table parsed ...').
             if key is None and str(s).strip().startswith('Huber & Sandeman 1980') and element == 'Ni':
