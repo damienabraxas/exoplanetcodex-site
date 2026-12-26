@@ -1,21 +1,21 @@
 {
   "generator": "scripts/generate_cno_publication.py",
   "version": "1.0.0",
-  "source_commit": "bddb30a9a94d0be02ccedf411bd1a35b72ccd6e9",
-  "source_url": "https://github.com/damienabraxas/exoplanetcodex/blob/bddb30a9a94d0be02ccedf411bd1a35b72ccd6e9",
-  "generated_at": "2026-12-24T04:38:25-07:00",
+  "source_commit": "15ecb078622d61ee83deb89fa485e00fe5ae8496",
+  "source_url": "https://github.com/damienabraxas/exoplanetcodex/blob/15ecb078622d61ee83deb89fa485e00fe5ae8496",
+  "generated_at": "2026-12-26T04:52:58-07:00",
   "timestamp_basis": "source commit timestamp (deterministic build)",
-  "feed_version": "1.1099",
-  "feed_updated_at": "2026-12-24T11:19:17Z",
-  "feed_sha256": "46112ea1c688addb670373be6bc6a45476f55fac3c2588648cacbfc371a36360",
+  "feed_version": "1.1408",
+  "feed_updated_at": "2026-12-26T11:51:58Z",
+  "feed_sha256": "b7ba98af4e4d70daba8153782108f2e14a9af8280a2e1e34529e0cd82f307f34",
   "source_sha256": {
-    "data/products/solar/Mn.json": "46112ea1c688addb670373be6bc6a45476f55fac3c2588648cacbfc371a36360",
-    "data/refs/bibliography.csv": "feed5bee7122341c8d87a3b5758b7e07e3e04f803294198766b3c0db67f8010a",
+    "data/products/solar/Mn.json": "b7ba98af4e4d70daba8153782108f2e14a9af8280a2e1e34529e0cd82f307f34",
+    "data/refs/bibliography.csv": "06ab6be0a7d62dcc1f39c861821479527661773c387297bdb2df076767ab6d7a",
     "data/catalog/holdings_manifest_registry.csv": "4498f11d539efa251eb50be8851ca45de2a96b4e0634f293df55d279c23be13d",
-    "data/reference/line_sets/REGISTRY.csv": "d1207d7c69c9a2e18d6be3d93d915f753e7962919566b54c5792a4ad8aa54071",
-    "data/reference/gf_error_model.csv": "8a9a0f92b65fc8f9024be8ab04bb1ad750fa5338f73a5d0d7955e967a1d5038d",
-    "data/reference/litscan/Mn.yaml": "bc52a0b2f952e96d7a2142519cbf8875bdb39d7aa2dd7cafbaac0191adad1ad0",
-    "data/nlte_grids/Mn_Amarsi2020_PySME.prov.json": "9f11a10e21c0c17f7f8dfd9d1e4ebf412ada59fb8f447347e32270cf67703c3c",
+    "data/reference/line_sets/REGISTRY.csv": "d9a8f368cffdf46d8d1d320356661b10b77fab3a1ee1c0667f3339754a132ad1",
+    "data/reference/gf_error_model.csv": "689d939dbe71f4f247e0096b1903c250d15dfd19209b3e167e0bb1b72f52b67f",
+    "data/reference/litscan/Mn.yaml": "c34f548e7793012f2f053676099669feb279111e4f4490e93a68c6ecb07d5f55",
+    "data/nlte_grids/Mn_Amarsi2020_PySME.prov.json": "0a739b8b98685a7c581918211d4b87d1051aae0d6f1d14915cb2f6759490960c",
     "data/reference/mn_scott2015/mn_scott2015_lines.csv": "dd14c2f6e904dab6d3ca332e02f27fb972a4a1c69a313e83a8c38b7167b8236a",
     "data/reference/solar_nlte_tables.yaml": "a5adc888f3f4e2ec42daec42304ae2c3e3feee75420ec8dfeabaaa2c48a8b035",
     "pipeline/openmulti3d_nlte.py": "dcb202050d1e8eb71e83945c613202540c3ed964e65e2ce7c8bf336a47a18cf0"
@@ -31,7 +31,7 @@
   "counts": {
     "products": 818,
     "quarantine": 28,
-    "archive": 249,
+    "archive": 557,
     "superseded": 0
   },
   "visible_products": 818,
@@ -39,7 +39,7 @@
     "products": 618,
     "EXPERIMENTAL-NOT-ADOPTED": 200,
     "quarantine": 28,
-    "archive": 249
+    "archive": 557
   },
   "highlight_selectors": [],
   "status": "products",

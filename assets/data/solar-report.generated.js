@@ -1484,8 +1484,8 @@ window.SOLAR_REPORT = {
         "instrument": "NSO Kitt Peak solar flux atlas · 3800–6910 Å",
         "bandProductCommit": "74c1750a5856a19152b5e004f3eb7fc1614bcba1",
         "registryCommit": "348fba4d70b93565454ceb136cee9b3babaf7467",
-        "scienceGit": "bddb30a9a94d0be02ccedf411bd1a35b72ccd6e9",
-        "generatedAt": "2026-12-24T16:32:56+00:00"
+        "scienceGit": "15ecb078622d61ee83deb89fa485e00fe5ae8496",
+        "generatedAt": "2026-12-26T11:53:21+00:00"
       },
       "downloadPath": "/assets/data/solar/FeII_perline.csv",
       "statusDetail": "arbiter · generated"
@@ -1800,7 +1800,7 @@ window.SOLAR_REPORT = {
       "name": "Manganese",
       "status": "Published",
       "tier": "",
-      "method": "Asplund+2021 line set, 12 lines on kpno_solar_atlas: Mn I VIS 5.412 (Mn.json v1.1099)",
+      "method": "Asplund+2021 line set, 12 lines on kpno_solar_atlas: Mn I VIS 5.412 (Mn.json v1.1408)",
       "asplund": 5.42,
       "measurementNote": "",
       "appendixPath": "/systems/sol/elements/mn/",
@@ -6338,7 +6338,7 @@ window.SOLAR_REPORT = {
     "version": "1.0.0",
     "sourceArtifact": "data/products/solar/Fe_perline.csv",
     "instrument": "Kitt Peak solar atlas + Solar gold v5",
-    "gitCommit": "bddb30a9a94d0be02ccedf411bd1a35b72ccd6e9",
+    "gitCommit": "15ecb078622d61ee83deb89fa485e00fe5ae8496",
     "productCommit": "7fdb8035823da14662e6ca185160731183b40f05",
     "goldVersion": "Fe_I=v5",
     "generatedAt": "2026-11-17T01:42:35+00:00"
