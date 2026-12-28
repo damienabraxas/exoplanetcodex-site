@@ -151,6 +151,11 @@ def reconcile_atomic(science, element, feed, audit):
             # the Sc-through-Mn compilation; Fe-Ni is FMW (fuhr1988), so only Sc..Mn resolve here.
             if key is None and str(s).strip() == 'MFW' and element in ('Sc', 'Ti', 'V', 'Cr', 'Mn'):
                 key = 'martin1988'
+            # VALD/GES code WSM = Wiese, Smith & Miles 1969 (NSRDS-NBS 22, bibcode
+            # 1969atp..book.....W), the Na-through-Ca volume, so only Na..Ca resolve here (RYA-734).
+            if key is None and str(s).strip() == 'WSM' and element in (
+                    'Na', 'Mg', 'Al', 'Si', 'P', 'S', 'Cl', 'Ar', 'K', 'Ca'):
+                key = 'wiese1969'
             # The Theoretical Codex set CR_ELGUETA2026 records its gf delivery as 'VALD3'; the
             # values are Kurucz 2016 calculations (science SOURCES.yaml gf_basis), so the gf is
             # cited to Kurucz's database with VALD (Ryabchikova+2015) as the delivery lineage.
@@ -190,8 +195,12 @@ def reconcile_atomic(science, element, feed, audit):
                 key = 'huber1980_ni1'
             # The GES v5 report maps K07 to Kurucz's calculated oscillator strengths.
             # K04 (VALD code, Kurucz 2004 release) is the same calculated source (RYA-724, S I).
-            if key is None and str(s).strip() in ('K04', 'K07', 'K08'):
+            # K12 is Kurucz's 2012 calculated release (GES refs.tsv: kurucz.harvard.edu, RYA-734, K I).
+            if key is None and str(s).strip() in ('K04', 'K07', 'K08', 'K12'):
                 key = 'kurucz_online'
+            # GES code KP = Kurucz & Peytremann 1975 (1975SAOSR.362.....K), semi-empirical (RYA-734, K I).
+            if key is None and str(s).strip() == 'KP':
+                key = 'kurucz_peytremann1975'
             if key is None and str(s).strip() == '2003ApJ...' and element == 'Ni' and sel == 'SET-NI_AGSS21':
                 bind(subject, LAYER_ORDER[1], [ref(set_key['NI_AGSS21'])],
                      'Scott et al. list the same log gf for the 4811.98 Å feature. '
