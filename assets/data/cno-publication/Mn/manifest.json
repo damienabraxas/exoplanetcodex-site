@@ -1,15 +1,15 @@
 {
   "generator": "scripts/generate_cno_publication.py",
   "version": "1.0.0",
-  "source_commit": "f4ba75c89b2cb2cec928180954723afe4a0f635a",
-  "source_url": "https://github.com/damienabraxas/exoplanetcodex/blob/f4ba75c89b2cb2cec928180954723afe4a0f635a",
-  "generated_at": "2026-12-28T11:15:07-07:00",
+  "source_commit": "d84262e2de54b6a9f18137c2be8928cabad44697",
+  "source_url": "https://github.com/damienabraxas/exoplanetcodex/blob/d84262e2de54b6a9f18137c2be8928cabad44697",
+  "generated_at": "2026-12-29T00:36:41-07:00",
   "timestamp_basis": "source commit timestamp (deterministic build)",
-  "feed_version": "1.1408",
-  "feed_updated_at": "2026-12-26T11:51:58Z",
-  "feed_sha256": "b7ba98af4e4d70daba8153782108f2e14a9af8280a2e1e34529e0cd82f307f34",
+  "feed_version": "1.1500",
+  "feed_updated_at": "2026-12-29T07:36:21Z",
+  "feed_sha256": "f5010f8cfa1de5bb449b4b37842a461f163b10f543332633aa1228048e392044",
   "source_sha256": {
-    "data/products/solar/Mn.json": "b7ba98af4e4d70daba8153782108f2e14a9af8280a2e1e34529e0cd82f307f34",
+    "data/products/solar/Mn.json": "f5010f8cfa1de5bb449b4b37842a461f163b10f543332633aa1228048e392044",
     "data/refs/bibliography.csv": "9a9901ccefb0ffbedf0329f36d0a738ba9f723295781ec2e54640a2d70dcb43f",
     "data/catalog/holdings_manifest_registry.csv": "4498f11d539efa251eb50be8851ca45de2a96b4e0634f293df55d279c23be13d",
     "data/reference/line_sets/REGISTRY.csv": "d9a8f368cffdf46d8d1d320356661b10b77fab3a1ee1c0667f3339754a132ad1",
@@ -31,7 +31,7 @@
   "counts": {
     "products": 818,
     "quarantine": 28,
-    "archive": 557,
+    "archive": 644,
     "superseded": 0
   },
   "visible_products": 818,
@@ -39,7 +39,7 @@
     "products": 618,
     "EXPERIMENTAL-NOT-ADOPTED": 200,
     "quarantine": 28,
-    "archive": 557
+    "archive": 644
   },
   "highlight_selectors": [],
   "status": "products",
