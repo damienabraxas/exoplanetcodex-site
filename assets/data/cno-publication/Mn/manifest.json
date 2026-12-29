@@ -1,9 +1,9 @@
 {
   "generator": "scripts/generate_cno_publication.py",
   "version": "1.0.0",
-  "source_commit": "d84262e2de54b6a9f18137c2be8928cabad44697",
-  "source_url": "https://github.com/damienabraxas/exoplanetcodex/blob/d84262e2de54b6a9f18137c2be8928cabad44697",
-  "generated_at": "2026-12-29T00:36:41-07:00",
+  "source_commit": "48612e25d8f007430b60f0774f46298f0b45efe6",
+  "source_url": "https://github.com/damienabraxas/exoplanetcodex/blob/48612e25d8f007430b60f0774f46298f0b45efe6",
+  "generated_at": "2026-12-29T01:01:12-07:00",
   "timestamp_basis": "source commit timestamp (deterministic build)",
   "feed_version": "1.1500",
   "feed_updated_at": "2026-12-29T07:36:21Z",
@@ -20,7 +20,7 @@
     "data/reference/solar_nlte_tables.yaml": "a5adc888f3f4e2ec42daec42304ae2c3e3feee75420ec8dfeabaaa2c48a8b035",
     "pipeline/openmulti3d_nlte.py": "dcb202050d1e8eb71e83945c613202540c3ed964e65e2ce7c8bf336a47a18cf0"
   },
-  "generator_sha256": "60216c3b95086b6d4be3a4d61b6435ca045070cd4ab24315fbe065265b9f19b0",
+  "generator_sha256": "467a5b7773d3d0de457fa32bc9b7ae93b79c05c578b342ff1c70540721bc4687",
   "reference_resolver_sha256": "f07fabf56e81ca4948c03692ebb1feface68ac01c5724a96a80e8c658e80e371",
   "reference_supplement_sha256": "0001bf4e51cdfa30a8b457f437d83f5320b7c833756b322cefb2a3fb416a6d73",
   "reference_count": 15,

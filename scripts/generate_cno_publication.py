@@ -447,7 +447,21 @@ EXCLUSION_REASON = {
                       'and no solar analysis in the literature uses it'),
     'DATA_GAP': ('not measurable', 'the line falls in a data gap or a saturated telluric band'),
     'BLEND': ('unmodelled blend', 'a blend the spectrum synthesis cannot model'),
+    'ATOMIC_BLEND': ('contaminated by another atom', 'a stronger line of another element overlaps it, or its '
+                     'wing covers it, and the spectrum synthesis does not reproduce that well enough'),
+    'MOLECULAR_BLEND': ('contaminated by a molecule', 'molecular lines overlap it and the spectrum synthesis '
+                        'does not reproduce them well enough'),
+    'TELLURIC_ADJACENT': ('contaminated by Earth\'s atmosphere', 'absorption in the air above the telescope '
+                          'falls on or beside it'),
+    'BAD_GF': ('unusable oscillator strength', 'its listed strength is wrong, or belongs to a different line'),
+    'ASTROPHYSICAL_GF': ('oscillator strength fitted to the Sun', 'its strength was tuned to match the solar '
+                         'spectrum, so it cannot measure the Sun independently'),
+    'BAD_FIT': ('poor fit', 'the synthetic spectrum does not match the observed line'),
+    'NON_MINIMUM': ('no best fit', 'no abundance in the allowed range fits the line best'),
+    'CONTINUUM_LIMITED': ('continuum too uncertain', 'the line is so weak that small changes in the continuum '
+                          'level move its abundance a lot'),
 }
+EXCLUSION_REASON['ABUNDANCE_OUTLIER'] = EXCLUSION_REASON['ABUND_OUTLIER']
 
 
 def excluded_lines_section(science, element):
@@ -466,7 +480,8 @@ def excluded_lines_section(science, element):
                     or r['status'].strip() != 'active'
                     or 'Sun' not in [o.strip() for o in r['observed_in'].split(';')]):
                 continue
-            m = re.match(r'\s*([0-9]+\.[0-9]+)', r['lambda_or_scope'])
+            #: one entry can name several lines ("4242.081 / 4252.520 / ..."): each gets its row
+            m = re.match(r'\s*([0-9]+\.[0-9]+(?:\s*/\s*[0-9]+\.[0-9]+)*)', r['lambda_or_scope'])
             if not m:
                 continue
             rew = re.search(r'log\(W/lambda\) = (-?[0-9.]+)', r['notes'])
@@ -475,18 +490,19 @@ def excluded_lines_section(science, element):
             if rew:
                 reason += f' (log W/λ = {float(rew.group(1)):.2f})'
             seen.add(cls)
-            rows.append((float(m.group(1)), sp, reason))
+            rows += [(float(w), sp, reason) for w in m.group(1).split('/')]
     if not rows:
         return ''
-    rows.sort()
+    rows = sorted(set(rows))
     body = ''.join(f'<tr><td>{esc(sp)}</td><td class="solar-number">{w:.3f}</td><td>{esc(why)}</td></tr>'
                    for w, sp, why in rows)
     return ('<p class="product-section-intro">These lines are left out of the Sun\'s measurement. '
             'They stay in the line lists: a cooler or more evolved star may measure them well. '
-            'Blended lines are not excluded -- the spectrum synthesis models the blend. '
-            f'{len(rows)} lines.</p><ul>'
-            + ''.join(f'<li><strong>{esc(EXCLUSION_REASON[c][0].capitalize())}</strong>: '
-                      f'{esc(EXCLUSION_REASON[c][1])}.</li>' for c in sorted(seen) if c in EXCLUSION_REASON)
+            'Most blended lines are kept, because the spectrum synthesis models the blend. '
+            f'{len(rows)} line{"" if len(rows) == 1 else "s"}.</p><ul>'
+            + ''.join(f'<li><strong>{esc(EXCLUSION_REASON[c][0][:1].upper() + EXCLUSION_REASON[c][0][1:])}</strong>: '
+                      f'{esc(EXCLUSION_REASON[c][1])}.</li>' 
+                      for c in {EXCLUSION_REASON[k][0]: k for k in sorted(seen) if k in EXCLUSION_REASON}.values())
             + '</ul><div class="table-scroll"><table class="product-recipe"><thead><tr>'
             '<th>Species</th><th>Wavelength (Å, air)</th><th>Why it is excluded</th></tr></thead><tbody>'
             + body + '</tbody></table></div>')
