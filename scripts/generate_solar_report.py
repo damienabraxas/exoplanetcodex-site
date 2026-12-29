@@ -358,6 +358,16 @@ def main() -> None:
             'element': 'Mg', 'ion': 'I', 'verdict': 'published',
             'confidence': 'Deep Grade', 'method': 'best available HARPS VIS Mg I product',
             'verdict_value': '', 'sigma': '', 'n_lines': '', 'delta_vs_asplund': ''})
+    # RYA-1268: the tracker lists the elements phase_c knew. One it never listed (Zn) had a
+    # published feed and an element page but no row here; the feed is what earns the row.
+    for path in sorted((science / 'data/products/solar').glob('*.json')):
+        symbol = path.stem
+        if symbol in atomic_numbers and symbol != 'Fe' and published_landmark(symbol) is not None \
+                and not any(r.get('element') == symbol for r in tracker_rows):
+            tracker_rows.append({
+                'element': symbol, 'ion': 'I', 'verdict': 'published', 'confidence': '',
+                'method': '', 'verdict_value': '', 'sigma': '', 'n_lines': '',
+                'delta_vs_asplund': ''})
     for row in tracker_rows:
         symbol = row["element"]
         if symbol == "Fe" or symbol not in atomic_numbers:

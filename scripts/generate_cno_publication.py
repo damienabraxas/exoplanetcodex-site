@@ -26,7 +26,7 @@ ROOT = Path(__file__).resolve().parents[1]
 OUT = Path('assets/data/cno-publication')
 AUDIT = 'data/audit/rya1214_cno_products/'
 IDENTITY = ('element', 'ion', 'band', 'instrument', 'holding', 'tier', 'selector', 'route', 'treatment', 'line_set', 'indicator')
-NAMES = dict(C='Carbon', N='Nitrogen', O='Oxygen', Si='Silicon', Al='Aluminium', Mg='Magnesium', Na='Sodium', Ca='Calcium', Ti='Titanium', Cr='Chromium', V='Vanadium', Ni='Nickel', P='Phosphorus', S='Sulfur', Li='Lithium', K='Potassium', Mn='Manganese')
+NAMES = dict(C='Carbon', N='Nitrogen', O='Oxygen', Si='Silicon', Al='Aluminium', Mg='Magnesium', Na='Sodium', Ca='Calcium', Ti='Titanium', Cr='Chromium', V='Vanadium', Ni='Nickel', P='Phosphorus', S='Sulfur', Li='Lithium', K='Potassium', Mn='Manganese', Zn='Zinc')
 #: Elements measured on molecular indicators too; the rest are atomic-only (RYA-1233).
 CNO = ('C', 'N', 'O')
 #: Reader-facing instrument names. Unknown ids fall through unchanged rather than raising.
@@ -65,6 +65,30 @@ CONTEXT = {
            'line is skipped, but the ionized lines among them mostly read far too high and should not be taken as a '
            'manganese abundance. A single weak line at 9332 \u00c5 on the IAG spectrum gave an impossible value '
            'and was withdrawn.'),
+    'Zn': ('Zinc is measured from a small number of neutral Zn I lines. The reference lines are the five '
+           'Asplund et al. 2021 used, taken from Grevesse et al. 2015: 4722, 4810 and 6362 \u00c5 in the '
+           'visible, and 11054 and 13053 \u00c5 in the infrared. The headline is measured on the Kitt Peak '
+           'spectrum, which covers four of them; the fifth, 13053 \u00c5, is measured on CRIRES+ and reads '
+           '4.56. The visible lines agree with each other to about 0.1 dex on all three spectra and '
+           'on their own give 4.62 to 4.65. The 11054 \u00c5 line reads about 0.3 dex lower. It sits between two '
+           'strong water lines from the Earth\'s atmosphere, and its value depends on how those are '
+           'removed, so it is the least certain of the five. It is part of the published set and we keep it, '
+           'but it does pull the headline down. '
+           'The 3D and non-LTE values add the corrections Grevesse et al. 2015 published for each '
+           'line: the atmosphere was computed in 3D and the non-LTE step in 1D. Zinc has no model atom in our '
+           'own non-LTE engines yet. The visible line at 4680 \u00c5 has a good laboratory oscillator strength '
+           'and is included in our own line sets, but we found no published non-LTE correction for it in the '
+           'Sun, so it is shown in LTE only. '
+           'In the near-ultraviolet, 3302 and 3345 \u00c5 give 4.55 on one Kitt Peak atlas and 4.30 on the '
+           'other. Lines crowd the spectrum there and the true continuum is hard to see, which '
+           'explains most of the difference; the error bars shown do not include it in full. '
+           'We looked for every other zinc line from 3000 \u00c5 to 2.5 microns, including ionized zinc '
+           'and lines with only calculated oscillator strengths. Nine lines gave a number, but '
+           'other elements, water vapour or unidentified absorption make most of the feature, so they '
+           'are left out of the averages; the Excluded lines table gives the reason for each. No usable Zn II line '
+           'was found in this range. '
+           'Lodders et al. 2025 give 4.55 \u00b1 0.11 for zinc from the solar spectrum; the yellow band in the plot '
+           'shows their other value, 4.65 \u00b1 0.03, which comes from meteorites.'),
     'K': ('Potassium is measured from neutral K I lines in the red and the near-infrared. The two '
           'strongest lines, the resonance pair at 7665 and 7699 \u00c5, are badly placed: 7665 sits inside a '
           'band of oxygen absorption from the Earth\'s atmosphere, and on three corrected spectra it gave three '
@@ -299,6 +323,9 @@ INDICATOR_NAMES = {
     'SET-MN_AGSS21': '{el} · Asplund et al. 2021 lines',
     'SET-MN_GRADED_ALL': '{el} · every line with a graded oscillator strength',
     'SET-MN_THEORETICAL': '{el} · lines with calculated oscillator strengths',
+    'SET-ZN_AGSS21': '{el} · Asplund et al. 2021 lines',
+    'SET-ZN_NIST_ALL': '{el} · every line NIST grades',
+    'SET-ZN_THEORETICAL': '{el} · lines with calculated oscillator strengths',
     'SET-S_AMARSI2025': '{el} · Amarsi et al. 2025 lines',
 }
 HOLDING_NAMES = {

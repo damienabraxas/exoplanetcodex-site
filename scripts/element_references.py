@@ -189,6 +189,10 @@ def reconcile_atomic(science, element, feed, audit):
                        'kurucz_online' if _s == 'K09' or _s.startswith('Kurucz K07/K16') else
                        'denhartog2011' if _s.startswith('Den Hartog Lawler Sobeck Sneden Cowan 2011') else
                        'blackwellwhitehead2005_mn1' if _s == 'BXPNL' else None)
+            # GES/VALD code LMW = Lambert, Mallia & Warner 1969 (1969MNRAS.142...71L), the source of
+            # Zn I 13053.63 (RYA-1268). Zinc only: no other element has been checked against it.
+            if key is None and str(s).strip() == 'LMW' and element == 'Zn':
+                key = 'lambert1969_zn'
             # Huber & Sandeman 1980 (A&A 86, 95) has no DOI; the Ni I near-UV Reference Grade
             # budget names it by citation ('Huber & Sandeman 1980 (A&A 86, 95), table parsed ...').
             if key is None and str(s).strip().startswith('Huber & Sandeman 1980') and element == 'Ni':
