@@ -1485,7 +1485,7 @@ window.SOLAR_REPORT = {
         "bandProductCommit": "74c1750a5856a19152b5e004f3eb7fc1614bcba1",
         "registryCommit": "d84262e2de54b6a9f18137c2be8928cabad44697",
         "scienceGit": "48612e25d8f007430b60f0774f46298f0b45efe6",
-        "generatedAt": "2026-12-29T08:03:13+00:00"
+        "generatedAt": "2026-12-30T20:37:28+00:00"
       },
       "downloadPath": "/assets/data/solar/FeII_perline.csv",
       "statusDetail": "arbiter · generated"
@@ -6338,7 +6338,7 @@ window.SOLAR_REPORT = {
     "version": "1.0.0",
     "sourceArtifact": "data/products/solar/Fe_perline.csv",
     "instrument": "Kitt Peak solar atlas + Solar gold v5",
-    "gitCommit": "48612e25d8f007430b60f0774f46298f0b45efe6",
+    "gitCommit": "842fe4647da32a738e419c81996a0cfc849e7baf",
     "productCommit": "7fdb8035823da14662e6ca185160731183b40f05",
     "goldVersion": "Fe_I=v5",
     "generatedAt": "2026-11-17T01:42:35+00:00"
