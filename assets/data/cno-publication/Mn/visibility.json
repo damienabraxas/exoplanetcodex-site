@@ -18308,7 +18308,7 @@
     "omission_reason": "RYA-1097 gated re-run precedence: this product does NOT pass the RYA-1092 eligibility gate, so it was published into quarantine and did not supersede anything. [ANOMALOUS_SCATTER] line-to-line scatter 1.0939 dex is 8.13x the median of the other treatments of the same line set (species/band/holding, 7 products) -- grossly inconsistent with them (threshold 3.0)."
   },
   {
-    "publication_id": "Mn-quarantine-48c6ae599b99",
+    "publication_id": "Mn-quarantine-d432471a9342",
     "source_bucket": "quarantine",
     "source_index": 13,
     "identity": {
@@ -18317,20 +18317,20 @@
       "band": "NIR",
       "instrument": "iag_fts_solar_atlas",
       "holding": "solar_iag",
-      "tier": "ALL",
-      "selector": "SET-MN_GRADED_ALL",
+      "tier": "GRADED",
+      "selector": "GRADED",
       "route": "SYNTH",
       "treatment": "1D-LTE",
       "line_set": null,
       "indicator": null
     },
     "disposition": "quarantine",
-    "quarantine_codes": null,
+    "quarantine_codes": [],
     "visible": false,
-    "omission_reason": "RYA-730: withdrawn as unusable, on the precedent of the Ni I IAG near-IR ruling (Ryan 2026-11-29) -- one line, 9332.052 A, detected at 3.5 sigma with reduced chi2 8.8 in a water-vapour region, returns A=6.73; the sister line 9243.355 A in the same spectrum limits A(Mn) to below 5.83 (3 sigma). Moved, not deleted."
+    "omission_reason": "RYA-730: withdrawn as unusable, on the precedent of the Ni I IAG near-IR ruling (Ryan 2026-11-29) -- one line, 9332.052 A, detected at 3.5 sigma with reduced chi2 8.8 in a water-vapour region, returns A of about 6.7; the sister line 9243.355 A in the same spectrum limits A(Mn) to below 5.83 (3 sigma). First withdrawn 2026-12-26; the 2026-12-28 republish put it back live from a byte-identical artifact and is corrected here. Moved, not deleted."
   },
   {
-    "publication_id": "Mn-quarantine-593885d6aa10",
+    "publication_id": "Mn-quarantine-4f4751f49538",
     "source_bucket": "quarantine",
     "source_index": 14,
     "identity": {
@@ -18339,20 +18339,20 @@
       "band": "NIR",
       "instrument": "iag_fts_solar_atlas",
       "holding": "solar_iag",
-      "tier": "ALL",
-      "selector": "SET-MN_GRADED_ALL",
+      "tier": "GRADED",
+      "selector": "GRADED",
       "route": "SYNTH",
       "treatment": "ENGINE-A",
       "line_set": null,
       "indicator": null
     },
     "disposition": "quarantine",
-    "quarantine_codes": null,
+    "quarantine_codes": [],
     "visible": false,
-    "omission_reason": "RYA-730: withdrawn as unusable, on the precedent of the Ni I IAG near-IR ruling (Ryan 2026-11-29) -- one line, 9332.052 A, detected at 3.5 sigma with reduced chi2 8.8 in a water-vapour region, returns A=6.76; the sister line 9243.355 A in the same spectrum limits A(Mn) to below 5.83 (3 sigma). Moved, not deleted."
+    "omission_reason": "RYA-730: withdrawn as unusable, on the precedent of the Ni I IAG near-IR ruling (Ryan 2026-11-29) -- one line, 9332.052 A, detected at 3.5 sigma with reduced chi2 8.8 in a water-vapour region, returns A of about 6.7; the sister line 9243.355 A in the same spectrum limits A(Mn) to below 5.83 (3 sigma). First withdrawn 2026-12-26; the 2026-12-28 republish put it back live from a byte-identical artifact and is corrected here. Moved, not deleted."
   },
   {
-    "publication_id": "Mn-quarantine-4c686e3af1d2",
+    "publication_id": "Mn-quarantine-c089f0f70462",
     "source_bucket": "quarantine",
     "source_index": 15,
     "identity": {
@@ -18361,20 +18361,20 @@
       "band": "NIR",
       "instrument": "iag_fts_solar_atlas",
       "holding": "solar_iag",
-      "tier": "ALL",
-      "selector": "SET-MN_GRADED_ALL",
+      "tier": "GRADED",
+      "selector": "GRADED",
       "route": "SYNTH",
       "treatment": "synth-1D-LTE-gerber",
       "line_set": null,
       "indicator": null
     },
     "disposition": "quarantine",
-    "quarantine_codes": null,
+    "quarantine_codes": [],
     "visible": false,
-    "omission_reason": "RYA-730: withdrawn as unusable, on the precedent of the Ni I IAG near-IR ruling (Ryan 2026-11-29) -- one line, 9332.052 A, detected at 3.5 sigma with reduced chi2 8.8 in a water-vapour region, returns A=6.73; the sister line 9243.355 A in the same spectrum limits A(Mn) to below 5.83 (3 sigma). Moved, not deleted."
+    "omission_reason": "RYA-730: withdrawn as unusable, on the precedent of the Ni I IAG near-IR ruling (Ryan 2026-11-29) -- one line, 9332.052 A, detected at 3.5 sigma with reduced chi2 8.8 in a water-vapour region, returns A of about 6.7; the sister line 9243.355 A in the same spectrum limits A(Mn) to below 5.83 (3 sigma). First withdrawn 2026-12-26; the 2026-12-28 republish put it back live from a byte-identical artifact and is corrected here. Moved, not deleted."
   },
   {
-    "publication_id": "Mn-quarantine-5ef76dbdb573",
+    "publication_id": "Mn-quarantine-340390a5f50a",
     "source_bucket": "quarantine",
     "source_index": 16,
     "identity": {
@@ -18383,20 +18383,20 @@
       "band": "NIR",
       "instrument": "iag_fts_solar_atlas",
       "holding": "solar_iag",
-      "tier": "ALL",
-      "selector": "SET-MN_GRADED_ALL",
+      "tier": "GRADED",
+      "selector": "GRADED",
       "route": "SYNTH",
       "treatment": "synth-1D-LTE-openmulti3d",
       "line_set": null,
       "indicator": null
     },
     "disposition": "quarantine",
-    "quarantine_codes": null,
+    "quarantine_codes": [],
     "visible": false,
-    "omission_reason": "RYA-730: withdrawn as unusable, on the precedent of the Ni I IAG near-IR ruling (Ryan 2026-11-29) -- one line, 9332.052 A, detected at 3.5 sigma with reduced chi2 8.8 in a water-vapour region, returns A=6.73; the sister line 9243.355 A in the same spectrum limits A(Mn) to below 5.83 (3 sigma). Moved, not deleted."
+    "omission_reason": "RYA-730: withdrawn as unusable, on the precedent of the Ni I IAG near-IR ruling (Ryan 2026-11-29) -- one line, 9332.052 A, detected at 3.5 sigma with reduced chi2 8.8 in a water-vapour region, returns A of about 6.7; the sister line 9243.355 A in the same spectrum limits A(Mn) to below 5.83 (3 sigma). First withdrawn 2026-12-26; the 2026-12-28 republish put it back live from a byte-identical artifact and is corrected here. Moved, not deleted."
   },
   {
-    "publication_id": "Mn-quarantine-d07366446053",
+    "publication_id": "Mn-quarantine-7c6c105bfc05",
     "source_bucket": "quarantine",
     "source_index": 17,
     "identity": {
@@ -18405,20 +18405,20 @@
       "band": "NIR",
       "instrument": "iag_fts_solar_atlas",
       "holding": "solar_iag",
-      "tier": "ALL",
-      "selector": "SET-MN_GRADED_ALL",
+      "tier": "GRADED",
+      "selector": "GRADED",
       "route": "SYNTH",
       "treatment": "synth-mean3D-LTE-gerber-stagger",
       "line_set": null,
       "indicator": null
     },
     "disposition": "quarantine",
-    "quarantine_codes": null,
+    "quarantine_codes": [],
     "visible": false,
-    "omission_reason": "RYA-730: withdrawn as unusable, on the precedent of the Ni I IAG near-IR ruling (Ryan 2026-11-29) -- one line, 9332.052 A, detected at 3.5 sigma with reduced chi2 8.8 in a water-vapour region, returns A=6.78; the sister line 9243.355 A in the same spectrum limits A(Mn) to below 5.83 (3 sigma). Moved, not deleted."
+    "omission_reason": "RYA-730: withdrawn as unusable, on the precedent of the Ni I IAG near-IR ruling (Ryan 2026-11-29) -- one line, 9332.052 A, detected at 3.5 sigma with reduced chi2 8.8 in a water-vapour region, returns A of about 6.7; the sister line 9243.355 A in the same spectrum limits A(Mn) to below 5.83 (3 sigma). First withdrawn 2026-12-26; the 2026-12-28 republish put it back live from a byte-identical artifact and is corrected here. Moved, not deleted."
   },
   {
-    "publication_id": "Mn-quarantine-511f206fed59",
+    "publication_id": "Mn-quarantine-93b79150c24d",
     "source_bucket": "quarantine",
     "source_index": 18,
     "identity": {
@@ -18427,20 +18427,20 @@
       "band": "NIR",
       "instrument": "iag_fts_solar_atlas",
       "holding": "solar_iag",
-      "tier": "GRADED",
-      "selector": "GRADED",
+      "tier": "REFERENCE",
+      "selector": "REFERENCE",
       "route": "SYNTH",
       "treatment": "1D-LTE",
       "line_set": null,
       "indicator": null
     },
     "disposition": "quarantine",
-    "quarantine_codes": null,
+    "quarantine_codes": [],
     "visible": false,
-    "omission_reason": "RYA-730: withdrawn as unusable, on the precedent of the Ni I IAG near-IR ruling (Ryan 2026-11-29) -- one line, 9332.052 A, detected at 3.5 sigma with reduced chi2 8.8 in a water-vapour region, returns A=6.73; the sister line 9243.355 A in the same spectrum limits A(Mn) to below 5.83 (3 sigma). Moved, not deleted."
+    "omission_reason": "RYA-730: withdrawn as unusable, on the precedent of the Ni I IAG near-IR ruling (Ryan 2026-11-29) -- one line, 9332.052 A, detected at 3.5 sigma with reduced chi2 8.8 in a water-vapour region, returns A of about 6.7; the sister line 9243.355 A in the same spectrum limits A(Mn) to below 5.83 (3 sigma). First withdrawn 2026-12-26; the 2026-12-28 republish put it back live from a byte-identical artifact and is corrected here. Moved, not deleted."
   },
   {
-    "publication_id": "Mn-quarantine-5eca94a0989e",
+    "publication_id": "Mn-quarantine-c7a3ce3da24a",
     "source_bucket": "quarantine",
     "source_index": 19,
     "identity": {
@@ -18449,20 +18449,20 @@
       "band": "NIR",
       "instrument": "iag_fts_solar_atlas",
       "holding": "solar_iag",
-      "tier": "GRADED",
-      "selector": "GRADED",
+      "tier": "REFERENCE",
+      "selector": "REFERENCE",
       "route": "SYNTH",
       "treatment": "ENGINE-A",
       "line_set": null,
       "indicator": null
     },
     "disposition": "quarantine",
-    "quarantine_codes": null,
+    "quarantine_codes": [],
     "visible": false,
-    "omission_reason": "RYA-730: withdrawn as unusable, on the precedent of the Ni I IAG near-IR ruling (Ryan 2026-11-29) -- one line, 9332.052 A, detected at 3.5 sigma with reduced chi2 8.8 in a water-vapour region, returns A=6.76; the sister line 9243.355 A in the same spectrum limits A(Mn) to below 5.83 (3 sigma). Moved, not deleted."
+    "omission_reason": "RYA-730: withdrawn as unusable, on the precedent of the Ni I IAG near-IR ruling (Ryan 2026-11-29) -- one line, 9332.052 A, detected at 3.5 sigma with reduced chi2 8.8 in a water-vapour region, returns A of about 6.7; the sister line 9243.355 A in the same spectrum limits A(Mn) to below 5.83 (3 sigma). First withdrawn 2026-12-26; the 2026-12-28 republish put it back live from a byte-identical artifact and is corrected here. Moved, not deleted."
   },
   {
-    "publication_id": "Mn-quarantine-b2732765209c",
+    "publication_id": "Mn-quarantine-8a16bb9c170e",
     "source_bucket": "quarantine",
     "source_index": 20,
     "identity": {
@@ -18471,20 +18471,20 @@
       "band": "NIR",
       "instrument": "iag_fts_solar_atlas",
       "holding": "solar_iag",
-      "tier": "GRADED",
-      "selector": "GRADED",
+      "tier": "REFERENCE",
+      "selector": "REFERENCE",
       "route": "SYNTH",
       "treatment": "synth-1D-LTE-gerber",
       "line_set": null,
       "indicator": null
     },
     "disposition": "quarantine",
-    "quarantine_codes": null,
+    "quarantine_codes": [],
     "visible": false,
-    "omission_reason": "RYA-730: withdrawn as unusable, on the precedent of the Ni I IAG near-IR ruling (Ryan 2026-11-29) -- one line, 9332.052 A, detected at 3.5 sigma with reduced chi2 8.8 in a water-vapour region, returns A=6.73; the sister line 9243.355 A in the same spectrum limits A(Mn) to below 5.83 (3 sigma). Moved, not deleted."
+    "omission_reason": "RYA-730: withdrawn as unusable, on the precedent of the Ni I IAG near-IR ruling (Ryan 2026-11-29) -- one line, 9332.052 A, detected at 3.5 sigma with reduced chi2 8.8 in a water-vapour region, returns A of about 6.7; the sister line 9243.355 A in the same spectrum limits A(Mn) to below 5.83 (3 sigma). First withdrawn 2026-12-26; the 2026-12-28 republish put it back live from a byte-identical artifact and is corrected here. Moved, not deleted."
   },
   {
-    "publication_id": "Mn-quarantine-ca18ea314797",
+    "publication_id": "Mn-quarantine-75fa3c6dccef",
     "source_bucket": "quarantine",
     "source_index": 21,
     "identity": {
@@ -18493,20 +18493,20 @@
       "band": "NIR",
       "instrument": "iag_fts_solar_atlas",
       "holding": "solar_iag",
-      "tier": "GRADED",
-      "selector": "GRADED",
+      "tier": "REFERENCE",
+      "selector": "REFERENCE",
       "route": "SYNTH",
       "treatment": "synth-1D-LTE-openmulti3d",
       "line_set": null,
       "indicator": null
     },
     "disposition": "quarantine",
-    "quarantine_codes": null,
+    "quarantine_codes": [],
     "visible": false,
-    "omission_reason": "RYA-730: withdrawn as unusable, on the precedent of the Ni I IAG near-IR ruling (Ryan 2026-11-29) -- one line, 9332.052 A, detected at 3.5 sigma with reduced chi2 8.8 in a water-vapour region, returns A=6.73; the sister line 9243.355 A in the same spectrum limits A(Mn) to below 5.83 (3 sigma). Moved, not deleted."
+    "omission_reason": "RYA-730: withdrawn as unusable, on the precedent of the Ni I IAG near-IR ruling (Ryan 2026-11-29) -- one line, 9332.052 A, detected at 3.5 sigma with reduced chi2 8.8 in a water-vapour region, returns A of about 6.7; the sister line 9243.355 A in the same spectrum limits A(Mn) to below 5.83 (3 sigma). First withdrawn 2026-12-26; the 2026-12-28 republish put it back live from a byte-identical artifact and is corrected here. Moved, not deleted."
   },
   {
-    "publication_id": "Mn-quarantine-2ccc39a6bcae",
+    "publication_id": "Mn-quarantine-84a31d07ec83",
     "source_bucket": "quarantine",
     "source_index": 22,
     "identity": {
@@ -18515,20 +18515,20 @@
       "band": "NIR",
       "instrument": "iag_fts_solar_atlas",
       "holding": "solar_iag",
-      "tier": "GRADED",
-      "selector": "GRADED",
+      "tier": "REFERENCE",
+      "selector": "REFERENCE",
       "route": "SYNTH",
       "treatment": "synth-mean3D-LTE-gerber-stagger",
       "line_set": null,
       "indicator": null
     },
     "disposition": "quarantine",
-    "quarantine_codes": null,
+    "quarantine_codes": [],
     "visible": false,
-    "omission_reason": "RYA-730: withdrawn as unusable, on the precedent of the Ni I IAG near-IR ruling (Ryan 2026-11-29) -- one line, 9332.052 A, detected at 3.5 sigma with reduced chi2 8.8 in a water-vapour region, returns A=6.78; the sister line 9243.355 A in the same spectrum limits A(Mn) to below 5.83 (3 sigma). Moved, not deleted."
+    "omission_reason": "RYA-730: withdrawn as unusable, on the precedent of the Ni I IAG near-IR ruling (Ryan 2026-11-29) -- one line, 9332.052 A, detected at 3.5 sigma with reduced chi2 8.8 in a water-vapour region, returns A of about 6.7; the sister line 9243.355 A in the same spectrum limits A(Mn) to below 5.83 (3 sigma). First withdrawn 2026-12-26; the 2026-12-28 republish put it back live from a byte-identical artifact and is corrected here. Moved, not deleted."
   },
   {
-    "publication_id": "Mn-quarantine-dac1cd6d182e",
+    "publication_id": "Mn-quarantine-0bf8906d84be",
     "source_bucket": "quarantine",
     "source_index": 23,
     "identity": {
@@ -18537,20 +18537,20 @@
       "band": "NIR",
       "instrument": "iag_fts_solar_atlas",
       "holding": "solar_iag",
-      "tier": "REFERENCE",
-      "selector": "REFERENCE",
+      "tier": "ALL",
+      "selector": "SET-MN_GRADED_ALL",
       "route": "SYNTH",
       "treatment": "1D-LTE",
       "line_set": null,
       "indicator": null
     },
     "disposition": "quarantine",
-    "quarantine_codes": null,
+    "quarantine_codes": [],
     "visible": false,
-    "omission_reason": "RYA-730: withdrawn as unusable, on the precedent of the Ni I IAG near-IR ruling (Ryan 2026-11-29) -- one line, 9332.052 A, detected at 3.5 sigma with reduced chi2 8.8 in a water-vapour region, returns A=6.73; the sister line 9243.355 A in the same spectrum limits A(Mn) to below 5.83 (3 sigma). Moved, not deleted."
+    "omission_reason": "RYA-730: withdrawn as unusable, on the precedent of the Ni I IAG near-IR ruling (Ryan 2026-11-29) -- one line, 9332.052 A, detected at 3.5 sigma with reduced chi2 8.8 in a water-vapour region, returns A of about 6.7; the sister line 9243.355 A in the same spectrum limits A(Mn) to below 5.83 (3 sigma). First withdrawn 2026-12-26; the 2026-12-28 republish put it back live from a byte-identical artifact and is corrected here. Moved, not deleted."
   },
   {
-    "publication_id": "Mn-quarantine-66db2fd6f770",
+    "publication_id": "Mn-quarantine-a7545569bf67",
     "source_bucket": "quarantine",
     "source_index": 24,
     "identity": {
@@ -18559,20 +18559,20 @@
       "band": "NIR",
       "instrument": "iag_fts_solar_atlas",
       "holding": "solar_iag",
-      "tier": "REFERENCE",
-      "selector": "REFERENCE",
+      "tier": "ALL",
+      "selector": "SET-MN_GRADED_ALL",
       "route": "SYNTH",
       "treatment": "ENGINE-A",
       "line_set": null,
       "indicator": null
     },
     "disposition": "quarantine",
-    "quarantine_codes": null,
+    "quarantine_codes": [],
     "visible": false,
-    "omission_reason": "RYA-730: withdrawn as unusable, on the precedent of the Ni I IAG near-IR ruling (Ryan 2026-11-29) -- one line, 9332.052 A, detected at 3.5 sigma with reduced chi2 8.8 in a water-vapour region, returns A=6.76; the sister line 9243.355 A in the same spectrum limits A(Mn) to below 5.83 (3 sigma). Moved, not deleted."
+    "omission_reason": "RYA-730: withdrawn as unusable, on the precedent of the Ni I IAG near-IR ruling (Ryan 2026-11-29) -- one line, 9332.052 A, detected at 3.5 sigma with reduced chi2 8.8 in a water-vapour region, returns A of about 6.7; the sister line 9243.355 A in the same spectrum limits A(Mn) to below 5.83 (3 sigma). First withdrawn 2026-12-26; the 2026-12-28 republish put it back live from a byte-identical artifact and is corrected here. Moved, not deleted."
   },
   {
-    "publication_id": "Mn-quarantine-78383363dd45",
+    "publication_id": "Mn-quarantine-33a5afd376ea",
     "source_bucket": "quarantine",
     "source_index": 25,
     "identity": {
@@ -18581,20 +18581,20 @@
       "band": "NIR",
       "instrument": "iag_fts_solar_atlas",
       "holding": "solar_iag",
-      "tier": "REFERENCE",
-      "selector": "REFERENCE",
+      "tier": "ALL",
+      "selector": "SET-MN_GRADED_ALL",
       "route": "SYNTH",
       "treatment": "synth-1D-LTE-gerber",
       "line_set": null,
       "indicator": null
     },
     "disposition": "quarantine",
-    "quarantine_codes": null,
+    "quarantine_codes": [],
     "visible": false,
-    "omission_reason": "RYA-730: withdrawn as unusable, on the precedent of the Ni I IAG near-IR ruling (Ryan 2026-11-29) -- one line, 9332.052 A, detected at 3.5 sigma with reduced chi2 8.8 in a water-vapour region, returns A=6.73; the sister line 9243.355 A in the same spectrum limits A(Mn) to below 5.83 (3 sigma). Moved, not deleted."
+    "omission_reason": "RYA-730: withdrawn as unusable, on the precedent of the Ni I IAG near-IR ruling (Ryan 2026-11-29) -- one line, 9332.052 A, detected at 3.5 sigma with reduced chi2 8.8 in a water-vapour region, returns A of about 6.7; the sister line 9243.355 A in the same spectrum limits A(Mn) to below 5.83 (3 sigma). First withdrawn 2026-12-26; the 2026-12-28 republish put it back live from a byte-identical artifact and is corrected here. Moved, not deleted."
   },
   {
-    "publication_id": "Mn-quarantine-43a8cfa06c8a",
+    "publication_id": "Mn-quarantine-ac6a6dbc1f6d",
     "source_bucket": "quarantine",
     "source_index": 26,
     "identity": {
@@ -18603,20 +18603,20 @@
       "band": "NIR",
       "instrument": "iag_fts_solar_atlas",
       "holding": "solar_iag",
-      "tier": "REFERENCE",
-      "selector": "REFERENCE",
+      "tier": "ALL",
+      "selector": "SET-MN_GRADED_ALL",
       "route": "SYNTH",
       "treatment": "synth-1D-LTE-openmulti3d",
       "line_set": null,
       "indicator": null
     },
     "disposition": "quarantine",
-    "quarantine_codes": null,
+    "quarantine_codes": [],
     "visible": false,
-    "omission_reason": "RYA-730: withdrawn as unusable, on the precedent of the Ni I IAG near-IR ruling (Ryan 2026-11-29) -- one line, 9332.052 A, detected at 3.5 sigma with reduced chi2 8.8 in a water-vapour region, returns A=6.73; the sister line 9243.355 A in the same spectrum limits A(Mn) to below 5.83 (3 sigma). Moved, not deleted."
+    "omission_reason": "RYA-730: withdrawn as unusable, on the precedent of the Ni I IAG near-IR ruling (Ryan 2026-11-29) -- one line, 9332.052 A, detected at 3.5 sigma with reduced chi2 8.8 in a water-vapour region, returns A of about 6.7; the sister line 9243.355 A in the same spectrum limits A(Mn) to below 5.83 (3 sigma). First withdrawn 2026-12-26; the 2026-12-28 republish put it back live from a byte-identical artifact and is corrected here. Moved, not deleted."
   },
   {
-    "publication_id": "Mn-quarantine-572f2bf865f8",
+    "publication_id": "Mn-quarantine-2bca5def4e03",
     "source_bucket": "quarantine",
     "source_index": 27,
     "identity": {
@@ -18625,17 +18625,17 @@
       "band": "NIR",
       "instrument": "iag_fts_solar_atlas",
       "holding": "solar_iag",
-      "tier": "REFERENCE",
-      "selector": "REFERENCE",
+      "tier": "ALL",
+      "selector": "SET-MN_GRADED_ALL",
       "route": "SYNTH",
       "treatment": "synth-mean3D-LTE-gerber-stagger",
       "line_set": null,
       "indicator": null
     },
     "disposition": "quarantine",
-    "quarantine_codes": null,
+    "quarantine_codes": [],
     "visible": false,
-    "omission_reason": "RYA-730: withdrawn as unusable, on the precedent of the Ni I IAG near-IR ruling (Ryan 2026-11-29) -- one line, 9332.052 A, detected at 3.5 sigma with reduced chi2 8.8 in a water-vapour region, returns A=6.78; the sister line 9243.355 A in the same spectrum limits A(Mn) to below 5.83 (3 sigma). Moved, not deleted."
+    "omission_reason": "RYA-730: withdrawn as unusable, on the precedent of the Ni I IAG near-IR ruling (Ryan 2026-11-29) -- one line, 9332.052 A, detected at 3.5 sigma with reduced chi2 8.8 in a water-vapour region, returns A of about 6.7; the sister line 9243.355 A in the same spectrum limits A(Mn) to below 5.83 (3 sigma). First withdrawn 2026-12-26; the 2026-12-28 republish put it back live from a byte-identical artifact and is corrected here. Moved, not deleted."
   },
   {
     "publication_id": "Mn-archive-5171e0238dce",
@@ -31296,5 +31296,1945 @@
     "quarantine_codes": [],
     "visible": false,
     "omission_reason": "archive: not a current admitted product"
+  },
+  {
+    "publication_id": "Mn-archive-ae98693953f2",
+    "source_bucket": "archive",
+    "source_index": 557,
+    "identity": {
+      "element": "Mn",
+      "ion": "I",
+      "band": "near-UV",
+      "instrument": "kpno_solar_atlas",
+      "holding": "solar_kpno_kurucz2005_corrected",
+      "tier": "REFERENCE",
+      "selector": "REFERENCE",
+      "route": "SYNTH",
+      "treatment": "synth-1D-LTE-gerber",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "archive",
+    "quarantine_codes": [],
+    "visible": false,
+    "omission_reason": "archive: not a current admitted product"
+  },
+  {
+    "publication_id": "Mn-archive-42f983ce741f",
+    "source_bucket": "archive",
+    "source_index": 558,
+    "identity": {
+      "element": "Mn",
+      "ion": "I",
+      "band": "near-UV",
+      "instrument": "kpno_solar_atlas",
+      "holding": "solar_kpno_kurucz2005_corrected",
+      "tier": "ALL",
+      "selector": "SET-MN_GRADED_ALL",
+      "route": "SYNTH",
+      "treatment": "synth-1D-LTE-gerber",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "archive",
+    "quarantine_codes": [],
+    "visible": false,
+    "omission_reason": "archive: not a current admitted product"
+  },
+  {
+    "publication_id": "Mn-archive-1b86798c8aaa",
+    "source_bucket": "archive",
+    "source_index": 559,
+    "identity": {
+      "element": "Mn",
+      "ion": "I",
+      "band": "near-UV",
+      "instrument": "kpno_solar_atlas",
+      "holding": "solar_kpno_kurucz2005_corrected",
+      "tier": "REFERENCE",
+      "selector": "REFERENCE",
+      "route": "SYNTH",
+      "treatment": "synth-mean3D-NLTE-gerber-stagger",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "archive",
+    "quarantine_codes": [],
+    "visible": false,
+    "omission_reason": "archive: not a current admitted product"
+  },
+  {
+    "publication_id": "Mn-archive-382e48dfe9ed",
+    "source_bucket": "archive",
+    "source_index": 560,
+    "identity": {
+      "element": "Mn",
+      "ion": "I",
+      "band": "near-UV",
+      "instrument": "kpno_solar_atlas",
+      "holding": "solar_kpno_kurucz2005_corrected",
+      "tier": "ALL",
+      "selector": "SET-MN_GRADED_ALL",
+      "route": "SYNTH",
+      "treatment": "synth-mean3D-NLTE-gerber-stagger",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "archive",
+    "quarantine_codes": [],
+    "visible": false,
+    "omission_reason": "archive: not a current admitted product"
+  },
+  {
+    "publication_id": "Mn-archive-3c0431bb387b",
+    "source_bucket": "archive",
+    "source_index": 561,
+    "identity": {
+      "element": "Mn",
+      "ion": "I",
+      "band": "near-UV",
+      "instrument": "kpno_solar_atlas",
+      "holding": "solar_kpno_kurucz2005_corrected",
+      "tier": "REFERENCE",
+      "selector": "REFERENCE",
+      "route": "SYNTH",
+      "treatment": "synth-mean3D-LTE-gerber-stagger",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "archive",
+    "quarantine_codes": [],
+    "visible": false,
+    "omission_reason": "archive: not a current admitted product"
+  },
+  {
+    "publication_id": "Mn-archive-db730716f6f3",
+    "source_bucket": "archive",
+    "source_index": 562,
+    "identity": {
+      "element": "Mn",
+      "ion": "I",
+      "band": "near-UV",
+      "instrument": "kpno_solar_atlas",
+      "holding": "solar_kpno_kurucz2005_corrected",
+      "tier": "ALL",
+      "selector": "SET-MN_GRADED_ALL",
+      "route": "SYNTH",
+      "treatment": "synth-mean3D-LTE-gerber-stagger",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "archive",
+    "quarantine_codes": [],
+    "visible": false,
+    "omission_reason": "archive: not a current admitted product"
+  },
+  {
+    "publication_id": "Mn-archive-a42dbb474b02",
+    "source_bucket": "archive",
+    "source_index": 563,
+    "identity": {
+      "element": "Mn",
+      "ion": "I",
+      "band": "near-UV",
+      "instrument": "kpno_solar_atlas",
+      "holding": "solar_kpno_kurucz2005_corrected",
+      "tier": "REFERENCE",
+      "selector": "REFERENCE",
+      "route": "SYNTH",
+      "treatment": "ENGINE-B-NLTE",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "archive",
+    "quarantine_codes": [],
+    "visible": false,
+    "omission_reason": "archive: not a current admitted product"
+  },
+  {
+    "publication_id": "Mn-archive-b187f53d483a",
+    "source_bucket": "archive",
+    "source_index": 564,
+    "identity": {
+      "element": "Mn",
+      "ion": "I",
+      "band": "near-UV",
+      "instrument": "kpno_solar_atlas",
+      "holding": "solar_kpno_kurucz2005_corrected",
+      "tier": "ALL",
+      "selector": "SET-MN_GRADED_ALL",
+      "route": "SYNTH",
+      "treatment": "ENGINE-B-NLTE",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "archive",
+    "quarantine_codes": [],
+    "visible": false,
+    "omission_reason": "archive: not a current admitted product"
+  },
+  {
+    "publication_id": "Mn-archive-84fe5ba96adc",
+    "source_bucket": "archive",
+    "source_index": 565,
+    "identity": {
+      "element": "Mn",
+      "ion": "I",
+      "band": "near-UV",
+      "instrument": "kpno_solar_atlas",
+      "holding": "solar_kpno_kurucz2005_corrected",
+      "tier": "REFERENCE",
+      "selector": "REFERENCE",
+      "route": "SYNTH",
+      "treatment": "synth-1D-LTE-openmulti3d",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "archive",
+    "quarantine_codes": [],
+    "visible": false,
+    "omission_reason": "archive: not a current admitted product"
+  },
+  {
+    "publication_id": "Mn-archive-fd7460254cee",
+    "source_bucket": "archive",
+    "source_index": 566,
+    "identity": {
+      "element": "Mn",
+      "ion": "I",
+      "band": "near-UV",
+      "instrument": "kpno_solar_atlas",
+      "holding": "solar_kpno_kurucz2005_corrected",
+      "tier": "ALL",
+      "selector": "SET-MN_GRADED_ALL",
+      "route": "SYNTH",
+      "treatment": "synth-1D-LTE-openmulti3d",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "archive",
+    "quarantine_codes": [],
+    "visible": false,
+    "omission_reason": "archive: not a current admitted product"
+  },
+  {
+    "publication_id": "Mn-archive-710ee0a1115a",
+    "source_bucket": "archive",
+    "source_index": 567,
+    "identity": {
+      "element": "Mn",
+      "ion": "I",
+      "band": "near-UV",
+      "instrument": "kpno_solar_atlas",
+      "holding": "solar_kpno_kurucz2005_corrected",
+      "tier": "REFERENCE",
+      "selector": "REFERENCE",
+      "route": "SYNTH",
+      "treatment": "synth-1D-NLTE-openmulti3d",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "archive",
+    "quarantine_codes": [],
+    "visible": false,
+    "omission_reason": "archive: not a current admitted product"
+  },
+  {
+    "publication_id": "Mn-archive-0d77128918f2",
+    "source_bucket": "archive",
+    "source_index": 568,
+    "identity": {
+      "element": "Mn",
+      "ion": "I",
+      "band": "near-UV",
+      "instrument": "kpno_solar_atlas",
+      "holding": "solar_kpno_kurucz2005_corrected",
+      "tier": "ALL",
+      "selector": "SET-MN_GRADED_ALL",
+      "route": "SYNTH",
+      "treatment": "synth-1D-NLTE-openmulti3d",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "archive",
+    "quarantine_codes": [],
+    "visible": false,
+    "omission_reason": "archive: not a current admitted product"
+  },
+  {
+    "publication_id": "Mn-archive-279cf2f5f0ab",
+    "source_bucket": "archive",
+    "source_index": 569,
+    "identity": {
+      "element": "Mn",
+      "ion": "I",
+      "band": "near-UV",
+      "instrument": "kpno_solar_atlas",
+      "holding": "solar_kpno_kurucz2005_corrected",
+      "tier": "REFERENCE",
+      "selector": "REFERENCE",
+      "route": "SYNTH",
+      "treatment": "1D-LTE",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "archive",
+    "quarantine_codes": [],
+    "visible": false,
+    "omission_reason": "archive: not a current admitted product"
+  },
+  {
+    "publication_id": "Mn-archive-c662979655ab",
+    "source_bucket": "archive",
+    "source_index": 570,
+    "identity": {
+      "element": "Mn",
+      "ion": "I",
+      "band": "near-UV",
+      "instrument": "kpno_solar_atlas",
+      "holding": "solar_kpno_kurucz2005_corrected",
+      "tier": "REFERENCE",
+      "selector": "REFERENCE",
+      "route": "SYNTH",
+      "treatment": "ENGINE-A",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "archive",
+    "quarantine_codes": [],
+    "visible": false,
+    "omission_reason": "archive: not a current admitted product"
+  },
+  {
+    "publication_id": "Mn-archive-6cda24415197",
+    "source_bucket": "archive",
+    "source_index": 571,
+    "identity": {
+      "element": "Mn",
+      "ion": "I",
+      "band": "near-UV",
+      "instrument": "kpno_solar_atlas",
+      "holding": "solar_kpno_kurucz2005_corrected",
+      "tier": "ALL",
+      "selector": "SET-MN_GRADED_ALL",
+      "route": "SYNTH",
+      "treatment": "1D-LTE",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "archive",
+    "quarantine_codes": [],
+    "visible": false,
+    "omission_reason": "archive: not a current admitted product"
+  },
+  {
+    "publication_id": "Mn-archive-87a85e89a717",
+    "source_bucket": "archive",
+    "source_index": 572,
+    "identity": {
+      "element": "Mn",
+      "ion": "I",
+      "band": "near-UV",
+      "instrument": "kpno_solar_atlas",
+      "holding": "solar_kpno_kurucz2005_corrected",
+      "tier": "ALL",
+      "selector": "SET-MN_GRADED_ALL",
+      "route": "SYNTH",
+      "treatment": "ENGINE-A",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "archive",
+    "quarantine_codes": [],
+    "visible": false,
+    "omission_reason": "archive: not a current admitted product"
+  },
+  {
+    "publication_id": "Mn-archive-5af2db1f2211",
+    "source_bucket": "archive",
+    "source_index": 573,
+    "identity": {
+      "element": "Mn",
+      "ion": "II",
+      "band": "near-UV",
+      "instrument": "kpno_solar_atlas",
+      "holding": "solar_kpno_kurucz2005_corrected",
+      "tier": "REFERENCE",
+      "selector": "REFERENCE",
+      "route": "SYNTH",
+      "treatment": "synth-mean3D-NLTE-gerber-stagger",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "archive",
+    "quarantine_codes": [],
+    "visible": false,
+    "omission_reason": "archive: not a current admitted product"
+  },
+  {
+    "publication_id": "Mn-archive-35c50642e669",
+    "source_bucket": "archive",
+    "source_index": 574,
+    "identity": {
+      "element": "Mn",
+      "ion": "II",
+      "band": "near-UV",
+      "instrument": "kpno_solar_atlas",
+      "holding": "solar_kpno_kurucz2005_corrected",
+      "tier": "ALL",
+      "selector": "SET-MN_GRADED_ALL",
+      "route": "SYNTH",
+      "treatment": "synth-mean3D-NLTE-gerber-stagger",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "archive",
+    "quarantine_codes": [],
+    "visible": false,
+    "omission_reason": "archive: not a current admitted product"
+  },
+  {
+    "publication_id": "Mn-archive-116d06324df7",
+    "source_bucket": "archive",
+    "source_index": 575,
+    "identity": {
+      "element": "Mn",
+      "ion": "II",
+      "band": "near-UV",
+      "instrument": "kpno_solar_atlas",
+      "holding": "solar_kpno_kurucz2005_corrected",
+      "tier": "REFERENCE",
+      "selector": "REFERENCE",
+      "route": "SYNTH",
+      "treatment": "synth-mean3D-LTE-gerber-stagger",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "archive",
+    "quarantine_codes": [],
+    "visible": false,
+    "omission_reason": "archive: not a current admitted product"
+  },
+  {
+    "publication_id": "Mn-archive-7cc896f7a5f6",
+    "source_bucket": "archive",
+    "source_index": 576,
+    "identity": {
+      "element": "Mn",
+      "ion": "II",
+      "band": "near-UV",
+      "instrument": "kpno_solar_atlas",
+      "holding": "solar_kpno_kurucz2005_corrected",
+      "tier": "ALL",
+      "selector": "SET-MN_GRADED_ALL",
+      "route": "SYNTH",
+      "treatment": "synth-mean3D-LTE-gerber-stagger",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "archive",
+    "quarantine_codes": [],
+    "visible": false,
+    "omission_reason": "archive: not a current admitted product"
+  },
+  {
+    "publication_id": "Mn-archive-de05e8cda472",
+    "source_bucket": "archive",
+    "source_index": 577,
+    "identity": {
+      "element": "Mn",
+      "ion": "II",
+      "band": "near-UV",
+      "instrument": "kpno_solar_atlas",
+      "holding": "solar_kpno_kurucz2005_corrected",
+      "tier": "REFERENCE",
+      "selector": "REFERENCE",
+      "route": "SYNTH",
+      "treatment": "synth-1D-LTE-openmulti3d",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "archive",
+    "quarantine_codes": [],
+    "visible": false,
+    "omission_reason": "archive: not a current admitted product"
+  },
+  {
+    "publication_id": "Mn-archive-7a9ad41790f7",
+    "source_bucket": "archive",
+    "source_index": 578,
+    "identity": {
+      "element": "Mn",
+      "ion": "II",
+      "band": "near-UV",
+      "instrument": "kpno_solar_atlas",
+      "holding": "solar_kpno_kurucz2005_corrected",
+      "tier": "ALL",
+      "selector": "SET-MN_GRADED_ALL",
+      "route": "SYNTH",
+      "treatment": "synth-1D-LTE-openmulti3d",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "archive",
+    "quarantine_codes": [],
+    "visible": false,
+    "omission_reason": "archive: not a current admitted product"
+  },
+  {
+    "publication_id": "Mn-archive-8202195327a5",
+    "source_bucket": "archive",
+    "source_index": 579,
+    "identity": {
+      "element": "Mn",
+      "ion": "II",
+      "band": "near-UV",
+      "instrument": "kpno_solar_atlas",
+      "holding": "solar_kpno_kurucz2005_corrected",
+      "tier": "ALL",
+      "selector": "SET-MN_THEORETICAL",
+      "route": "SYNTH",
+      "treatment": "synth-1D-LTE-openmulti3d",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "archive",
+    "quarantine_codes": [],
+    "visible": false,
+    "omission_reason": "archive: not a current admitted product"
+  },
+  {
+    "publication_id": "Mn-archive-b690b3f0748d",
+    "source_bucket": "archive",
+    "source_index": 580,
+    "identity": {
+      "element": "Mn",
+      "ion": "II",
+      "band": "near-UV",
+      "instrument": "kpno_solar_atlas",
+      "holding": "solar_kpno_kurucz2005_corrected",
+      "tier": "REFERENCE",
+      "selector": "REFERENCE",
+      "route": "SYNTH",
+      "treatment": "synth-1D-NLTE-openmulti3d",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "archive",
+    "quarantine_codes": [],
+    "visible": false,
+    "omission_reason": "archive: not a current admitted product"
+  },
+  {
+    "publication_id": "Mn-archive-126986208894",
+    "source_bucket": "archive",
+    "source_index": 581,
+    "identity": {
+      "element": "Mn",
+      "ion": "II",
+      "band": "near-UV",
+      "instrument": "kpno_solar_atlas",
+      "holding": "solar_kpno_kurucz2005_corrected",
+      "tier": "ALL",
+      "selector": "SET-MN_GRADED_ALL",
+      "route": "SYNTH",
+      "treatment": "synth-1D-NLTE-openmulti3d",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "archive",
+    "quarantine_codes": [],
+    "visible": false,
+    "omission_reason": "archive: not a current admitted product"
+  },
+  {
+    "publication_id": "Mn-archive-b9f83c611883",
+    "source_bucket": "archive",
+    "source_index": 582,
+    "identity": {
+      "element": "Mn",
+      "ion": "II",
+      "band": "near-UV",
+      "instrument": "kpno_solar_atlas",
+      "holding": "solar_kpno_kurucz2005_corrected",
+      "tier": "REFERENCE",
+      "selector": "REFERENCE",
+      "route": "SYNTH",
+      "treatment": "1D-LTE",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "archive",
+    "quarantine_codes": [],
+    "visible": false,
+    "omission_reason": "archive: not a current admitted product"
+  },
+  {
+    "publication_id": "Mn-archive-89a3ae93890f",
+    "source_bucket": "archive",
+    "source_index": 583,
+    "identity": {
+      "element": "Mn",
+      "ion": "II",
+      "band": "near-UV",
+      "instrument": "kpno_solar_atlas",
+      "holding": "solar_kpno_kurucz2005_corrected",
+      "tier": "REFERENCE",
+      "selector": "REFERENCE",
+      "route": "SYNTH",
+      "treatment": "ENGINE-A",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "archive",
+    "quarantine_codes": [],
+    "visible": false,
+    "omission_reason": "archive: not a current admitted product"
+  },
+  {
+    "publication_id": "Mn-archive-0e776350e6de",
+    "source_bucket": "archive",
+    "source_index": 584,
+    "identity": {
+      "element": "Mn",
+      "ion": "II",
+      "band": "near-UV",
+      "instrument": "kpno_solar_atlas",
+      "holding": "solar_kpno_kurucz2005_corrected",
+      "tier": "ALL",
+      "selector": "SET-MN_GRADED_ALL",
+      "route": "SYNTH",
+      "treatment": "1D-LTE",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "archive",
+    "quarantine_codes": [],
+    "visible": false,
+    "omission_reason": "archive: not a current admitted product"
+  },
+  {
+    "publication_id": "Mn-archive-c8390428bb4c",
+    "source_bucket": "archive",
+    "source_index": 585,
+    "identity": {
+      "element": "Mn",
+      "ion": "II",
+      "band": "near-UV",
+      "instrument": "kpno_solar_atlas",
+      "holding": "solar_kpno_kurucz2005_corrected",
+      "tier": "ALL",
+      "selector": "SET-MN_GRADED_ALL",
+      "route": "SYNTH",
+      "treatment": "ENGINE-A",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "archive",
+    "quarantine_codes": [],
+    "visible": false,
+    "omission_reason": "archive: not a current admitted product"
+  },
+  {
+    "publication_id": "Mn-archive-9307b0a8633a",
+    "source_bucket": "archive",
+    "source_index": 586,
+    "identity": {
+      "element": "Mn",
+      "ion": "I",
+      "band": "near-UV",
+      "instrument": "kpno_solar_atlas",
+      "holding": "solar_kpno_molecfit_corrected",
+      "tier": "REFERENCE",
+      "selector": "REFERENCE",
+      "route": "SYNTH",
+      "treatment": "synth-1D-LTE-gerber",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "archive",
+    "quarantine_codes": [],
+    "visible": false,
+    "omission_reason": "archive: not a current admitted product"
+  },
+  {
+    "publication_id": "Mn-archive-8eafd48f9246",
+    "source_bucket": "archive",
+    "source_index": 587,
+    "identity": {
+      "element": "Mn",
+      "ion": "I",
+      "band": "near-UV",
+      "instrument": "kpno_solar_atlas",
+      "holding": "solar_kpno_molecfit_corrected",
+      "tier": "ALL",
+      "selector": "SET-MN_GRADED_ALL",
+      "route": "SYNTH",
+      "treatment": "synth-1D-LTE-gerber",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "archive",
+    "quarantine_codes": [],
+    "visible": false,
+    "omission_reason": "archive: not a current admitted product"
+  },
+  {
+    "publication_id": "Mn-archive-09a54818f253",
+    "source_bucket": "archive",
+    "source_index": 588,
+    "identity": {
+      "element": "Mn",
+      "ion": "I",
+      "band": "near-UV",
+      "instrument": "kpno_solar_atlas",
+      "holding": "solar_kpno_molecfit_corrected",
+      "tier": "REFERENCE",
+      "selector": "REFERENCE",
+      "route": "SYNTH",
+      "treatment": "synth-mean3D-NLTE-gerber-stagger",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "archive",
+    "quarantine_codes": [],
+    "visible": false,
+    "omission_reason": "archive: not a current admitted product"
+  },
+  {
+    "publication_id": "Mn-archive-329945f807f6",
+    "source_bucket": "archive",
+    "source_index": 589,
+    "identity": {
+      "element": "Mn",
+      "ion": "I",
+      "band": "near-UV",
+      "instrument": "kpno_solar_atlas",
+      "holding": "solar_kpno_molecfit_corrected",
+      "tier": "ALL",
+      "selector": "SET-MN_GRADED_ALL",
+      "route": "SYNTH",
+      "treatment": "synth-mean3D-NLTE-gerber-stagger",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "archive",
+    "quarantine_codes": [],
+    "visible": false,
+    "omission_reason": "archive: not a current admitted product"
+  },
+  {
+    "publication_id": "Mn-archive-955e0ba0bba5",
+    "source_bucket": "archive",
+    "source_index": 590,
+    "identity": {
+      "element": "Mn",
+      "ion": "I",
+      "band": "near-UV",
+      "instrument": "kpno_solar_atlas",
+      "holding": "solar_kpno_molecfit_corrected",
+      "tier": "REFERENCE",
+      "selector": "REFERENCE",
+      "route": "SYNTH",
+      "treatment": "synth-mean3D-LTE-gerber-stagger",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "archive",
+    "quarantine_codes": [],
+    "visible": false,
+    "omission_reason": "archive: not a current admitted product"
+  },
+  {
+    "publication_id": "Mn-archive-44d46a492ac2",
+    "source_bucket": "archive",
+    "source_index": 591,
+    "identity": {
+      "element": "Mn",
+      "ion": "I",
+      "band": "near-UV",
+      "instrument": "kpno_solar_atlas",
+      "holding": "solar_kpno_molecfit_corrected",
+      "tier": "ALL",
+      "selector": "SET-MN_GRADED_ALL",
+      "route": "SYNTH",
+      "treatment": "synth-mean3D-LTE-gerber-stagger",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "archive",
+    "quarantine_codes": [],
+    "visible": false,
+    "omission_reason": "archive: not a current admitted product"
+  },
+  {
+    "publication_id": "Mn-archive-06ee2f19f998",
+    "source_bucket": "archive",
+    "source_index": 592,
+    "identity": {
+      "element": "Mn",
+      "ion": "I",
+      "band": "near-UV",
+      "instrument": "kpno_solar_atlas",
+      "holding": "solar_kpno_molecfit_corrected",
+      "tier": "REFERENCE",
+      "selector": "REFERENCE",
+      "route": "SYNTH",
+      "treatment": "ENGINE-B-NLTE",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "archive",
+    "quarantine_codes": [],
+    "visible": false,
+    "omission_reason": "archive: not a current admitted product"
+  },
+  {
+    "publication_id": "Mn-archive-4a33b0e16115",
+    "source_bucket": "archive",
+    "source_index": 593,
+    "identity": {
+      "element": "Mn",
+      "ion": "I",
+      "band": "near-UV",
+      "instrument": "kpno_solar_atlas",
+      "holding": "solar_kpno_molecfit_corrected",
+      "tier": "ALL",
+      "selector": "SET-MN_GRADED_ALL",
+      "route": "SYNTH",
+      "treatment": "ENGINE-B-NLTE",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "archive",
+    "quarantine_codes": [],
+    "visible": false,
+    "omission_reason": "archive: not a current admitted product"
+  },
+  {
+    "publication_id": "Mn-archive-0e3d45845253",
+    "source_bucket": "archive",
+    "source_index": 594,
+    "identity": {
+      "element": "Mn",
+      "ion": "I",
+      "band": "near-UV",
+      "instrument": "kpno_solar_atlas",
+      "holding": "solar_kpno_molecfit_corrected",
+      "tier": "REFERENCE",
+      "selector": "REFERENCE",
+      "route": "SYNTH",
+      "treatment": "synth-1D-LTE-openmulti3d",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "archive",
+    "quarantine_codes": [],
+    "visible": false,
+    "omission_reason": "archive: not a current admitted product"
+  },
+  {
+    "publication_id": "Mn-archive-1b5d37143651",
+    "source_bucket": "archive",
+    "source_index": 595,
+    "identity": {
+      "element": "Mn",
+      "ion": "I",
+      "band": "near-UV",
+      "instrument": "kpno_solar_atlas",
+      "holding": "solar_kpno_molecfit_corrected",
+      "tier": "ALL",
+      "selector": "SET-MN_GRADED_ALL",
+      "route": "SYNTH",
+      "treatment": "synth-1D-LTE-openmulti3d",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "archive",
+    "quarantine_codes": [],
+    "visible": false,
+    "omission_reason": "archive: not a current admitted product"
+  },
+  {
+    "publication_id": "Mn-archive-9e012c028f20",
+    "source_bucket": "archive",
+    "source_index": 596,
+    "identity": {
+      "element": "Mn",
+      "ion": "I",
+      "band": "near-UV",
+      "instrument": "kpno_solar_atlas",
+      "holding": "solar_kpno_molecfit_corrected",
+      "tier": "REFERENCE",
+      "selector": "REFERENCE",
+      "route": "SYNTH",
+      "treatment": "synth-1D-NLTE-openmulti3d",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "archive",
+    "quarantine_codes": [],
+    "visible": false,
+    "omission_reason": "archive: not a current admitted product"
+  },
+  {
+    "publication_id": "Mn-archive-b51354861870",
+    "source_bucket": "archive",
+    "source_index": 597,
+    "identity": {
+      "element": "Mn",
+      "ion": "I",
+      "band": "near-UV",
+      "instrument": "kpno_solar_atlas",
+      "holding": "solar_kpno_molecfit_corrected",
+      "tier": "ALL",
+      "selector": "SET-MN_GRADED_ALL",
+      "route": "SYNTH",
+      "treatment": "synth-1D-NLTE-openmulti3d",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "archive",
+    "quarantine_codes": [],
+    "visible": false,
+    "omission_reason": "archive: not a current admitted product"
+  },
+  {
+    "publication_id": "Mn-archive-48d8250840b2",
+    "source_bucket": "archive",
+    "source_index": 598,
+    "identity": {
+      "element": "Mn",
+      "ion": "I",
+      "band": "near-UV",
+      "instrument": "kpno_solar_atlas",
+      "holding": "solar_kpno_molecfit_corrected",
+      "tier": "REFERENCE",
+      "selector": "REFERENCE",
+      "route": "SYNTH",
+      "treatment": "1D-LTE",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "archive",
+    "quarantine_codes": [],
+    "visible": false,
+    "omission_reason": "archive: not a current admitted product"
+  },
+  {
+    "publication_id": "Mn-archive-2999a5de5807",
+    "source_bucket": "archive",
+    "source_index": 599,
+    "identity": {
+      "element": "Mn",
+      "ion": "I",
+      "band": "near-UV",
+      "instrument": "kpno_solar_atlas",
+      "holding": "solar_kpno_molecfit_corrected",
+      "tier": "REFERENCE",
+      "selector": "REFERENCE",
+      "route": "SYNTH",
+      "treatment": "ENGINE-A",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "archive",
+    "quarantine_codes": [],
+    "visible": false,
+    "omission_reason": "archive: not a current admitted product"
+  },
+  {
+    "publication_id": "Mn-archive-4222f7e62e65",
+    "source_bucket": "archive",
+    "source_index": 600,
+    "identity": {
+      "element": "Mn",
+      "ion": "I",
+      "band": "near-UV",
+      "instrument": "kpno_solar_atlas",
+      "holding": "solar_kpno_molecfit_corrected",
+      "tier": "ALL",
+      "selector": "SET-MN_GRADED_ALL",
+      "route": "SYNTH",
+      "treatment": "1D-LTE",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "archive",
+    "quarantine_codes": [],
+    "visible": false,
+    "omission_reason": "archive: not a current admitted product"
+  },
+  {
+    "publication_id": "Mn-archive-f0acb5b747ac",
+    "source_bucket": "archive",
+    "source_index": 601,
+    "identity": {
+      "element": "Mn",
+      "ion": "I",
+      "band": "near-UV",
+      "instrument": "kpno_solar_atlas",
+      "holding": "solar_kpno_molecfit_corrected",
+      "tier": "ALL",
+      "selector": "SET-MN_GRADED_ALL",
+      "route": "SYNTH",
+      "treatment": "ENGINE-A",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "archive",
+    "quarantine_codes": [],
+    "visible": false,
+    "omission_reason": "archive: not a current admitted product"
+  },
+  {
+    "publication_id": "Mn-archive-d273e49e9367",
+    "source_bucket": "archive",
+    "source_index": 602,
+    "identity": {
+      "element": "Mn",
+      "ion": "II",
+      "band": "near-UV",
+      "instrument": "kpno_solar_atlas",
+      "holding": "solar_kpno_molecfit_corrected",
+      "tier": "REFERENCE",
+      "selector": "REFERENCE",
+      "route": "SYNTH",
+      "treatment": "synth-mean3D-NLTE-gerber-stagger",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "archive",
+    "quarantine_codes": [],
+    "visible": false,
+    "omission_reason": "archive: not a current admitted product"
+  },
+  {
+    "publication_id": "Mn-archive-78d53fe2ca29",
+    "source_bucket": "archive",
+    "source_index": 603,
+    "identity": {
+      "element": "Mn",
+      "ion": "II",
+      "band": "near-UV",
+      "instrument": "kpno_solar_atlas",
+      "holding": "solar_kpno_molecfit_corrected",
+      "tier": "ALL",
+      "selector": "SET-MN_GRADED_ALL",
+      "route": "SYNTH",
+      "treatment": "synth-mean3D-NLTE-gerber-stagger",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "archive",
+    "quarantine_codes": [],
+    "visible": false,
+    "omission_reason": "archive: not a current admitted product"
+  },
+  {
+    "publication_id": "Mn-archive-3371bf391a59",
+    "source_bucket": "archive",
+    "source_index": 604,
+    "identity": {
+      "element": "Mn",
+      "ion": "II",
+      "band": "near-UV",
+      "instrument": "kpno_solar_atlas",
+      "holding": "solar_kpno_molecfit_corrected",
+      "tier": "REFERENCE",
+      "selector": "REFERENCE",
+      "route": "SYNTH",
+      "treatment": "synth-mean3D-LTE-gerber-stagger",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "archive",
+    "quarantine_codes": [],
+    "visible": false,
+    "omission_reason": "archive: not a current admitted product"
+  },
+  {
+    "publication_id": "Mn-archive-a959a92e27ae",
+    "source_bucket": "archive",
+    "source_index": 605,
+    "identity": {
+      "element": "Mn",
+      "ion": "II",
+      "band": "near-UV",
+      "instrument": "kpno_solar_atlas",
+      "holding": "solar_kpno_molecfit_corrected",
+      "tier": "ALL",
+      "selector": "SET-MN_GRADED_ALL",
+      "route": "SYNTH",
+      "treatment": "synth-mean3D-LTE-gerber-stagger",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "archive",
+    "quarantine_codes": [],
+    "visible": false,
+    "omission_reason": "archive: not a current admitted product"
+  },
+  {
+    "publication_id": "Mn-archive-80595248d988",
+    "source_bucket": "archive",
+    "source_index": 606,
+    "identity": {
+      "element": "Mn",
+      "ion": "II",
+      "band": "near-UV",
+      "instrument": "kpno_solar_atlas",
+      "holding": "solar_kpno_molecfit_corrected",
+      "tier": "ALL",
+      "selector": "SET-MN_THEORETICAL",
+      "route": "SYNTH",
+      "treatment": "synth-mean3D-LTE-gerber-stagger",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "archive",
+    "quarantine_codes": [],
+    "visible": false,
+    "omission_reason": "archive: not a current admitted product"
+  },
+  {
+    "publication_id": "Mn-archive-b2944b6a763b",
+    "source_bucket": "archive",
+    "source_index": 607,
+    "identity": {
+      "element": "Mn",
+      "ion": "II",
+      "band": "near-UV",
+      "instrument": "kpno_solar_atlas",
+      "holding": "solar_kpno_molecfit_corrected",
+      "tier": "REFERENCE",
+      "selector": "REFERENCE",
+      "route": "SYNTH",
+      "treatment": "synth-1D-LTE-openmulti3d",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "archive",
+    "quarantine_codes": [],
+    "visible": false,
+    "omission_reason": "archive: not a current admitted product"
+  },
+  {
+    "publication_id": "Mn-archive-2652a7df0006",
+    "source_bucket": "archive",
+    "source_index": 608,
+    "identity": {
+      "element": "Mn",
+      "ion": "II",
+      "band": "near-UV",
+      "instrument": "kpno_solar_atlas",
+      "holding": "solar_kpno_molecfit_corrected",
+      "tier": "ALL",
+      "selector": "SET-MN_GRADED_ALL",
+      "route": "SYNTH",
+      "treatment": "synth-1D-LTE-openmulti3d",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "archive",
+    "quarantine_codes": [],
+    "visible": false,
+    "omission_reason": "archive: not a current admitted product"
+  },
+  {
+    "publication_id": "Mn-archive-20a3d11b455e",
+    "source_bucket": "archive",
+    "source_index": 609,
+    "identity": {
+      "element": "Mn",
+      "ion": "II",
+      "band": "near-UV",
+      "instrument": "kpno_solar_atlas",
+      "holding": "solar_kpno_molecfit_corrected",
+      "tier": "REFERENCE",
+      "selector": "REFERENCE",
+      "route": "SYNTH",
+      "treatment": "synth-1D-NLTE-openmulti3d",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "archive",
+    "quarantine_codes": [],
+    "visible": false,
+    "omission_reason": "archive: not a current admitted product"
+  },
+  {
+    "publication_id": "Mn-archive-2a01be06d9b3",
+    "source_bucket": "archive",
+    "source_index": 610,
+    "identity": {
+      "element": "Mn",
+      "ion": "II",
+      "band": "near-UV",
+      "instrument": "kpno_solar_atlas",
+      "holding": "solar_kpno_molecfit_corrected",
+      "tier": "ALL",
+      "selector": "SET-MN_GRADED_ALL",
+      "route": "SYNTH",
+      "treatment": "synth-1D-NLTE-openmulti3d",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "archive",
+    "quarantine_codes": [],
+    "visible": false,
+    "omission_reason": "archive: not a current admitted product"
+  },
+  {
+    "publication_id": "Mn-archive-4a7dd9b88dbe",
+    "source_bucket": "archive",
+    "source_index": 611,
+    "identity": {
+      "element": "Mn",
+      "ion": "II",
+      "band": "near-UV",
+      "instrument": "kpno_solar_atlas",
+      "holding": "solar_kpno_molecfit_corrected",
+      "tier": "REFERENCE",
+      "selector": "REFERENCE",
+      "route": "SYNTH",
+      "treatment": "1D-LTE",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "archive",
+    "quarantine_codes": [],
+    "visible": false,
+    "omission_reason": "archive: not a current admitted product"
+  },
+  {
+    "publication_id": "Mn-archive-cc22cf9b9b40",
+    "source_bucket": "archive",
+    "source_index": 612,
+    "identity": {
+      "element": "Mn",
+      "ion": "II",
+      "band": "near-UV",
+      "instrument": "kpno_solar_atlas",
+      "holding": "solar_kpno_molecfit_corrected",
+      "tier": "REFERENCE",
+      "selector": "REFERENCE",
+      "route": "SYNTH",
+      "treatment": "ENGINE-A",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "archive",
+    "quarantine_codes": [],
+    "visible": false,
+    "omission_reason": "archive: not a current admitted product"
+  },
+  {
+    "publication_id": "Mn-archive-73c7c081515a",
+    "source_bucket": "archive",
+    "source_index": 613,
+    "identity": {
+      "element": "Mn",
+      "ion": "II",
+      "band": "near-UV",
+      "instrument": "kpno_solar_atlas",
+      "holding": "solar_kpno_molecfit_corrected",
+      "tier": "ALL",
+      "selector": "SET-MN_GRADED_ALL",
+      "route": "SYNTH",
+      "treatment": "1D-LTE",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "archive",
+    "quarantine_codes": [],
+    "visible": false,
+    "omission_reason": "archive: not a current admitted product"
+  },
+  {
+    "publication_id": "Mn-archive-8dcc29d99be9",
+    "source_bucket": "archive",
+    "source_index": 614,
+    "identity": {
+      "element": "Mn",
+      "ion": "II",
+      "band": "near-UV",
+      "instrument": "kpno_solar_atlas",
+      "holding": "solar_kpno_molecfit_corrected",
+      "tier": "ALL",
+      "selector": "SET-MN_GRADED_ALL",
+      "route": "SYNTH",
+      "treatment": "ENGINE-A",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "archive",
+    "quarantine_codes": [],
+    "visible": false,
+    "omission_reason": "archive: not a current admitted product"
+  },
+  {
+    "publication_id": "Mn-archive-19effc7d708a",
+    "source_bucket": "archive",
+    "source_index": 615,
+    "identity": {
+      "element": "Mn",
+      "ion": "II",
+      "band": "near-UV",
+      "instrument": "kpno_solar_atlas",
+      "holding": "solar_kpno_molecfit_corrected",
+      "tier": "ALL",
+      "selector": "SET-MN_THEORETICAL",
+      "route": "SYNTH",
+      "treatment": "1D-LTE",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "archive",
+    "quarantine_codes": [],
+    "visible": false,
+    "omission_reason": "archive: not a current admitted product"
+  },
+  {
+    "publication_id": "Mn-archive-6ecca6b85550",
+    "source_bucket": "archive",
+    "source_index": 616,
+    "identity": {
+      "element": "Mn",
+      "ion": "I",
+      "band": "red-optical",
+      "instrument": "kpno_solar_atlas",
+      "holding": "solar_kpno_kurucz2005_corrected",
+      "tier": "GRADED",
+      "selector": "GRADED",
+      "route": "SYNTH",
+      "treatment": "synth-mean3D-LTE-gerber-stagger",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "archive",
+    "quarantine_codes": [
+      "ANOMALOUS_SCATTER"
+    ],
+    "visible": false,
+    "omission_reason": "RYA-1097 gated re-run precedence: this product does NOT pass the RYA-1092 eligibility gate, so it was published into quarantine and did not supersede anything. [ANOMALOUS_SCATTER] line-to-line scatter 0.4559 dex is 3.26x the median of the other treatments of the same line set (species/band/holding, 7 products) -- grossly inconsistent with them (threshold 3.0)."
+  },
+  {
+    "publication_id": "Mn-archive-8c972b98b80c",
+    "source_bucket": "archive",
+    "source_index": 617,
+    "identity": {
+      "element": "Mn",
+      "ion": "I",
+      "band": "red-optical",
+      "instrument": "kpno_solar_atlas",
+      "holding": "solar_kpno_kurucz2005_corrected",
+      "tier": "REFERENCE",
+      "selector": "REFERENCE",
+      "route": "SYNTH",
+      "treatment": "synth-mean3D-LTE-gerber-stagger",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "archive",
+    "quarantine_codes": [
+      "ANOMALOUS_SCATTER"
+    ],
+    "visible": false,
+    "omission_reason": "RYA-1097 gated re-run precedence: this product does NOT pass the RYA-1092 eligibility gate, so it was published into quarantine and did not supersede anything. [ANOMALOUS_SCATTER] line-to-line scatter 0.4559 dex is 3.26x the median of the other treatments of the same line set (species/band/holding, 7 products) -- grossly inconsistent with them (threshold 3.0)."
+  },
+  {
+    "publication_id": "Mn-archive-de075040a268",
+    "source_bucket": "archive",
+    "source_index": 618,
+    "identity": {
+      "element": "Mn",
+      "ion": "I",
+      "band": "red-optical",
+      "instrument": "kpno_solar_atlas",
+      "holding": "solar_kpno_kurucz2005_corrected",
+      "tier": "ALL",
+      "selector": "SET-MN_GRADED_ALL",
+      "route": "SYNTH",
+      "treatment": "synth-mean3D-LTE-gerber-stagger",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "archive",
+    "quarantine_codes": [
+      "ANOMALOUS_SCATTER"
+    ],
+    "visible": false,
+    "omission_reason": "RYA-1097 gated re-run precedence: this product does NOT pass the RYA-1092 eligibility gate, so it was published into quarantine and did not supersede anything. [ANOMALOUS_SCATTER] line-to-line scatter 0.4559 dex is 3.26x the median of the other treatments of the same line set (species/band/holding, 7 products) -- grossly inconsistent with them (threshold 3.0)."
+  },
+  {
+    "publication_id": "Mn-archive-3b01345d5768",
+    "source_bucket": "archive",
+    "source_index": 619,
+    "identity": {
+      "element": "Mn",
+      "ion": "I",
+      "band": "NIR",
+      "instrument": "iag_fts_solar_atlas",
+      "holding": "solar_iag",
+      "tier": "GRADED",
+      "selector": "GRADED",
+      "route": "SYNTH",
+      "treatment": "synth-1D-LTE-gerber",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "archive",
+    "quarantine_codes": null,
+    "visible": false,
+    "omission_reason": "RYA-730: withdrawn as unusable, on the precedent of the Ni I IAG near-IR ruling (Ryan 2026-11-29) -- one line, 9332.052 A, detected at 3.5 sigma with reduced chi2 8.8 in a water-vapour region, returns A=6.73; the sister line 9243.355 A in the same spectrum limits A(Mn) to below 5.83 (3 sigma). Moved, not deleted."
+  },
+  {
+    "publication_id": "Mn-archive-aa2044aebe17",
+    "source_bucket": "archive",
+    "source_index": 620,
+    "identity": {
+      "element": "Mn",
+      "ion": "I",
+      "band": "NIR",
+      "instrument": "iag_fts_solar_atlas",
+      "holding": "solar_iag",
+      "tier": "REFERENCE",
+      "selector": "REFERENCE",
+      "route": "SYNTH",
+      "treatment": "synth-1D-LTE-gerber",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "archive",
+    "quarantine_codes": null,
+    "visible": false,
+    "omission_reason": "RYA-730: withdrawn as unusable, on the precedent of the Ni I IAG near-IR ruling (Ryan 2026-11-29) -- one line, 9332.052 A, detected at 3.5 sigma with reduced chi2 8.8 in a water-vapour region, returns A=6.73; the sister line 9243.355 A in the same spectrum limits A(Mn) to below 5.83 (3 sigma). Moved, not deleted."
+  },
+  {
+    "publication_id": "Mn-archive-339c5a2ef7da",
+    "source_bucket": "archive",
+    "source_index": 621,
+    "identity": {
+      "element": "Mn",
+      "ion": "I",
+      "band": "NIR",
+      "instrument": "iag_fts_solar_atlas",
+      "holding": "solar_iag",
+      "tier": "ALL",
+      "selector": "SET-MN_GRADED_ALL",
+      "route": "SYNTH",
+      "treatment": "synth-1D-LTE-gerber",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "archive",
+    "quarantine_codes": null,
+    "visible": false,
+    "omission_reason": "RYA-730: withdrawn as unusable, on the precedent of the Ni I IAG near-IR ruling (Ryan 2026-11-29) -- one line, 9332.052 A, detected at 3.5 sigma with reduced chi2 8.8 in a water-vapour region, returns A=6.73; the sister line 9243.355 A in the same spectrum limits A(Mn) to below 5.83 (3 sigma). Moved, not deleted."
+  },
+  {
+    "publication_id": "Mn-archive-4f3f273bcd69",
+    "source_bucket": "archive",
+    "source_index": 622,
+    "identity": {
+      "element": "Mn",
+      "ion": "I",
+      "band": "NIR",
+      "instrument": "iag_fts_solar_atlas",
+      "holding": "solar_iag",
+      "tier": "GRADED",
+      "selector": "GRADED",
+      "route": "SYNTH",
+      "treatment": "synth-mean3D-LTE-gerber-stagger",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "archive",
+    "quarantine_codes": null,
+    "visible": false,
+    "omission_reason": "RYA-730: withdrawn as unusable, on the precedent of the Ni I IAG near-IR ruling (Ryan 2026-11-29) -- one line, 9332.052 A, detected at 3.5 sigma with reduced chi2 8.8 in a water-vapour region, returns A=6.78; the sister line 9243.355 A in the same spectrum limits A(Mn) to below 5.83 (3 sigma). Moved, not deleted."
+  },
+  {
+    "publication_id": "Mn-archive-f66fefc9d6ea",
+    "source_bucket": "archive",
+    "source_index": 623,
+    "identity": {
+      "element": "Mn",
+      "ion": "I",
+      "band": "NIR",
+      "instrument": "iag_fts_solar_atlas",
+      "holding": "solar_iag",
+      "tier": "REFERENCE",
+      "selector": "REFERENCE",
+      "route": "SYNTH",
+      "treatment": "synth-mean3D-LTE-gerber-stagger",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "archive",
+    "quarantine_codes": null,
+    "visible": false,
+    "omission_reason": "RYA-730: withdrawn as unusable, on the precedent of the Ni I IAG near-IR ruling (Ryan 2026-11-29) -- one line, 9332.052 A, detected at 3.5 sigma with reduced chi2 8.8 in a water-vapour region, returns A=6.78; the sister line 9243.355 A in the same spectrum limits A(Mn) to below 5.83 (3 sigma). Moved, not deleted."
+  },
+  {
+    "publication_id": "Mn-archive-550c06e0365c",
+    "source_bucket": "archive",
+    "source_index": 624,
+    "identity": {
+      "element": "Mn",
+      "ion": "I",
+      "band": "NIR",
+      "instrument": "iag_fts_solar_atlas",
+      "holding": "solar_iag",
+      "tier": "ALL",
+      "selector": "SET-MN_GRADED_ALL",
+      "route": "SYNTH",
+      "treatment": "synth-mean3D-LTE-gerber-stagger",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "archive",
+    "quarantine_codes": null,
+    "visible": false,
+    "omission_reason": "RYA-730: withdrawn as unusable, on the precedent of the Ni I IAG near-IR ruling (Ryan 2026-11-29) -- one line, 9332.052 A, detected at 3.5 sigma with reduced chi2 8.8 in a water-vapour region, returns A=6.78; the sister line 9243.355 A in the same spectrum limits A(Mn) to below 5.83 (3 sigma). Moved, not deleted."
+  },
+  {
+    "publication_id": "Mn-archive-2f962ad1d048",
+    "source_bucket": "archive",
+    "source_index": 625,
+    "identity": {
+      "element": "Mn",
+      "ion": "I",
+      "band": "NIR",
+      "instrument": "iag_fts_solar_atlas",
+      "holding": "solar_iag",
+      "tier": "GRADED",
+      "selector": "GRADED",
+      "route": "SYNTH",
+      "treatment": "synth-1D-LTE-openmulti3d",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "archive",
+    "quarantine_codes": null,
+    "visible": false,
+    "omission_reason": "RYA-730: withdrawn as unusable, on the precedent of the Ni I IAG near-IR ruling (Ryan 2026-11-29) -- one line, 9332.052 A, detected at 3.5 sigma with reduced chi2 8.8 in a water-vapour region, returns A=6.73; the sister line 9243.355 A in the same spectrum limits A(Mn) to below 5.83 (3 sigma). Moved, not deleted."
+  },
+  {
+    "publication_id": "Mn-archive-25135e3604d5",
+    "source_bucket": "archive",
+    "source_index": 626,
+    "identity": {
+      "element": "Mn",
+      "ion": "I",
+      "band": "NIR",
+      "instrument": "iag_fts_solar_atlas",
+      "holding": "solar_iag",
+      "tier": "REFERENCE",
+      "selector": "REFERENCE",
+      "route": "SYNTH",
+      "treatment": "synth-1D-LTE-openmulti3d",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "archive",
+    "quarantine_codes": null,
+    "visible": false,
+    "omission_reason": "RYA-730: withdrawn as unusable, on the precedent of the Ni I IAG near-IR ruling (Ryan 2026-11-29) -- one line, 9332.052 A, detected at 3.5 sigma with reduced chi2 8.8 in a water-vapour region, returns A=6.73; the sister line 9243.355 A in the same spectrum limits A(Mn) to below 5.83 (3 sigma). Moved, not deleted."
+  },
+  {
+    "publication_id": "Mn-archive-653272d860f3",
+    "source_bucket": "archive",
+    "source_index": 627,
+    "identity": {
+      "element": "Mn",
+      "ion": "I",
+      "band": "NIR",
+      "instrument": "iag_fts_solar_atlas",
+      "holding": "solar_iag",
+      "tier": "ALL",
+      "selector": "SET-MN_GRADED_ALL",
+      "route": "SYNTH",
+      "treatment": "synth-1D-LTE-openmulti3d",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "archive",
+    "quarantine_codes": null,
+    "visible": false,
+    "omission_reason": "RYA-730: withdrawn as unusable, on the precedent of the Ni I IAG near-IR ruling (Ryan 2026-11-29) -- one line, 9332.052 A, detected at 3.5 sigma with reduced chi2 8.8 in a water-vapour region, returns A=6.73; the sister line 9243.355 A in the same spectrum limits A(Mn) to below 5.83 (3 sigma). Moved, not deleted."
+  },
+  {
+    "publication_id": "Mn-archive-55c87e66d0ae",
+    "source_bucket": "archive",
+    "source_index": 628,
+    "identity": {
+      "element": "Mn",
+      "ion": "I",
+      "band": "NIR",
+      "instrument": "iag_fts_solar_atlas",
+      "holding": "solar_iag",
+      "tier": "GRADED",
+      "selector": "GRADED",
+      "route": "SYNTH",
+      "treatment": "1D-LTE",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "archive",
+    "quarantine_codes": null,
+    "visible": false,
+    "omission_reason": "RYA-730: withdrawn as unusable, on the precedent of the Ni I IAG near-IR ruling (Ryan 2026-11-29) -- one line, 9332.052 A, detected at 3.5 sigma with reduced chi2 8.8 in a water-vapour region, returns A=6.73; the sister line 9243.355 A in the same spectrum limits A(Mn) to below 5.83 (3 sigma). Moved, not deleted."
+  },
+  {
+    "publication_id": "Mn-archive-6bf7f3cb5bfe",
+    "source_bucket": "archive",
+    "source_index": 629,
+    "identity": {
+      "element": "Mn",
+      "ion": "I",
+      "band": "NIR",
+      "instrument": "iag_fts_solar_atlas",
+      "holding": "solar_iag",
+      "tier": "GRADED",
+      "selector": "GRADED",
+      "route": "SYNTH",
+      "treatment": "ENGINE-A",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "archive",
+    "quarantine_codes": null,
+    "visible": false,
+    "omission_reason": "RYA-730: withdrawn as unusable, on the precedent of the Ni I IAG near-IR ruling (Ryan 2026-11-29) -- one line, 9332.052 A, detected at 3.5 sigma with reduced chi2 8.8 in a water-vapour region, returns A=6.76; the sister line 9243.355 A in the same spectrum limits A(Mn) to below 5.83 (3 sigma). Moved, not deleted."
+  },
+  {
+    "publication_id": "Mn-archive-470fb5a3005b",
+    "source_bucket": "archive",
+    "source_index": 630,
+    "identity": {
+      "element": "Mn",
+      "ion": "I",
+      "band": "NIR",
+      "instrument": "iag_fts_solar_atlas",
+      "holding": "solar_iag",
+      "tier": "REFERENCE",
+      "selector": "REFERENCE",
+      "route": "SYNTH",
+      "treatment": "1D-LTE",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "archive",
+    "quarantine_codes": null,
+    "visible": false,
+    "omission_reason": "RYA-730: withdrawn as unusable, on the precedent of the Ni I IAG near-IR ruling (Ryan 2026-11-29) -- one line, 9332.052 A, detected at 3.5 sigma with reduced chi2 8.8 in a water-vapour region, returns A=6.73; the sister line 9243.355 A in the same spectrum limits A(Mn) to below 5.83 (3 sigma). Moved, not deleted."
+  },
+  {
+    "publication_id": "Mn-archive-b57d5e372ab3",
+    "source_bucket": "archive",
+    "source_index": 631,
+    "identity": {
+      "element": "Mn",
+      "ion": "I",
+      "band": "NIR",
+      "instrument": "iag_fts_solar_atlas",
+      "holding": "solar_iag",
+      "tier": "REFERENCE",
+      "selector": "REFERENCE",
+      "route": "SYNTH",
+      "treatment": "ENGINE-A",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "archive",
+    "quarantine_codes": null,
+    "visible": false,
+    "omission_reason": "RYA-730: withdrawn as unusable, on the precedent of the Ni I IAG near-IR ruling (Ryan 2026-11-29) -- one line, 9332.052 A, detected at 3.5 sigma with reduced chi2 8.8 in a water-vapour region, returns A=6.76; the sister line 9243.355 A in the same spectrum limits A(Mn) to below 5.83 (3 sigma). Moved, not deleted."
+  },
+  {
+    "publication_id": "Mn-archive-5e9e34892b6a",
+    "source_bucket": "archive",
+    "source_index": 632,
+    "identity": {
+      "element": "Mn",
+      "ion": "I",
+      "band": "NIR",
+      "instrument": "iag_fts_solar_atlas",
+      "holding": "solar_iag",
+      "tier": "ALL",
+      "selector": "SET-MN_GRADED_ALL",
+      "route": "SYNTH",
+      "treatment": "1D-LTE",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "archive",
+    "quarantine_codes": null,
+    "visible": false,
+    "omission_reason": "RYA-730: withdrawn as unusable, on the precedent of the Ni I IAG near-IR ruling (Ryan 2026-11-29) -- one line, 9332.052 A, detected at 3.5 sigma with reduced chi2 8.8 in a water-vapour region, returns A=6.73; the sister line 9243.355 A in the same spectrum limits A(Mn) to below 5.83 (3 sigma). Moved, not deleted."
+  },
+  {
+    "publication_id": "Mn-archive-5bc042b4dc3e",
+    "source_bucket": "archive",
+    "source_index": 633,
+    "identity": {
+      "element": "Mn",
+      "ion": "I",
+      "band": "NIR",
+      "instrument": "iag_fts_solar_atlas",
+      "holding": "solar_iag",
+      "tier": "ALL",
+      "selector": "SET-MN_GRADED_ALL",
+      "route": "SYNTH",
+      "treatment": "ENGINE-A",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "archive",
+    "quarantine_codes": null,
+    "visible": false,
+    "omission_reason": "RYA-730: withdrawn as unusable, on the precedent of the Ni I IAG near-IR ruling (Ryan 2026-11-29) -- one line, 9332.052 A, detected at 3.5 sigma with reduced chi2 8.8 in a water-vapour region, returns A=6.76; the sister line 9243.355 A in the same spectrum limits A(Mn) to below 5.83 (3 sigma). Moved, not deleted."
+  },
+  {
+    "publication_id": "Mn-archive-b191ffe22501",
+    "source_bucket": "archive",
+    "source_index": 634,
+    "identity": {
+      "element": "Mn",
+      "ion": "II",
+      "band": "NIR",
+      "instrument": "iag_fts_solar_atlas",
+      "holding": "solar_iag",
+      "tier": "ALL",
+      "selector": "SET-MN_THEORETICAL-FREECONT",
+      "route": "SYNTH",
+      "treatment": "synth-1D-LTE-gerber",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "archive",
+    "quarantine_codes": [
+      "ANOMALOUS_SCATTER"
+    ],
+    "visible": false,
+    "omission_reason": "RYA-1097 gated re-run precedence: this product does NOT pass the RYA-1092 eligibility gate, so it was published into quarantine and did not supersede anything. [ANOMALOUS_SCATTER] line-to-line scatter 0.2844 dex is 3.52x the median of the other treatments of the same line set (species/band/holding, 7 products) -- grossly inconsistent with them (threshold 3.0)."
+  },
+  {
+    "publication_id": "Mn-archive-4a1154ba591a",
+    "source_bucket": "archive",
+    "source_index": 635,
+    "identity": {
+      "element": "Mn",
+      "ion": "II",
+      "band": "NIR",
+      "instrument": "iag_fts_solar_atlas",
+      "holding": "solar_iag",
+      "tier": "ALL",
+      "selector": "SET-MN_THEORETICAL-FREECONT",
+      "route": "SYNTH",
+      "treatment": "synth-mean3D-NLTE-gerber-stagger",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "archive",
+    "quarantine_codes": [
+      "ANOMALOUS_SCATTER"
+    ],
+    "visible": false,
+    "omission_reason": "RYA-1097 gated re-run precedence: this product does NOT pass the RYA-1092 eligibility gate, so it was published into quarantine and did not supersede anything. [ANOMALOUS_SCATTER] line-to-line scatter 0.3145 dex is 3.89x the median of the other treatments of the same line set (species/band/holding, 7 products) -- grossly inconsistent with them (threshold 3.0)."
+  },
+  {
+    "publication_id": "Mn-archive-13363b3df3e6",
+    "source_bucket": "archive",
+    "source_index": 636,
+    "identity": {
+      "element": "Mn",
+      "ion": "II",
+      "band": "NIR",
+      "instrument": "iag_fts_solar_atlas",
+      "holding": "solar_iag",
+      "tier": "ALL",
+      "selector": "SET-MN_THEORETICAL-FREECONT",
+      "route": "SYNTH",
+      "treatment": "synth-mean3D-LTE-gerber-stagger",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "archive",
+    "quarantine_codes": [
+      "ANOMALOUS_SCATTER"
+    ],
+    "visible": false,
+    "omission_reason": "RYA-1097 gated re-run precedence: this product does NOT pass the RYA-1092 eligibility gate, so it was published into quarantine and did not supersede anything. [ANOMALOUS_SCATTER] line-to-line scatter 0.3142 dex is 3.89x the median of the other treatments of the same line set (species/band/holding, 7 products) -- grossly inconsistent with them (threshold 3.0)."
+  },
+  {
+    "publication_id": "Mn-archive-6d085760d1ff",
+    "source_bucket": "archive",
+    "source_index": 637,
+    "identity": {
+      "element": "Mn",
+      "ion": "II",
+      "band": "NIR",
+      "instrument": "iag_fts_solar_atlas",
+      "holding": "solar_iag",
+      "tier": "ALL",
+      "selector": "SET-MN_THEORETICAL-FREECONT",
+      "route": "SYNTH",
+      "treatment": "synth-1D-LTE-openmulti3d",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "archive",
+    "quarantine_codes": [
+      "ANOMALOUS_SCATTER"
+    ],
+    "visible": false,
+    "omission_reason": "RYA-1097 gated re-run precedence: this product does NOT pass the RYA-1092 eligibility gate, so it was published into quarantine and did not supersede anything. [ANOMALOUS_SCATTER] line-to-line scatter 0.2844 dex is 3.52x the median of the other treatments of the same line set (species/band/holding, 7 products) -- grossly inconsistent with them (threshold 3.0)."
+  },
+  {
+    "publication_id": "Mn-archive-8d08cd00a23e",
+    "source_bucket": "archive",
+    "source_index": 638,
+    "identity": {
+      "element": "Mn",
+      "ion": "II",
+      "band": "NIR",
+      "instrument": "iag_fts_solar_atlas",
+      "holding": "solar_iag",
+      "tier": "ALL",
+      "selector": "SET-MN_THEORETICAL-FREECONT",
+      "route": "SYNTH",
+      "treatment": "synth-1D-NLTE-openmulti3d",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "archive",
+    "quarantine_codes": [
+      "ANOMALOUS_SCATTER"
+    ],
+    "visible": false,
+    "omission_reason": "RYA-1097 gated re-run precedence: this product does NOT pass the RYA-1092 eligibility gate, so it was published into quarantine and did not supersede anything. [ANOMALOUS_SCATTER] line-to-line scatter 0.2844 dex is 3.52x the median of the other treatments of the same line set (species/band/holding, 7 products) -- grossly inconsistent with them (threshold 3.0)."
+  },
+  {
+    "publication_id": "Mn-archive-bd0ccfe89e84",
+    "source_bucket": "archive",
+    "source_index": 639,
+    "identity": {
+      "element": "Mn",
+      "ion": "II",
+      "band": "NIR",
+      "instrument": "iag_fts_solar_atlas",
+      "holding": "solar_iag",
+      "tier": "ALL",
+      "selector": "SET-MN_THEORETICAL-FREECONT",
+      "route": "SYNTH",
+      "treatment": "1D-LTE",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "archive",
+    "quarantine_codes": [
+      "ANOMALOUS_SCATTER"
+    ],
+    "visible": false,
+    "omission_reason": "RYA-1097 gated re-run precedence: this product does NOT pass the RYA-1092 eligibility gate, so it was published into quarantine and did not supersede anything. [ANOMALOUS_SCATTER] line-to-line scatter 0.3041 dex is 3.76x the median of the other treatments of the same line set (species/band/holding, 7 products) -- grossly inconsistent with them (threshold 3.0)."
+  },
+  {
+    "publication_id": "Mn-archive-9863543f781e",
+    "source_bucket": "archive",
+    "source_index": 640,
+    "identity": {
+      "element": "Mn",
+      "ion": "I",
+      "band": "NIR",
+      "instrument": "kpno_solar_atlas",
+      "holding": "solar_kpno_kurucz2005_corrected",
+      "tier": "ALL",
+      "selector": "SET-MN_THEORETICAL",
+      "route": "SYNTH",
+      "treatment": "synth-1D-LTE-gerber",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "archive",
+    "quarantine_codes": [
+      "ANOMALOUS_SCATTER"
+    ],
+    "visible": false,
+    "omission_reason": "RYA-1097 gated re-run precedence: this product does NOT pass the RYA-1092 eligibility gate, so it was published into quarantine and did not supersede anything. [ANOMALOUS_SCATTER] line-to-line scatter 1.0903 dex is 8.10x the median of the other treatments of the same line set (species/band/holding, 7 products) -- grossly inconsistent with them (threshold 3.0)."
+  },
+  {
+    "publication_id": "Mn-archive-55db535182c0",
+    "source_bucket": "archive",
+    "source_index": 641,
+    "identity": {
+      "element": "Mn",
+      "ion": "I",
+      "band": "NIR",
+      "instrument": "kpno_solar_atlas",
+      "holding": "solar_kpno_kurucz2005_corrected",
+      "tier": "ALL",
+      "selector": "SET-MN_THEORETICAL",
+      "route": "SYNTH",
+      "treatment": "synth-mean3D-LTE-gerber-stagger",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "archive",
+    "quarantine_codes": [
+      "ANOMALOUS_SCATTER"
+    ],
+    "visible": false,
+    "omission_reason": "RYA-1097 gated re-run precedence: this product does NOT pass the RYA-1092 eligibility gate, so it was published into quarantine and did not supersede anything. [ANOMALOUS_SCATTER] line-to-line scatter 1.0361 dex is 7.70x the median of the other treatments of the same line set (species/band/holding, 7 products) -- grossly inconsistent with them (threshold 3.0)."
+  },
+  {
+    "publication_id": "Mn-archive-db2ec92a94d8",
+    "source_bucket": "archive",
+    "source_index": 642,
+    "identity": {
+      "element": "Mn",
+      "ion": "I",
+      "band": "NIR",
+      "instrument": "kpno_solar_atlas",
+      "holding": "solar_kpno_kurucz2005_corrected",
+      "tier": "ALL",
+      "selector": "SET-MN_THEORETICAL",
+      "route": "SYNTH",
+      "treatment": "synth-1D-LTE-openmulti3d",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "archive",
+    "quarantine_codes": [
+      "ANOMALOUS_SCATTER"
+    ],
+    "visible": false,
+    "omission_reason": "RYA-1097 gated re-run precedence: this product does NOT pass the RYA-1092 eligibility gate, so it was published into quarantine and did not supersede anything. [ANOMALOUS_SCATTER] line-to-line scatter 1.0903 dex is 8.10x the median of the other treatments of the same line set (species/band/holding, 7 products) -- grossly inconsistent with them (threshold 3.0)."
+  },
+  {
+    "publication_id": "Mn-archive-8c2ffff9bb27",
+    "source_bucket": "archive",
+    "source_index": 643,
+    "identity": {
+      "element": "Mn",
+      "ion": "I",
+      "band": "NIR",
+      "instrument": "kpno_solar_atlas",
+      "holding": "solar_kpno_kurucz2005_corrected",
+      "tier": "ALL",
+      "selector": "SET-MN_THEORETICAL",
+      "route": "SYNTH",
+      "treatment": "1D-LTE",
+      "line_set": null,
+      "indicator": null
+    },
+    "disposition": "archive",
+    "quarantine_codes": [
+      "ANOMALOUS_SCATTER"
+    ],
+    "visible": false,
+    "omission_reason": "RYA-1097 gated re-run precedence: this product does NOT pass the RYA-1092 eligibility gate, so it was published into quarantine and did not supersede anything. [ANOMALOUS_SCATTER] line-to-line scatter 1.0939 dex is 8.13x the median of the other treatments of the same line set (species/band/holding, 7 products) -- grossly inconsistent with them (threshold 3.0)."
   }
 ]
