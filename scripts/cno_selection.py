@@ -364,7 +364,7 @@ def asplund_headline(products, element):
 LINE_SET_SELECTORS = {'Si': 'SET-SI_AGSS21', 'Al': 'SET-AL_AGSS21', 'Na': 'SET-NA_AGSS21',
                       'P': 'SET-P_AGSS21', 'S': 'SET-S_AGSS21',
                       'Li': 'SET-LI_AGSS21', 'K': 'SET-K_AGSS21',
-                      'Mn': 'SET-MN_AGSS21'}
+                      'Mn': 'SET-MN_AGSS21', 'Zn': 'SET-ZN_AGSS21'}
 LINE_SET_SOURCE = {'Si': 'Amarsi & Asplund 2017: nine Si I and one Si II line',
                    'Al': 'Nordlander & Lind 2017: the Al I lines of their Table A.1',
                    'Na': 'the five Na I lines of their Table A.1',
@@ -372,7 +372,8 @@ LINE_SET_SOURCE = {'Si': 'Amarsi & Asplund 2017: nine Si I and one Si II line',
                    'S': 'Scott et al. 2015: eight S I lines',
                    'Li': 'Wang et al. 2021: the Li I 6707 doublet',
                    'K': 'the three K I lines of their Table A.1',
-                   'Mn': 'Scott et al. 2015: the visible Mn I lines'}
+                   'Mn': 'Scott et al. 2015: the visible Mn I lines',
+                   'Zn': 'Grevesse et al. 2015: five Zn I lines, three visible and two infrared'}
 #: Bands the line-set headline is limited to (Ryan 2026-12-24: the Mn headline is the visible
 #: 3D value, as the literature quotes it). The one violet line of the Mn set, 4082.94 A, stays
 #: published in its own band: our spectra disagree on it by 0.5 dex.

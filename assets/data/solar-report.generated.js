@@ -1483,9 +1483,9 @@ window.SOLAR_REPORT = {
         "registry": "data/registry/problem_children.csv",
         "instrument": "NSO Kitt Peak solar flux atlas · 3800–6910 Å",
         "bandProductCommit": "74c1750a5856a19152b5e004f3eb7fc1614bcba1",
-        "registryCommit": "d84262e2de54b6a9f18137c2be8928cabad44697",
-        "scienceGit": "48612e25d8f007430b60f0774f46298f0b45efe6",
-        "generatedAt": "2026-12-30T20:37:28+00:00"
+        "registryCommit": "10030a35833affbd35eeaa91f25cc3002d5f87fb",
+        "scienceGit": "275b309522d32b03f80dab9426fd9fad032a85cc",
+        "generatedAt": "2026-12-31T16:22:50+00:00"
       },
       "downloadPath": "/assets/data/solar/FeII_perline.csv",
       "statusDetail": "arbiter · generated"
@@ -1866,6 +1866,25 @@ window.SOLAR_REPORT = {
       },
       "delta": 0.165,
       "statusDetail": "curation-owed"
+    },
+    {
+      "atomicNumber": 30,
+      "symbol": "Zn",
+      "ion": "I",
+      "name": "Zinc",
+      "status": "Published",
+      "tier": "",
+      "method": "Asplund+2021 line set, 4 lines on kpno_solar_atlas: Zn I VIS 4.652, Zn I NIR 4.328 (Zn.json v1.40)",
+      "asplund": 4.56,
+      "measurementNote": "",
+      "appendixPath": "/systems/sol/elements/zn/",
+      "primaryValue": {
+        "value": 4.5567,
+        "sigmaTotal": 0.0652,
+        "lineCount": 4
+      },
+      "delta": -0.0033,
+      "statusDetail": "published · reference grade · rya-587 budget"
     },
     {
       "atomicNumber": 38,
@@ -6338,7 +6357,7 @@ window.SOLAR_REPORT = {
     "version": "1.0.0",
     "sourceArtifact": "data/products/solar/Fe_perline.csv",
     "instrument": "Kitt Peak solar atlas + Solar gold v5",
-    "gitCommit": "842fe4647da32a738e419c81996a0cfc849e7baf",
+    "gitCommit": "6711861b3d23db3913838027107d7694ec25e75f",
     "productCommit": "7fdb8035823da14662e6ca185160731183b40f05",
     "goldVersion": "Fe_I=v5",
     "generatedAt": "2026-11-17T01:42:35+00:00"
